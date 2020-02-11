@@ -5,7 +5,7 @@
 ## Les Coutumes
 Ensemble des règles que doit suivre la culture du joueur. En créer et les modifier est à priori le seul moyen de diriger les humains.
 ### [Principes](Principes)
-### Commandements
+### [Commandements](Commandements)
 
 ## Factions
 ### Squelette de base de faction
