@@ -3,7 +3,8 @@
 ### Terrain de jeu
 
 ## Les Coutumes
-### Principes
+Ensemble des règles que doit suivre la culture du joueur. En créer et les modifier est à priori le seul moyen de diriger les humains.
+### [Principes](Principes)
 ### Commandements
 
 ## Factions
