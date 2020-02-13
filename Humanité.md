@@ -1,0 +1,7 @@
+Les habitants du monde sont des humains à presque tous les points de vue mais ont deux caractéristiques poussées à l'extrême qui les rendent très différents : 
+ * ils sont obsédés par les partis, les idéologies et les jeux de pouvoirs à un point que la plupart seraient considérés comme des fanatiques sur terre
+ * ils ont tous un pouvoir psychique latent qui tend à leur faire plier la réalité pour qu'elle devienne ce qu'ils souhaitent qu'elle soit.
+
+Ces deux caractéristiques rendent l'humanité extrêmement instable et imprévisible car non seulement le remodelage de la réalité peut avoir des conséquence extrême comme des remodelages génétiques imprévisibles, mais en plus conscient de ce pouvoir les manipulateurs du monde entiers sont devenus des experts en propagande cherchant à détourner ce pouvoir à leur profit pour réaliser leurs rêves.
+
+Dans ces conditions, inutile de dire que la géopolitique mondiale a toujours été explosive à un point qui ferait passer la terre pour un endroit tranquille. On ne compte plus les guerres mondiales qui sont eu lieu et seule la création de la [Tour de la convention](Tour-de-la-convention) après la dernière guerre a permis une relative stabilité à la planète.
