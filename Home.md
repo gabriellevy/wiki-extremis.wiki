@@ -8,16 +8,17 @@
 ### [Cycle de jeu](Cycle-de-jeu)
 ### [???](%3F%3F%3F)
 
-## Les Coutumes
+# Les Coutumes
 Ensemble des règles que doit suivre la culture du joueur. En créer et les modifier est à priori le seul moyen de diriger les humains.
 ### [Principes](Principes)
 ### [Commandements](Commandements)
 
-## Factions
+# Factions
 ### [Squelette de base de faction](Squelette-de-description-de-faction)
 #### [Space marines](Space-marines)
 #### [Tyranides](Tyranides)
 #### [Croisade Franque](Croisade-Franque)
+#### [Esprit de la nature](Esprit-de-la-nature)
 
 ## ????
 
