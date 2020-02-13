@@ -10,4 +10,4 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 ### [Commandements](Commandements)
 
 ## Factions
-### Squelette de base de faction
+### [Squelette de base de faction](Squelette-de-description-de-faction)
