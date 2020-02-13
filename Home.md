@@ -1,4 +1,7 @@
-## Base
+## Univers
+### [Humanité](Humanité)
+
+## Base du jeu
 ### But et système
 ### Terrain de jeu
 ### [Cycle de jeu](Cycle-de-jeu)
