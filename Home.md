@@ -15,3 +15,9 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 
 ## Factions
 ### [Squelette de base de faction](Squelette-de-description-de-faction)
+
+
+## ????
+
+* quel moteur utiliser ?
+* sous quelle forme créer le jeu ? Plusieurs mini programmes fusionnés à terme ou tout ensemble dès le début ?
