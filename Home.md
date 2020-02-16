@@ -1,6 +1,7 @@
 # Univers
 ### [Humanité](Humanité)
 ### [La ville](La-ville)
+### [Les factions](Factions)
 
 # Base du jeu
 ## But et système
