@@ -1,10 +1,11 @@
-## Univers
+# Univers
 ### [Humanité](Humanité)
 ### [La ville](La-ville)
 
-## Base du jeu
-### But et système
+# Base du jeu
+## But et système
 #### [Actions de jeu](Actions-de-jeu)
+### [Batailles de tournoi](Batailles-de-tournoi)
 ### Terrain de jeu
 ### [Cycle de jeu](Cycle-de-jeu)
 ### [???](%3F%3F%3F)
