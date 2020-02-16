@@ -1,0 +1,14 @@
+Les factions sont des groupes d'intérêt ayant une idéologie, une identité forte et une armée associée. Dans un monde où les hommes ont un besoin de croyance extrême et une capacité psychique donnant vie à leur croyance, les factions sont inévitablement très nombreuses. Elles peuvent autant ressembler à des partis idéologiques classique comme des fachistes, capitalistes ou communistes, qu'à des sectes religieuses voire à des transhumanistes et mutants de toutes espèces. La vraie limite est l'imagination des hommes et leur capacité à lui donner vie. Il y a donc peu de limite.
+
+Les factions ont tendance à faire corps et se regrouper en groupe dans des quartiers spécifiques. La [constitution planétaire](Constitution-planétaire) leur interdit néanmoins de créer des communauté isolées et d'interdire l'entrée de leur territoire aux non membres donc il n'existe aucun pays ou même ville dédié à une faction. De même il est interdit de créer des langages et ne pas respecter les règles de langage de l'académie est interdit.
+
+Les factions ambitieuses vont inévitablement s'installer aux alentours de la [Ville](La-Ville) pour participer au tournoi de bataille et tenter de devenir de glorieuses [Factions Majeures](Factions-Majeures).
+
+## Capacités de jeu des factions
+
+### Population
+Nombre d'habitants adultes appartenant à la faction. Varie en fonction des naissances et des morts mais aussi des défections et des recrutements que cause la propagande.
+* Valeur de départ : 50000 adultes (les enfants ne sont pas comptés).
+
+### Capacité de propagande
+Chiffre représentant la capacité de la faction à recruter de nouveaux membres. Est comparé à la valeur des autres factions et à la taille comparée des populations pour déterminer si la faction fait des recrutements et en quelle quantité. Dans des cas de faiblesse extrême la faction peut aussi perdre des habitants pour cause d'une efficace propagande ennemie sans parvenir à compenser. Pour des chiffres précis voir [Propagande](Propagande);
