@@ -24,7 +24,4 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 #### [Esprit de la nature](Esprit-de-la-nature)
 #### [Celtes](Celtes)
 
-## ????
-
-* quel moteur utiliser ?
-* sous quelle forme créer le jeu ? Plusieurs mini programmes fusionnés à terme ou tout ensemble dès le début ?
+## [Programmation](Programmation)
