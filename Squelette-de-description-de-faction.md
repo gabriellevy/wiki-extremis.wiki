@@ -26,7 +26,8 @@ Contient les éléments de commandements qui sont accessibles à cette faction e
 ### Armée
 
 Listes des unités appartenant à cette faction
-
+Humain de base avec fusil : 
+M 3 - CC 1 - CT 2 - PV5
 
 
 ### Lois typiques
