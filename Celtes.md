@@ -22,10 +22,14 @@ Les celtes sont un peuple très croyants dont les divinités sont très liées �
 ### Armée
 
 Listes des unités appartenant à cette faction
-* guerriers
-* guerrier spasma
-* druide
-* cavaliers
+* guerriers M 3 - CC 3 - CT 0 - PV6 (1D9)
+* guerrier spasme M 3 - CC 3 - CT 0 - PV8
+Si un celte meurt sur une case adjacente il a 50% de chance de se transformer ainsi : 
+Guerrier spasme transformé : M 5 - CC 7 - CT 0 - PV15
+* druide M 3 - CC 2 - CT 0 - PV6
+Capacité spéciale : 
+Soin : +1PV pour chaque celte de la carte
+* cavaliers M 6 - CC 5 - CT 0 - PV8 (1D5)
 
 
 ### Lois typiques
