@@ -17,5 +17,16 @@ M 3 - CC 1 - CT 2 - PV5
 Il y a très peu d'actions possibles : 
  * se déplacer et attaquer au corps à corps (vers l'ennemi le plus proche)
  * reculer (s'éloigner de l'ennemi le plus proche)
- * tirer (plusieurs modes : sur le plus proche, le héros leplus proche à portée, l'unité volante etc...)
+ * tirer (plusieurs modes : sur le plus proche, le héros le plus proche à portée, l'unité volante etc...)
  * utiliser une capacité spéciale (sorts ou autres, spécifique aux unités en questions)
+
+## Déroulement de la bataille
+La programmation doit être effectuée avant l'exécution du combat (qui sera automatique et presque instantané) donc les armées et déploiements doivent être prédéterminés. Problème : j'aime bien le fait que les armées soient aléatoires donc comment programmer sans savoir l'armée qu'on aura ?
+
+Concept : 
+* Un tournoi commence chaque semaine. Les matchs sont programmés par poules et le programme des matchs chaque jour est tiré immédiatement. Le prochain match n'est pas avant 12h.
+* Avant le premier match les joueurs peuvent programmer leur armée ce qui inclut
+ - 1. déterminer l'ordre de déploiement (il s'agit juste d'ordonner les types d'unités de celle qui se met le plus à l'avant à celle qui se met le plus à l'arrière
+ - 2. déterminer l'ordre d'action (même chose mais détermine l'ordre dans lequel les unités agiront)
+ - 3. modifier la [programmation](Programmation-de-bataillle) de toutes les unités impliquées
+* Après l'exécution du premier combat le joueur peut éventuellement modifier ses programmations. Si il a perdu le combat il peut aussi demander à ce que son armée soit retirée au hasard.
