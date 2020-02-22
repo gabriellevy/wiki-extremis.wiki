@@ -5,14 +5,14 @@
 
 # Base du jeu
 ## But et système
-#### [Actions de jeu](Actions-de-jeu)
+### [Actions de jeu](Actions-de-jeu)
 ### [Batailles de tournoi](Batailles-de-tournoi)
 ### [Système d'influence](Système-d'influence)
 ### Terrain de jeu
 ### [Cycle de jeu](Cycle-de-jeu)
 ### [???](%3F%3F%3F)
 
-# Les Coutumes
+## Les Coutumes
 Ensemble des règles que doit suivre la culture du joueur. En créer et les modifier est à priori le seul moyen de diriger les humains.
 ### [Principes](Principes)
 ### [Commandements](Commandements)
