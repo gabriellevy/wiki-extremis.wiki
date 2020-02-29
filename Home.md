@@ -27,5 +27,6 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 #### [Esprit de la nature](Esprit-de-la-nature)
 #### [Celtes](Celtes)
 #### [Orks](Orks)
+#### [Coterie des chats](Coterie-des-chats)
 
 ## [Programmation](Programmation)
