@@ -3,7 +3,7 @@
 # Univers
 ### [Humanité](Humanité)
 ### [La ville](La-ville)
-### [Les factions](Factions)
+### [Les Coteries](Coteries)
 
 # Base du jeu
 ## But et système
