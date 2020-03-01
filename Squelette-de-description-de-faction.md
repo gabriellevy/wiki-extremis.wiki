@@ -4,6 +4,9 @@ Il doit s'agir d'une faction basée (vaguement) sur les humains et ces humains d
 
 ### Idéologie
 
+#### profils types attirés par cette idéologie
+(personnalité, sexe, physique etc...)
+
 ### Fondateur
 Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, en particulier les personnages politiques de la révolution française.
 
