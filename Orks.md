@@ -3,12 +3,13 @@ La base de l'idéologie ork est le conflit permanent pour la suprématie. Ils so
 
 Les humain les plus intéressés par cette faction sont donc en général ceux qui sont violents et agressifs mais aussi souvent à l'inverse ceux qui sont faibles et peureux. En effet un grand attrait de la faction est la promesses, si on est accepté et qu'on survit à l'initiation, qu'on deviendra un mutant ork à part entière et donc qu'on gagnera énormément en force et surtout en résistance.
 
-L'autre facette essentielle de l'idéologie orque est leur vision de la vie profondément simple et pragmatique. Les concepts d'arts et de philosophie sont à peu près inexistants chez eux et cela pourrait donner l'impression qu'ils sont stupides si leur étonnant niveau psychologie ne prouvait pas el contraire. En fait il leur est simplement inconcevable de faire des efforts intellectuels vers quelque chose qui ne les rendra pas plus forts ou plus riches. Le reste n'est que bêtises de zumains.
+L'autre facette essentielle de l'idéologie orque est leur vision de la vie profondément simple et pragmatique. Les concepts d'arts et de philosophie sont à peu près inexistants chez eux et cela pourrait donner l'impression qu'ils sont stupides si leur étonnant niveau psychologie ne prouvait pas le contraire. En fait il leur est simplement inconcevable de faire des efforts intellectuels vers quelque chose qui ne les rendra pas plus forts ou plus riches. Le reste n'est que bêtises de zumains.
 
 #### profils types attirés par cette idéologie
 * violent
 * franc
 * pragmatique
+* paresseux
 * anti intellectuel
 
 ### Fondateur
@@ -16,9 +17,12 @@ L'autre facette essentielle de l'idéologie orque est leur vision de la vie prof
 
 ### Coutumes
 
+Orkition : les humains souhaitant rejoindre définitivement la coterie Ork doivent passer la phase d'initiation appelée Orkition. Ils sont d'abord soumis à des épreuves physiques épuisantes et humiliantes puis doivent combattre à main nue un guerrier ork. Ils ne sont pas forcément sensé gagner mais ils doivent démontrer leur courage et leur détermination. Il est courant qu'ils soient blessés voire perdent un de leurs membres. C'est tout à fait accepté car ça rend l'épreuve d'autant plus initiatique et mémorable. Si ils survivent ils peuvent alors prendre le sérum ork qui est à la fois l'épreuve finale et un jugement sur la réelle valeur de l'initié. En effet, certains initiés deviendront de réels orques quelques minutes seulement après ingestion du sérum. Ils peuvent ainsi gagner en musculature et devenir vert de manière saisissantes. Ce seront assurément des orques de premier ordre. Beaucoup par contre réalissent bien plus mal. Ils souffent, tombent malades, voir dégénèrent physiquement et s'affaiblissent. Ils sont tout de même des orques et ont leur physiologie ainsi que leur couleur verte mais ils sont bien moins respectés et puissants. Les autres orques les appellent "Gobelins" de manière dépréciative et les regardent de haut, voire les réduisent en esclavage.
+
 #### Principes de la faction
 Soif de combat : 
 Gloire du combat : les orks gagnent des bonus de propagande même quand ils perdent une bataille de tournoi comme si ils l'avaient gagné. Si ils gagnent ils doublent leur bonus.
+
 
 #### Commandements
 
