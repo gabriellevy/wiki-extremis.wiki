@@ -3,6 +3,14 @@ La base de l'idéologie ork est le conflit permanent pour la suprématie. Ils so
 
 Les humain les plus intéressés par cette faction sont donc en général ceux qui sont violents et agressifs mais aussi souvent à l'inverse ceux qui sont faibles et peureux. En effet un grand attrait de la faction est la promesses, si on est accepté et qu'on survit à l'initiation, qu'on deviendra un mutant ork à part entière et donc qu'on gagnera énormément en force et surtout en résistance.
 
+L'autre facette essentielle de l'idéologie orque est leur vision de la vie profondément simple et pragmatique. Les concepts d'arts et de philosophie sont à peu près inexistants chez eux et cela pourrait donner l'impression qu'ils sont stupides si leur étonnant niveau psychologie ne prouvait pas el contraire. En fait il leur est simplement inconcevable de faire des efforts intellectuels vers quelque chose qui ne les rendra pas plus forts ou plus riches. Le reste n'est que bêtises de zumains.
+
+#### profils types attirés par cette idéologie
+* violent
+* franc
+* pragmatique
+* anti intellectuel
+
 ### Fondateur
 ???
 
