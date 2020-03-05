@@ -1,0 +1,5 @@
+La seule partie de la ville strictement organisée en quartiers administrativement délimités se trouve en son centre et consiste en sept arrondissements. Le premier et le plus important est le quartier de al convention, lieu du gouvernement mondial et essentiellement occupé par la titanesque tour de la convention. Son sous-sol est plein de myriades de serveurs informatiques stockant et analysant les informations sous le contrôle du [Consul](Consul).
+
+Autour se trouve les sic quartiers administratifs, tous de tailles égales et tous contrôlés par une des six factions majeures jugées dignes de dominer la politique jusqu'à ce qu'une autre parvienne à les détrôner.
+
+En dehors de ce périmètre distinct et immuables s'étend à perte de vue une ville disparate divisée approximativement en quartiers par les factions, selon qu'elles y font attention ou non. Les frontières des factions sont très mobiles et n'empêchent de toute façon pas la circulation de tous les citoyens qui le souhaitent, ainsi que la constitution le décrète très formellement.
