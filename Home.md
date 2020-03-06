@@ -20,7 +20,7 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 ### [Commandements](Commandements)
 
 # Coteries
-### [Squelette de base de faction](Squelette-de-description-de-faction)
+### [Squelette de base de coterie](Squelette-de-description-de-faction)
 #### [Space marines](Space-marines)
 #### [Tyranides](Tyranides)
 #### [Croisade Franque](Croisade-Franque)
