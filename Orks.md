@@ -1,3 +1,5 @@
+![](https://github.com/gabriellevy/destinExtremis/blob/master/images/orks/mekano.PNG)
+
 ### Idéologie
 La base de l'idéologie ork est le conflit permanent pour la suprématie. Ils sont donc en concurrence totale avec les autres factions mais aussi entre eux. Et comme la guerre est interdite au niveau mondial ils consacrent beaucoup de leurs coutumes au combat et beaucoup d'énergie aux tournois rituels. Être choisi pour représenter la faction lors d'un de ces tournois est d'ailleurs un énorme honneur auquel tout ork digne de ce nom aspire.
 
