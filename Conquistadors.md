@@ -9,56 +9,34 @@ Car cette exploration est loin d'être bénévole. Les conquistadors compensent 
 Leur richesse et leur besoin de muscle les encourage parfois à faire alliance avec d'autres coteries, en particulier les orks.
 
 #### profils types attirés par cette idéologie
-(personnalité, sexe, physique etc...)
+* ambitieux
+* aventureux
+* fort
+* cupide
+* spirituel
+* opportuniste
 
 ### Fondateur
-Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, en particulier les personnages politiques de la révolution française.
-
-Personnages en recherche de faction : 
-* Fouché : faction basée sur la sournoiserie dont a valeur de base est l'adaptation et l'absence de scrupule
-* Robespierre : partage, frugalité, religion
-* 
+Cortez le légendaire explorateur
 
 
 ### Apparence et style
 
-#### Vestimentaire
+Espagne de la renaissance mais combiné avec du matériel moderne. Leurs armures stylisées étant à la fois une protection militaire et une protection contre les dangers des terres mortes.
 
-#### Architecture
-Leurs quartiers, leurs maisons, leurs temples...
+Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisée y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
 
 ### Coutumes
 
 #### Principes de la faction
-Liste des principes autorisés. Certains principes peuvent même être réservés à la faction.
-Les principes peuvent être vus comme des pouvoirs spéciaux dans le cas de faction assez exétiques (comme l'infection genestealer)
 
 #### Commandements
 
-Contient les éléments de commandements qui sont accessibles à cette faction en plus des éléments habituels accessibles à toutes.
-
-
 ### Armée
-
-Listes des unités appartenant à cette faction
-Humain de base avec fusil : 
-M 3 - CC 1 - CT 2 - PV5 Nombre : 1D8
-
 
 ### Lois typiques
 
-(éventuellement spécifiques à eux mais pas forcément)
-
-
-
 ### Liste de descriptions
-Ce sont des sortes de tags qui décrivent la faction et si elle est sensible à telle ou telle action.
-
-* nature 
 * "croyant en Dieu"(théoquelque chose??) 
-* athée 
-* mutant (poussant à une forte modification de l'humanité)
-
-### Cartes événements (jeu de carte genre reigns)
-
-#### événement 1
+* aventureux
+* guerriers
