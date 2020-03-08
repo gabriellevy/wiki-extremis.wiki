@@ -53,7 +53,3 @@ Ce sont des sortes de tags qui décrivent la faction et si elle est sensible à 
 * "croyant en Dieu"(théoquelque chose??) 
 * athée 
 * mutant (poussant à une forte modification de l'humanité)
-
-### Cartes événements (jeu de carte genre reigns)
-
-#### événement 1
