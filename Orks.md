@@ -1,11 +1,13 @@
+Les orks sont des mutants qui embrassent avant tout une vie simple et brutale sans prise de tête.
+
 ![](https://github.com/gabriellevy/destinExtremis/blob/master/images/orks/mekano.PNG)
 
 ### Idéologie
 La base de l'idéologie ork est le conflit permanent pour la suprématie. Ils sont donc en concurrence totale avec les autres factions mais aussi entre eux. Et comme la guerre est interdite au niveau mondial ils consacrent beaucoup de leurs coutumes au combat et beaucoup d'énergie aux tournois rituels. Être choisi pour représenter la faction lors d'un de ces tournois est d'ailleurs un énorme honneur auquel tout ork digne de ce nom aspire.
 
-Les humain les plus intéressés par cette faction sont donc en général ceux qui sont violents et agressifs mais aussi souvent à l'inverse ceux qui sont faibles et peureux. En effet un grand attrait de la faction est la promesses, si on est accepté et qu'on survit à l'initiation, qu'on deviendra un mutant ork à part entière et donc qu'on gagnera énormément en force et surtout en résistance.
+Les humain les plus intéressés par cette faction sont donc en général ceux qui sont violents et agressifs mais aussi souvent à l'inverse ceux qui sont faibles et peureux. En effet un grand attrait de la faction est la promesse, si on est accepté et qu'on survit à l'initiation, qu'on deviendra un mutant ork à part entière et donc qu'on gagnera énormément en force et surtout en résistance. Le plus maigrichon des souffre douleur deviendra alors un gros et coriace tas de muscle que plus personne n'osera regarder de travers.
 
-L'autre facette essentielle de l'idéologie orque est leur vision de la vie profondément simple et pragmatique. Les concepts d'arts et de philosophie sont à peu près inexistants chez eux et cela pourrait donner l'impression qu'ils sont stupides si leur étonnant niveau technologique ne prouvait pas le contraire. En fait il leur est simplement inconcevable de faire des efforts intellectuels vers quelque chose qui ne les rendra pas plus forts ou plus riches. Le reste n'est que bêtises de zumains.
+L'autre facette essentielle de l'idéologie ork est leur vision de la vie profondément simple et pragmatique. Les concepts d'arts et de philosophie sont à peu près inexistants chez eux et cela pourrait donner l'impression qu'ils sont stupides si leur étonnant niveau technologique ne prouvait pas le contraire. En fait il leur est simplement inconcevable de faire des efforts intellectuels vers quelque chose qui ne les rendra pas plus forts ou plus riches. Le reste n'est que bêtises de zumains.
 
 #### profils types attirés par cette idéologie
 * violent
