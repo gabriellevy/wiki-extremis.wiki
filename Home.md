@@ -28,5 +28,6 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 #### [Celtes](Celtes)
 #### [Orks](Orks)
 #### [Coterie des chats](Coterie-des-chats)
+#### [Conquistadors](Conquistadors)
 
 ## [Programmation](Programmation)
