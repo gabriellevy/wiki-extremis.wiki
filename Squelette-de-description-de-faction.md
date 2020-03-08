@@ -15,6 +15,13 @@ Personnages en recherche de faction :
 * Robespierre : partage, frugalité, religion
 * 
 
+### Apparence et style
+
+#### Vestimentaire
+
+#### Architecture
+Leurs quartiers, leurs maisons, leurs temples...
+
 ### Coutumes
 
 #### Principes de la faction
