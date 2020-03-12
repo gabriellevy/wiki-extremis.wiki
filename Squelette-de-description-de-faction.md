@@ -22,6 +22,8 @@ Personnages en recherche de faction :
 #### Architecture
 Leurs quartiers, leurs maisons, leurs temples...
 
+#### Musiques et sons associés
+
 ### Coutumes
 
 #### Principes de la faction
@@ -43,7 +45,6 @@ M 3 - CC 1 - CT 2 - PV5 Nombre : 1D8
 ### Lois typiques
 
 (éventuellement spécifiques à eux mais pas forcément)
-
 
 
 ### Liste de descriptions
