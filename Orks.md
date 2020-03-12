@@ -16,6 +16,10 @@ L'autre facette essentielle de l'idéologie ork est leur vision de la vie profon
 * paresseux
 * anti intellectuel
 
+
+#### Musiques et sons associés
+cf musiques de dawn of war associées aux orks (tambours etc)
+
 ### Fondateur
 ???
 
