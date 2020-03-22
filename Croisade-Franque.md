@@ -1,3 +1,5 @@
+[Comment justifier le militarisme si la guerre est interdite ? Reprendre la terre sainte dans les terres désolées ?]
+
 ### Fondateur
 Louis IX est le fondateur spirituel de la croisade franque car c'est lui le premier a su unir l'aristocratie guerrière franque avec l'église chrétienne. Il est mort de puis longtemps mais a été canonisé par l'église et est vénéré comme saint par tous les francs. 
 
