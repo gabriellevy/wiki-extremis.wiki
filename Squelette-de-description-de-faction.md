@@ -4,6 +4,8 @@ Il doit s'agir d'une faction basée (vaguement) sur les humains et ces humains d
 
 ### Idéologie
 
+#### Doctrine sur la magie
+
 #### profils types attirés par cette idéologie
 (personnalité, sexe, physique etc...)
 
