@@ -8,7 +8,7 @@ Car cette exploration est loin d'être bénévole. Les conquistadors compensent 
 
 Leur richesse et leur besoin de muscle les encourage parfois à faire alliance avec d'autres coteries, en particulier les orks.
 #### Doctrine sur la magie
-Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+Les conquistadors ont développé une magie à l'image de leur tempérament : ardente. Par un mélange de prière eu Dieu chrétien purificateur et de rituels ils sont capables de créer et de contrôler la flamme. Cette capacité irrigue toute leur culture. Elle explique leur incroyable compétence en forgerie. Ce sont en effet eux qui créent les meilleurs alliages du monde, et ils les utilisent dans leur armement mais aussi dans leur architecture et tout leur artisanat. Ils se servent aussi de leur pouvoir à la guerre bien sûr mais aussi pour tous les gestes de tous les jours comme allumer la pipe ou chauffer leur cuisine ou s'éclairer.
 
 #### profils types attirés par cette idéologie
 * ambitieux
