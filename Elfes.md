@@ -6,7 +6,7 @@ L'agrément pour eux va bien au delà de la personne elle-même. Tous leurs arti
 La facette sombre de cette vision est qu'ils sont impitoyables envers la médiocrité et vite obsédés par leur art. C'est sans doute la coterie avec le plus fort taux de suicide.
 
 #### Doctrine sur la magie
-Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+Les elfes ont poussé l'utilisation de la magie à un niveau quai scientifique. Autant que puisse l'être un art si sensible à l'inspiration et aux sentiments. Ils s'en servent essentiellement pour renforcer tout ce qui fait l'essence de l'elfe : leur beauté, leur charme, leur absence de maladie, leur perfection dans tous les arts. Ils l'utilisent souvent intuitivement mais encore plus souvent par des potions, des pommades, des philtres enchantés de toute sortes et d'efficacité très variée. Avec la magie rien ne peut être fait en série, tout est unique, et chaque potion porte la marque de son créateur, que les elfes appellent alchimiste.
 
 #### profils types attirés par cette idéologie
 Caracs compatibles
