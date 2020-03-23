@@ -8,6 +8,9 @@ Le culte met aussi en avant la mutation de ses adeptes vers les formes supérieu
 
 Le [Consul](Consul) tolère cette idéologie car la mutation n'enlève pas réellement son esprit à l'adepte muté. Il conserve son esprit, tout en acquérant de l'intelect et surtout des pouvoirs psychiques redoutables. Du point de vue du Consul il s'agit là d'une évolution possible de l'humain qui mérite l'intérêt de toutes les factions et donc l'accès aux plus hautes responsabilités.
 
+#### Doctrine sur la magie
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+
 ### Fondateur
 Le culte reconnaît comme fondateur l'énorme genestealer qui se terre dans leurs souterrains et qu'ils nomment patriarche genestealer. Il affirme être arrivé des étoiles pour apporter la perfection génétique à l'espèce humaine. Il est vénéré comme l'extra-terrestre suprême apportant la perfection génétique à la médiocre espèce humaine.
 
