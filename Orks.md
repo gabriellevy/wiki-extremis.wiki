@@ -10,7 +10,7 @@ Les humain les plus intéressés par cette faction sont donc en général ceux q
 L'autre facette essentielle de l'idéologie ork est leur vision de la vie profondément simple et pragmatique. Les concepts d'arts et de philosophie sont à peu près inexistants chez eux et cela pourrait donner l'impression qu'ils sont stupides si leur étonnant niveau technologique ne prouvait pas le contraire. En fait il leur est simplement inconcevable de faire des efforts intellectuels vers quelque chose qui ne les rendra pas plus forts ou plus riches. Le reste n'est que bêtises de zumains. Pour cette raison ils attirent aussi souvent les humains angoissés et tourmentés qui espèrent que l'orkitude les aidera à ne plus se compliquer la vie, à voir le monde en vert.
 
 #### Doctrine sur la magie
-Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+La seule magie en laquelle les orques croient est la grande potion d'orkitude qui les transforme en ork à leur entre dans la coterie. En véritié c'est la volonté des ork elle-même qui les transforme en orque, la potion étant un déclencheur psychologique. Plus l'aspirant veut dvenir ork et plus il a de chances de l'être. Plus les autres orks le respectent et veulent qu'ils soit des leurs et plus il y a de chances qu'il le devienne.
 
 #### profils types attirés par cette idéologie
 * violent
