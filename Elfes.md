@@ -5,6 +5,8 @@ L'agrément pour eux va bien au delà de la personne elle-même. Tous leurs arti
 
 La facette sombre de cette vision est qu'ils sont impitoyables envers la médiocrité et vite obsédés par leur art. C'est sans doute la coterie avec le plus fort taux de suicide.
 
+#### Doctrine sur la magie
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
 
 #### profils types attirés par cette idéologie
 Caracs compatibles
