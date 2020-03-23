@@ -6,6 +6,8 @@ Il doit s'agir d'une faction basée (vaguement) sur les humains et ces humains d
 
 #### Doctrine sur la magie
 
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+
 #### profils types attirés par cette idéologie
 (personnalité, sexe, physique etc...)
 
