@@ -4,6 +4,9 @@
 * Apprendre à communiquer avec les chats pour mieux suivre leurs ordres
 * Suivre le mode de vie des chats (dormir 20h par jour par exemple)
 
+#### Doctrine sur la magie
+La magie est la puissance du charme des chats qui soumet tous les humains à leur volonté et en font leurs esclaves.
+
 ### Fondateur
 Marjolaine
 
