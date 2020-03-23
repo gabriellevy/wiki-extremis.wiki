@@ -7,6 +7,8 @@ Cette tâche est très difficile car en plus d'être très souvent irradiées le
 Car cette exploration est loin d'être bénévole. Les conquistadors compensent la grande dangerosité de leur métier avec des pillages très lucratifs et des colonies dans le monde entier.
 
 Leur richesse et leur besoin de muscle les encourage parfois à faire alliance avec d'autres coteries, en particulier les orks.
+#### Doctrine sur la magie
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
 
 #### profils types attirés par cette idéologie
 * ambitieux
