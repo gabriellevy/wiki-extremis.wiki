@@ -2,6 +2,9 @@
 
 Les celtes sont un peuple très croyants dont les divinités sont très liées à la nature. E dehors des dieux et de leurs prêtres druides les celtes sont très réfractaires à l'autorité qui tente de restreindre leur liberté.
 
+#### Doctrine sur la magie
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+
 ### Fondateur
 
 ?? Cernunnos ??
