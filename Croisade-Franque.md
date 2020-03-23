@@ -9,6 +9,9 @@ Il se joint parfois comme saint vivant aux batailles ou aux messes.
 
 Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque.
 
+#### Doctrine sur la magie
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+
 ### Coutumes
 
 #### Principes de la faction
