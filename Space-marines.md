@@ -2,6 +2,9 @@
 * Sélection extrême appliquée aux hommes à l'âge adulte pour en faire des machines de guerre fanatiques.
 * Tous les autres personnages femmes comprises sont les servants dévoués des demi dieux ainsi créés. Ils les vénèrent et rêvent soit d'en devenir eux-mêmes soit que leurs enfants y parviennent.
 
+#### Doctrine sur la magie
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+
 ### Fondateur
 L'empereur de l'humanité a fondé les space marine et les dirige paraît t'il depuis la forteresse monastère où ils résident.
 
