@@ -1,6 +1,3 @@
-La ville est un gigantesque agglomérat urbain très disparate divisé en [quartiers](quartiers) très nettement séparés les uns des autres contrôlés par des factions en concurrence permanente.
+La ville est un gigantesque agglomérat urbain très disparate centré sur Paris encore appelée île de France même si ss frontières dpéassent très largement la sufrface de cet ancien espace. L'île de France est divisés en [quartiers](quartiers) très nettement séparés les uns des autres et contrôlés par des [côteries](Coteries) en concurrence permanente.
 
-Au centre de la ville se trouve la gigantesque [tour de la convention](Tour-de-la-convention), lieu du gouvernement mondial, où sont prises des décisions qui seront appliquées à la planète toute entière.
-
-
-Possibilité bonus : que la ville soit une ruche du genre Necromunda, seul lieu de vie à des centaines de km à la ronde depuis les destructions massives de la dernière guerre.
+Au centre de la ville se trouve la gigantesque [tour de la convention](Tour-de-la-convention) qui recouvre à elle-seule la quasi totalité de l'ancien Paris. C'est le lieu du gouvernement mondial, ou plutôt de ce qui se prétend le gouvernement mondial mais qui en fait ne domine qu'une infime partie de la terre devenue très largement invivable et radioactive. Les décisions prises ici sont néanmoins d'une importance capitale car la convention n'a aucun rival sérieux sur toute la terre.
