@@ -1,5 +1,34 @@
 La seule partie de la ville strictement organisée en quartiers administrativement délimités se trouve en son centre et consiste en sept arrondissements. Le premier et le plus important est le quartier de al convention, lieu du gouvernement mondial et essentiellement occupé par la titanesque tour de la convention. Son sous-sol est plein de myriades de serveurs informatiques stockant et analysant les informations sous le contrôle du [Consul](Consul).
 
-Autour se trouve les sic quartiers administratifs, tous de tailles égales et tous contrôlés par une des six factions majeures jugées dignes de dominer la politique jusqu'à ce qu'une autre parvienne à les détrôner.
+Autour se trouve les six quartiers administratifs, tous de tailles grossièrement égales et tous contrôlés par une des six factions majeures jugées dignes de dominer la politique jusqu'à ce qu'une autre parvienne à les détrôner.
 
-En dehors de ce périmètre distinct et immuables s'étend à perte de vue une ville disparate divisée approximativement en quartiers par les factions, selon qu'elles y font attention ou non. Les frontières des factions sont très mobiles et n'empêchent de toute façon pas la circulation de tous les citoyens qui le souhaitent, ainsi que la constitution le décrète très formellement.
+En dehors de ce périmètre distinct et immuable s'étend à perte de vue une ville disparate divisée approximativement en quartiers par les factions, selon qu'elles y fasse attention ou non. Les frontières des factions sont très mobiles et n'empêchent de toute façon pas la circulation de tous les citoyens qui le souhaitent. Bloquer les déplacements des citoyens librs est en effet une des infractions majeures à la constitution.
+
+Les quartiers sont tous basés sur une ancienne agglomération d'avant la catastrophe mais n'ont plus grand chose à voir avec ce qu'elles étaient à l'époque : 
+* La tour de la convention (Paris). Centre politque mondial.
+
+* La défense. 1er Quartier administratif.
+* Saint CLoud. 2ème Quartier administratif.
+* Boulogne Billancourt. 3ème Quartier administratif.
+* Neuilly 4ème quartier administratif
+* Montreuil 5ème quartier administratif.
+* Issy les moulineaux. 6ème quartier admnistratif.
+
+* Saint-Denis. Quartier des crosés francs.
+* Saint Ouen. Quartier des tyranides.
+* Poissy. Quartier des orks.
+* Fontainebleau. Quartier des celtes
+* Saint Germain en Laye. Quartier des elfes
+* Honfleur. Quartier des Conquistadors. En bord d'océans et de Seine pour favoriser leurs expéditions.
+* Saint Maur des fossés. Quartier des cathares. (abbaye de sant Maur)
+
+* Levallois Perret
+* AlFortVille
+* Fleury Mérogis
+* Meaux
+* Seaux
+* Ivry
+* Moissy Cramayel
+* Vanves
+* Versailles.
+* 
