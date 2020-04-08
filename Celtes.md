@@ -5,6 +5,8 @@ Les celtes sont un peuple très croyants dont les divinités sont très liées �
 #### Doctrine sur la magie
 Chez les celtes seuls les druides peuvent pratiquer la magie. Ils le font essentiellement par les sacrifices pour améliorer le sort et la préparation de positions et objets magiques. Mais les prières et surtout l'énorme respect qu'ont les gens du commun pour eux est en soit une forme d'expression de la magie qui les renforce. Un druide seul a peu de pouvoir. Entouré de sa communauté il est capable de prodiges.
 
+#### Technologie
+
 ### Fondateur
 
 ?? Cernunnos ??
