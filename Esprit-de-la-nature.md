@@ -3,6 +3,8 @@ Basé sur les mythologies touchant à l'esprit de la nature en particulier du ge
 #### Doctrine sur la magie
 Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
 
+#### Technologie
+
 ### Fondateur
 Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, en particulier les personnages politiques de la révolution française.
 
