@@ -7,6 +7,8 @@
 #### Doctrine sur la magie
 La magie est la puissance du charme des chats qui soumet tous les humains à leur volonté et en font leurs esclaves.
 
+#### Technologie
+
 ### Fondateur
 Marjolaine
 
