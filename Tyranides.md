@@ -13,6 +13,8 @@ L'écrasante majorité des disciples tyranides n'a aucune conscience de ce qu'es
 
 Seuls les magus et le patriarche sont conscients de cet infernal fonctionnement et ils s'en réjouissent. Ils sont aussi les seuls de la coterie à avoir une certaine maîtrise personnelle de la magie, qu'ils appellent pouvoirs psychiques. Leur rêve le plus fou est de créer un tel niveau de vénération depuis la terre entièrement conquise que les grands anciens extra-terrestre dévoreurs de mondes se matérialiseraient dans le ciel et les emporteraient vers les étoiles.
 
+#### Technologie
+
 ### Fondateur
 Le culte reconnaît comme fondateur l'énorme genestealer qui se terre dans leurs souterrains et qu'ils nomment patriarche genestealer. Il affirme être arrivé des étoiles pour apporter la perfection génétique à l'espèce humaine. Il est vénéré comme l'extra-terrestre suprême apportant la perfection génétique à la médiocre espèce humaine.
 
