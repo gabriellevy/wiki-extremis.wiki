@@ -12,6 +12,13 @@ L'autre facette essentielle de l'idéologie ork est leur vision de la vie profon
 #### Doctrine sur la magie
 La seule magie en laquelle les orques croient est la grande potion d'orkitude qui les transforme en ork à leur entre dans la coterie. En véritié c'est la volonté des ork elle-même qui les transforme en orque, la potion étant un déclencheur psychologique. Plus l'aspirant veut dvenir ork et plus il a de chances de l'être. Plus les autres orks le respectent et veulent qu'ils soit des leurs et plus il y a de chances qu'il le devienne.
 
+#### Technologie
+Les orks sont un des rares peuples à avoir développé une technologie qui empruntent beaucoup au moderne mais en le modifiant pour diminuer massivement sa consommation d'énergie et le rendre utilisable à une époque où même les voitures coûtent une fortune.
+
+Leurs véhicules en particulier, malgré leur air rudimentaire, fonctionnent correctement et pour moins du dixième de consommation que l'équivalent moderne. Les orks sont la seule faction ou posséder une voiture personnelle est possible et une des très rares qui sait encore fabriquer des avions utilisables :
+
+![](https://qph.fs.quoracdn.net/main-qimg-ec1a5251af21fef2d15a1fc536248d6e)
+
 #### profils types attirés par cette idéologie
 * violent
 * franc
