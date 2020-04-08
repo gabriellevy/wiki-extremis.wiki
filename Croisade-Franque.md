@@ -16,6 +16,8 @@ Quand ils sont nombreux et que leur dévotion est particulièrement forte ils so
 
 La foi ne peut être utilisée que pour rendre le monde meilleur et qespérer en tirer des bénéfices personnels est un sacrilège.
 
+#### Technologie
+
 ### Coutumes
 
 #### Principes de la faction
