@@ -6,6 +6,9 @@ Il doit s'agir d'une faction basée (vaguement) sur les humains et ces humains d
 
 #### Doctrine sur la magie
 
+#### Technologie
+Laquelle utilisent-ils ? En quelle quantité ?
+
 Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
 
 #### profils types attirés par cette idéologie
