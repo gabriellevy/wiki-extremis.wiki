@@ -23,7 +23,7 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 
 # Coteries
 ### [Squelette de base de coterie](Squelette-de-description-de-faction)
-#### [Space marines](Space-marines)
+#### [Transhumanistes](Transhumanistes)
 #### [Tyranides](Tyranides)
 #### [Croisade Franque](Croisade-Franque)
 #### [Esprit de la nature](Esprit-de-la-nature)
