@@ -4,12 +4,12 @@ Il doit s'agir d'une coterie basée (vaguement) sur les humains et ces humains d
 
 ### Idéologie
 
+Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+
 #### Doctrine sur la magie
 
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
-
-Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
 
 #### profils types attirés par cette idéologie
 (personnalité, sexe, physique etc...)
@@ -30,34 +30,3 @@ Personnages en recherche de faction :
 Leurs quartiers, leurs maisons, leurs temples...
 
 #### Musiques et sons associés
-
-### Coutumes
-
-#### Principes de la faction
-Liste des principes autorisés. Certains principes peuvent même être réservés à la faction.
-Les principes peuvent être vus comme des pouvoirs spéciaux dans le cas de faction assez exétiques (comme l'infection genestealer)
-
-#### Commandements
-
-Contient les éléments de commandements qui sont accessibles à cette faction en plus des éléments habituels accessibles à toutes.
-
-
-### Armée
-
-Listes des unités appartenant à cette faction
-Humain de base avec fusil : 
-M 3 - CC 1 - CT 2 - PV5 Nombre : 1D8
-
-
-### Lois typiques
-
-(éventuellement spécifiques à eux mais pas forcément)
-
-
-### Liste de descriptions
-Ce sont des sortes de tags qui décrivent la faction et si elle est sensible à telle ou telle action.
-
-* nature 
-* "croyant en Dieu"(théoquelque chose??) 
-* athée 
-* mutant (poussant à une forte modification de l'humanité)
