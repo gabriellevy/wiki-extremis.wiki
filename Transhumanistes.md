@@ -21,23 +21,3 @@ Cyberpunk
 New York 2099.
 
 #### Musiques et sons associés
-
-### Armée
-
-Listes des unités appartenant à cette faction
-Humain de base avec fusil : 
-M 3 - CC 1 - CT 2 - PV5 Nombre : 1D8
-
-
-### Lois typiques
-
-(éventuellement spécifiques à eux mais pas forcément)
-
-
-### Liste de descriptions
-Ce sont des sortes de tags qui décrivent la faction et si elle est sensible à telle ou telle action.
-
-* nature 
-* "croyant en Dieu"(théoquelque chose??) 
-* athée 
-* mutant (poussant à une forte modification de l'humanité)
