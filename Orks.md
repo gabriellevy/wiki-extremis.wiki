@@ -39,35 +39,20 @@ cf musiques de dawn of war associées aux orks (tambours etc)
 
 Orkition : les humains souhaitant rejoindre définitivement la coterie Ork doivent passer la phase d'initiation appelée Orkition. Ils sont d'abord soumis à des épreuves physiques épuisantes et humiliantes puis doivent combattre à main nue un guerrier ork. Ils ne sont pas forcément sensé gagner mais ils doivent démontrer leur courage et leur détermination. Il est courant qu'ils soient blessés voire perdent un de leurs membres. C'est tout à fait accepté car ça rend l'épreuve d'autant plus initiatique et mémorable. Si ils survivent ils peuvent alors prendre le sérum ork qui est à la fois l'épreuve finale et un jugement sur la réelle valeur de l'initié. En effet, certains initiés deviendront de réels orques quelques minutes seulement après ingestion du sérum. Ils peuvent ainsi gagner en musculature et devenir vert de manière saisissantes. Ce seront assurément des orques de premier ordre. Beaucoup par contre réalissent bien plus mal. Ils souffent, tombent malades, voir dégénèrent physiquement et s'affaiblissent. Ils sont tout de même des orques et ont leur physiologie ainsi que leur couleur verte mais ils sont bien moins respectés et puissants. Les autres orques les appellent "Gobelins" de manière dépréciative et les regardent de haut, voire les réduisent en esclavage.
 
-#### Principes de la faction
-Soif de combat : 
-Gloire du combat : les orks gagnent des bonus de propagande même quand ils perdent une bataille de tournoi comme si ils l'avaient gagné. Si ils gagnent ils doublent leur bonus.
 
+### Apparence et style
 
-#### Commandements
+#### Vestimentaire
 
-Contient les éléments de commandements qui sont accessibles à cette faction en plus des éléments habituels accessibles à toutes.
+#### Architecture
+Les orks vivent à Poissy.
+Comment sont leurs maisons, leurs temples...?
 
+#### Musiques et sons associés
 
-### Armée
+### Influence et rôle politique
 
-Listes des unités appartenant à cette faction
-Guerrier orque : 
-M 3 - CC 2 - CT 1 - PV7 1D7
-
-
-### Lois typiques
-
-(éventuellement spécifiques à eux mais pas forcément)
-Double tournoi : tous les combats de tournoi sont doublés avec un 3ème pour départager en cas d'égalité.
-
-
-### Liste de descriptions
-
-* guerrier
-* mutant (poussant à une forte modification de l'humanité)
-
-### Cartes événements (jeu de carte genre reigns)
-
-#### événement 1
+ * Quels métiers ont-t'ils pour habitude d'exercer ? 
+ * quelle influence ont-t'ils sur le consule t sur les autres coteries ?
+ * Ont-t'ils des alliés ?
  
