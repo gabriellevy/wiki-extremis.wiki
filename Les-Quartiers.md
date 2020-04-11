@@ -14,13 +14,15 @@ Les quartiers sont tous basés sur une ancienne agglomération d'avant la catast
 * Montreuil 5ème quartier administratif.
 * Issy les moulineaux. 6ème quartier admnistratif.
 
-* Saint-Denis. Quartier des crosés francs.
-* Saint Ouen. Quartier des tyranides.
-* Poissy. Quartier des orks.
-* Fontainebleau. Quartier des celtes
-* Saint Germain en Laye. Quartier des elfes
-* Honfleur. Quartier des Conquistadors. En bord d'océans et de Seine pour favoriser leurs expéditions.
-* Saint Maur des fossés. Quartier des cathares. (abbaye de sant Maur)
+
+* Saint-Denis. Quartier des [croisés francs](Croisade-Franque).
+* Saint Ouen. Quartier des [Tyranides](Tyranides).
+* Poissy. Quartier des [orks](orks).
+* Fontainebleau. Quartier des [celtes](celtes)
+* Saint Germain en Laye. Quartier des [elfes](elfes)
+* Honfleur. Quartier des [Conquistadors](Conquistadors). En bord d'océans et de Seine pour favoriser leurs expéditions.
+* Saint Maur des fossés. Quartier des [cathares](cathares). (abbaye de sant Maur)
+
 
 * Levallois Perret
 * AlFortVille
