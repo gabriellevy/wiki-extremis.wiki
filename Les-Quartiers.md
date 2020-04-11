@@ -5,6 +5,8 @@ Autour se trouvent les six quartiers administratifs, tous de tailles grossièrem
 En dehors de ce périmètre distinct et immuable s'étend à perte de vue une ville disparate divisée approximativement en quartiers par les coteries, selon qu'elles y fassent attention ou non. Les frontières des factions sont très mobiles et n'empêchent de toute façon pas la circulation de tous les citoyens qui le souhaitent. Bloquer les déplacements des citoyens libres est en effet une des infractions majeures à la constitution.
 
 Les quartiers sont tous basés sur une ancienne agglomération d'avant la catastrophe mais n'ont plus grand chose à voir avec ce qu'elles étaient à l'époque : 
+
+### Quartier administratifs
 * La tour de la convention (Paris). Centre politique mondial.
 
 * La défense. 1er Quartier administratif.
@@ -14,7 +16,7 @@ Les quartiers sont tous basés sur une ancienne agglomération d'avant la catast
 * Montreuil 5ème quartier administratif.
 * Issy les moulineaux. 6ème quartier admnistratif.
 
-
+### Quartiers de coteries
 * Saint-Denis. Quartier des [croisés francs](Croisade-Franque).
 * Saint Ouen. Quartier des [Tyranides](Tyranides).
 * Poissy. Quartier des [orks](orks).
