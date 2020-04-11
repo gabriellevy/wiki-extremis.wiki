@@ -18,37 +18,14 @@ La foi ne peut être utilisée que pour rendre le monde meilleur et qespérer en
 
 #### Technologie
 
-### Coutumes
+### Apparence et style
 
-#### Principes de la faction
-???? Système des **prêtres missionnaires** envoyés dans les autres factions qui convertissent les gens à la foi chrétienne pour les rapatrier dans la faction franque. Effets concrets : 
- * génération d'un prêtre missionnaire tous les quatre cycles journaliers
- * ils peuvent être affecté à une faction ennemie et augmentent l'effet de la [Propagande](Propagande) sur cette faction de 10
- * ils peuvent être affectés en défense de propagande et ajoutent 5 points.
- * ils sont efficaces pendant vingt cycles journaliers puis disparaissent.
- * les purges ont 60% de chance de les éliminer
+#### Vestimentaire
 
-#### Commandements
+#### Architecture
+Les croisés vivent dans la quartier Saint-Denis. L'ancienne basilique, miraculeusement conservée, est leur bien le plus précieux et aucun non initié ne peut l'approcher.
 
-Contient les éléments de commandements qui sont accessibles à cette faction en plus des éléments habituels accessibles à toutes.
+#### Musiques et sons associés
 
-### Armée
-
-La particularité de l'armée franque est sa foi redoutable selon laquelle Dieu les protège. En terme de jeu cette foi leur donne un bouclier extrêmement dure à pénétrer qui leur permet généralement d'atteindre le corps à corps où leurs armes sacrées feront la différence.
-* Chevaliers
-* hommes d'armes
-* Archers
-* Moines guerriers
-* saint vivant
-
-### Lois typiques
-
-(éventuellement spécifiques à eux mais pas forcément)
-
-### Liste de descriptions
-Ce sont des sortes de tags qui décrivent la faction et si elle est sensible à telle ou telle action.
-
-* nature 
-* "croyant en Dieu"(théoquelque chose??) 
-* athée 
-* mutant (poussant à une forte modification de l'humanité)
+### Influence et rôle politique
+Les croisés combinant une grande maîtrise des compétences guerrière et un code de l'honneur très strict ils sont très recherchés pour tout ce qui concerné la sécurité au sens large. Ils sont sur-représentés dans la police et l'armée et sont très souvent gardes ou vigiles pour les coteries plus riches. Bien sûr ils adaptent leurs costumes et leur manière d'agir quand ils travaillent dans des quartiers aussi étranges que celui des transhumanistes par exemple. La vraie valeur du croisé est dans son cœur, pas dans son apparence.
