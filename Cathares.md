@@ -27,4 +27,13 @@ Caracs incompatibles
 #### Vestimentaire
 
 #### Architecture
-Leurs quartiers, leurs maisons, leurs temples...
+Les cathares vivent à Saint Maur des fossés.
+Comment sont leurs maisons, leurs temples...?
+
+#### Musiques et sons associés
+
+### Influence et rôle politique
+
+ * Quels métiers ont-t'ils pour habitude d'exercer ? 
+ * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
+ * Ont-t'ils des alliés ?
