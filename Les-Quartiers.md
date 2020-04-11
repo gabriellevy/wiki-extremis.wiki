@@ -25,7 +25,7 @@ Les quartiers sont tous basés sur une ancienne agglomération d'avant la catast
 * Honfleur. Quartier des [Conquistadors](Conquistadors). En bord d'océans et de Seine pour favoriser leurs expéditions.
 * Saint Maur des fossés. Quartier des [cathares](cathares). (abbaye de sant Maur)
 
-
+### Quartiers non assignés
 * Levallois Perret
 * AlFortVille
 * Fleury Mérogis
