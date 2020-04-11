@@ -22,40 +22,19 @@ La vérité est qu'il est un magicien à la puissance colossale devenu fou et qu
 
 ![](https://vignette.wikia.nocookie.net/warhammer40k/images/6/62/Patriarch.jpg/revision/latest?cb=20180215061625)
 
-### Coutumes
+### Apparence et style
 
-#### Principes de la faction
-????? La grande majorité des combattants sont créés dans les cuves de reproduction et ne sont pas des humains. Ils ne nécessitent donc pas d'humains pour être produits.
+#### Vestimentaire
 
-Capacités journalières : 
- * création d'une secte genestealer dans un quartier ennemi. Cette secte augmente votre niveau de propagande contre cette faction de 400%. Elle ne peut être éliminée que par une [purge](Purge) de cet ennemi (50% de chance de réussite)
+#### Architecture
+Les tyranides habitent dans la quartier de Saint Ouen. Ils vivent surtout sous-terre. On dit que la plupart de leurs population vit dans des grottes et des tunnels y comrpis sous les quartiers des autres coteries.
 
-#### Commandements
+Comment sont leurs maisons, leurs temples...?
 
-Contient les éléments de commandements qui sont accessibles à cette faction en plus des éléments habituels accessibles à toutes.
+#### Musiques et sons associés
 
+### Influence et rôle politique
 
-
-### Lois typiques
-
-(éventuellement spécifiques à eux mais pas forcément)
-
-
-### Armée
-* Prince tyranide
-* Carnifex
-* Lictors
-* Genestealers
-* Gargouilles
-* Termagants
-* Rôdeurs
-* Biovores
-* Magus
-* Hybrides genestealers
-
-### Liste de descriptions
-Ce sont des sortes de tags qui décrivent la faction et si elle est sensible à telle ou telle action.
-
-* nature 
-* "croyant en Dieu"(théoquelque chose??) 
-* mutant (poussant à une forte modification de l'humanité)
+ * Quels métiers ont-t'ils pour habitude d'exercer ? 
+ * quelle influence ont-t'ils sur le consule t sur les autres coteries ?
+ * Ont-t'ils des alliés ?
