@@ -30,18 +30,19 @@ Cortez le légendaire explorateur
 Espagne de la renaissance mais combiné avec du matériel moderne. Leurs armures stylisées étant à la fois une protection militaire et une protection contre les dangers des terres mortes.
 
 Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisée y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
+### Apparence et style
 
-### Coutumes
+#### Vestimentaire
 
-#### Principes de la faction
+#### Architecture
+Les conquistadors ont leur quartier principal à Honfleur. En bord de mer pour faciliter leurs expéditions. Ils ont aussi des colonies en des points multiples d'Extremis.
+ 
+Comment sont leurs maisons, leurs temples...?
 
-#### Commandements
+#### Musiques et sons associés
 
-### Armée
+### Influence et rôle politique
 
-### Lois typiques
-
-### Liste de descriptions
-* "croyant en Dieu"(théoquelque chose??) 
-* aventureux
-* guerriers
+ * Quels métiers ont-t'ils pour habitude d'exercer ? 
+ * quelle influence ont-t'ils sur le consule t sur les autres coteries ?
+ * Ont-t'ils des alliés ?
