@@ -3,9 +3,9 @@
 # Univers
 ##  - [Humanité](Humanité)
 ### --  [La technologie](La-Technologie)
-##   [La ville](La-ville)
-###       [Les quartiers](Les-quartiers)
-##   [Les Coteries](Coteries)
+## -  [La ville](La-ville)
+### -- [Les quartiers](Les-quartiers)
+## - [Les Coteries](Coteries)
 
 # Base du jeu
 ## But et système
