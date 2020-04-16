@@ -37,6 +37,6 @@ L'influence majeure des transhumanistes est leur dans leurs créations technolog
 
 De leur côté les transhumanistes font face à une situation anarchique. Chacun étant obsédé par soit et par sa propre puissance la loi est rarement simple à faire respecter et même quand elle l'est la rapacité des membres de la coterie est légendaire. C'est pourquoi les membres des autres coteries sont très appréciés quand ils ont une éthique forte. Les croisés francs par exemple sont omniprésents à la défense dans tout ce qui concerne la défense. Souvent cybernétiquement augmentés ils combinent leur entrainement martial avec la technologie la plus avancée. Si on ajouté leur éthique extrême ce sont sans nul doute les meilleurs policiers du monde.
 
- * Quels métiers ont-t'ils pour habitude d'exercer ? 
- * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
- * Ont-t'ils des alliés ?
+![](https://i.pinimg.com/564x/f7/bb/6a/f7bb6ad19a100a67f6060d0d8f54f890.jpg)
+
+Les transhumanistes favorisent tous les métiers qui concernent la science et le commerce. Ils importent massivement tout ce qui est produit de première nécessité, ainsi que l'énergie.
