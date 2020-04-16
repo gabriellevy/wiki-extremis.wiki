@@ -1,14 +1,18 @@
 ### Idéologie
-Les transhumanistes sont la coterie qui embrasse le plus la technologie moderne surtout dans tout ce qui s'applique à la transformation de l'humain. Ils s'obsèdent en particulier pour la cybernétique et les modifications génétiques et ils sont très loins en avance sur tout ce qui se fait à ce sujet. Comme leur but ultime est d'améliorer l'homme de toutes les manières possibles ils ne sont pas avares de leurs inventions et les proposent à tous ceux qui les souhaitent. Au juste prix bien sûr car ce sont des commerçants féroces. C'est une nécessité car leurs activités ont l'énorme défaut d'être extrêmement consommatrices en énergie qui est une ressources rare et chère sur Extremis.
+Les transhumanistes sont la coterie qui embrasse le plus la technologie moderne surtout dans tout ce qui s'applique à la transformation de l'humain. Ils s'obsèdent en particulier pour la cybernétique et les modifications génétiques et ils sont très loins en avance sur tout ce qui se fait à ce sujet. Comme leur but ultime est d'améliorer l'homme de toutes les manières possibles ils ne sont pas avares de leurs inventions et les proposent à tous ceux qui les souhaitent. Au juste prix bien sûr car ce sont des commerçants féroces. C'est une nécessité car leurs activités ont l'énorme défaut d'être dévoreuses d'énergie, qui est une ressources rare et chère sur Extremis.
 
 #### Doctrine sur la magie
-Les transhumanistes considèrent la magie comme une pratique complètement dépassée et peu fiable et n'ont que dédain pour son usage. Néanmoins elle agit sur eux cmme sur tout le monde et épouse leurs croyances. C'est ainsi que le corps des transhumanites à tendance à rès rarement rejeter les greffes cybernétiques et que leur ADN est très malléable au point que les mutations qu'ils s'infligent volontairement sont souvent plus dues à leur propre volonté qu'à leur science.
+Les transhumanistes considèrent la magie comme une pratique complètement dépassée et peu fiable et n'ont que dédain pour son usage. Néanmoins elle agit sur eux cmme sur tout le monde et épouse leurs croyances. C'est ainsi que le corps des transhumanistes à tendance à rès rarement rejeter les greffes cybernétiques et que leur ADN est très malléable au point que les mutations qu'ils s'infligent volontairement sont souvent plus dues à leur propre volonté qu'à leur science.
 
 #### Technologie
-Cybernétique, génétique et biotechnologie.
+Cybernétique, génétique et biotechnologie. 
+
+Les mutants sont relativement courants chez eux mais ce sont surtout des cyborgs qu'on voit à tous les coins de rue. En fait quand un transhumaniste n'a pas d'implants visibles c'est soit qu'il est pauvre, soit qu'il est tellement riche qu'il a les moyens d'avoir des implants reproduisant à la perfection la forme humaine.
 
 #### profils types attirés par cette idéologie
-Les ambitieux, les narcissiques, ceux qui souhaitent se dépasser, les mals dans leur peau
+Les ambitieux, les narcissiques, ceux qui souhaitent se dépasser. Les mals dans leur peau obsédés par l'idée que la technologie les rendra meilleur sont aussi très courants. Ce qui caractérise le plus le transhumaniste est qu'il méprise le présent et sa propre forme. Il a une brève période d'euphorie après l'achat d'un nouvel implant ou d'une nouvelle mutation puis sera rapidement à nouveau insatisfait. 
+
+Les transhumanistes fabriquent et sonsomment une variété infinie de drogues. Elles leurs servent à entretenir leurs implants, à améliorer leurs performances physiques ; et surtout à combattre la dépression et le mépris de soit, fléau de leur coterie.
 
 ### Fondateur
 
