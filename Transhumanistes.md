@@ -9,6 +9,8 @@ Cybernétique, génétique et biotechnologie.
 
 Les mutants sont relativement courants chez eux mais ce sont surtout des cyborgs qu'on voit à tous les coins de rue. En fait quand un transhumaniste n'a pas d'implants visibles c'est soit qu'il est pauvre, soit qu'il est tellement riche qu'il a les moyens d'avoir des implants reproduisant à la perfection la forme humaine.
 
+![](https://i.pinimg.com/564x/94/42/71/944271ebfc782c2eaa00d8eb0b303a96.jpg)
+
 #### profils types attirés par cette idéologie
 Les ambitieux, les narcissiques, ceux qui souhaitent se dépasser. Les mals dans leur peau obsédés par l'idée que la technologie les rendra meilleur sont aussi très courants. Ce qui caractérise le plus le transhumaniste est qu'il méprise le présent et sa propre forme. Il a une brève période d'euphorie après l'achat d'un nouvel implant ou d'une nouvelle mutation puis sera rapidement à nouveau insatisfait. 
 
