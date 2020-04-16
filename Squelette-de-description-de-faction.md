@@ -26,7 +26,7 @@ Personnages en recherche de faction :
 #### Vestimentaire
 
 #### Architecture
-Quel est leurs quartier ?
+Quel est leur quartier ?
 Comment sont leurs maisons, leurs temples...?
 
 #### Musiques et sons associés
