@@ -22,6 +22,19 @@ Cyberpunk
 #### Vestimentaire
 
 #### Architecture
+Quartier de la défense.
+
+Ce qui se rapproche le plus d'un temple chez eux est le musée de l'homme et de son évolution. L'histoire y est présenté comme une évolution constante vers l'avènement du surhomme transhumain dont l'avènement est toujours proclammé pour des 20 ans au plus tard.
+
 New York 2099.
 
 #### Musiques et sons associés
+
+
+### Influence et rôle politique
+
+L'influence majeure
+
+ * Quels métiers ont-t'ils pour habitude d'exercer ? 
+ * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
+ * Ont-t'ils des alliés ?
