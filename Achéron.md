@@ -21,7 +21,9 @@ angoissés, ambitieux, opportunistes, sournois, fou
 
 ### Fondateur
 
-Sophet Drahas ?
+Sophet Drahas, le premier immortel. Si vieux que pour rester en vie il a progressivement du sacrifier tout ce qu'il possédait aux Dieux noir. La beauté de son corps, sa femme, sa santé mentale, sa liberté même, car il ne peut plus quitter son trône. Il est maintenant piégé pour l'éternité dans les souterrains de la coterie du bélier. Il ne lui reste plus que la vie et un pouvoir qui terrifie même ses plus fidèles serviteurs. Malgré ce destin terrible il reste le modèle des nécromanciens qui rejoignent le bélier : l'immortalité et le pouvoir incarné.
+
+![](https://3.bp.blogspot.com/-pEgA9ua7CUY/Uw_eHUkK9DI/AAAAAAAAOHk/thvr68hkC8g/s1600/sophetportrait.jpg)
 
 ### Apparence et style
 
