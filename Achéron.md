@@ -16,7 +16,10 @@ Les achéronnais n'ont que peu d'intérêt pour la technologie. Ils ne la rejett
 
 #### profils types attirés par cette idéologie
 
-Les achéronnais sont très nombreux mais seule une minorité a atteint le stade que tous veulent atteindre : devenir une liche immortelle. Cette ambition rythme toute la vie des achéronnais au point que la nécromancie est leur obsession à tous. Déjà dangereuse pour l'esprit, cette magie est en plus pratiquée est dans un tel environnement de concurrence que beaucoup deviennent fous bien avant d'atteindre leur but. Même les immmortels qui ont su maîtriser la magie des ténèbres deviennent souvent souvent fous de part les millénaires de vie qu'ils traversent.
+Les achéronnais sont très nombreux mais seule une minorité a atteint le stade que tous veulent atteindre : devenir une liche immortelle. Cette ambition rythme toute la vie des achéronnais au point que la nécromancie est leur obsession à tous. Déjà dangereuse pour l'esprit, cette magie est en plus pratiquée dans un tel environnement de concurrence que beaucoup deviennent fous bien avant d'atteindre leur but. Même les immmortels qui ont su maîtriser la magie des ténèbres perdent souven l'esprit après quelques siècles d'exposition aux ténèbres. Bien plus nombreux sont ceux qui ont atteint l'immortalité mais comme de simples spectres presque dénués de consistance et qui vivent dans la peur constante de disparaître tant leur matérialité même dépend de la magie qui les environne et de ce qui reste de leur volonté.
+
+
+
 angoissés, ambitieux, opportunistes, sournois, fou
 
 ### Fondateur
@@ -25,12 +28,16 @@ Sophet Drahas, le premier immortel. Si vieux que pour rester en vie il a progres
 
 ![](https://3.bp.blogspot.com/-pEgA9ua7CUY/Uw_eHUkK9DI/AAAAAAAAOHk/thvr68hkC8g/s1600/sophetportrait.jpg)
 
+Moins vieux mais tout aussi éternel et bien plus actif, le personnage politique le plus actif d'Achéron est le nécromancien Asura de Sarlath. Toujours au bord de devenir un simple spectre si son attention se relâche il vit dans la peur de sa disparition et dans la haine de ce qui vit. Les achéronnais se plaisent à envoyer cet être siéger à la tour de la convention tant il révèle à tous l'étendue de leur pouvoir. Capable de traverser les murs sans même y penser, de voler, de tordre la réalité par sa volonté, il se murmure qu'il a fait un pacte avec les élémentaire de l'air et parcourt leur domaine quand il le souhaite.
+
 ### Apparence et style
 
 #### Vestimentaire
 
 #### Architecture
-Quel est leur quartier ?
+
+Les achéronnais n'aiment pas les autres coteries et les autres coteries non seulement les détestent mais en ont peur. Même si la loi les autorise à s'installer où ils le souhaitent ils ont tout de même fini par s'éloigner énormément du coeur d'Extremis et se trouvent à Verdun et dans ses environs. Sans doute que l'ancienne odeur de mort les a attirés, ainsi que les ossuaires qui leur permettent d'invoquer des cohortes d'escalves squelettes facilement.
+
 Comment sont leurs maisons, leurs temples...?
 
 #### Musiques et sons associés
