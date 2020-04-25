@@ -1,6 +1,6 @@
 ### Idéologie
 
-La coterie d'Achéron a un principe d'une terrifiante clarté : la vie est dépassée. Il est temps que l'humanité dépasse ce stade et entre dans la non vie éternelle derrière le bienveillant guide qu'est la magie des ténèbres.
+La coterie d'Achéron a un principe d'une terrifiante clarté : la vie est surfaite. Il est temps que l'humanité dépasse ce stade et entre dans la non vie éternelle derrière le bienveillant guide qu'est la magie des ténèbres.
 
 Si il y a une coterie qui terrifie toutes les autres au point qu'elles seraient prêtes à toutes s'allier pour la détruire c'est bien la coterie des mort-vivants d'Achéron. Cruels, ténébreux, contre-natures, immortels, toujours au bord de la folie, les grands maître de l'ordre du bélier d'Achéron sont des personnages qui inspirent une terreur et une haine aussi mortelles l'une que l'autre. Heureusement pour eux les règles de la constituion sont claires et scrupuleusement respectées par la coterie. Peu importe qu'ils soient suspectées des pires plans.
 
@@ -10,21 +10,18 @@ Tout le fonctionnement d'Ahéron se base sur la magie des ténèbres. Ils sont p
 
 L'essentiel de leur pouvoir en dépend aussi car les mort-vivants esclaves sont essentiels à ce que la coterie conserve un semblant d'économie.
 
-Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
 
 #### Technologie
-Laquelle utilisent-ils ? En quelle quantité ?
+Les achéronnais n'ont que peu d'intérêt pour la technologie. Ils ne la rejettent pas pour autant mais sont complètement dépendants des autres coterie pour tout ce qui est ingéniérie complexe.
 
 #### profils types attirés par cette idéologie
-(personnalité, sexe, physique etc...)
+
+Les achéronnais sont très nombreux mais seule une minorité a atteint le stade que tous veulent atteindre : devenir une liche immortelle. Cette ambition rythme toute la vie des achéronnais au point que la nécromancie est leur obsession à tous. Déjà dangereuse pour l'esprit, cette magie est en plus pratiquée est dans un tel environnement de concurrence que beaucoup deviennent fous bien avant d'atteindre leur but. Même les immmortels qui ont su maîtriser la magie des ténèbres deviennent souvent souvent fous de part les millénaires de vie qu'ils traversent.
+angoissés, ambitieux, opportunistes, sournois, fou
 
 ### Fondateur
-Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, en particulier les personnages politiques de la révolution française.
 
-Personnages en recherche de faction : 
-* Fouché : faction basée sur la sournoiserie dont a valeur de base est l'adaptation et l'absence de scrupule
-* Robespierre : partage, frugalité, religion
-* 
+Sophet Drahas ?
 
 ### Apparence et style
 
