@@ -44,8 +44,4 @@ Comment sont leurs maisons, leurs temples...?
 
 ### Influence et rôle politique
 
-La magie d'Achéron est une des plus puisantes du monde et il n'y a aucun doute qu'elle a des applications très nombreuse au delà même de la non vie. Par exemple leurs portails ténébreux sont les meilleurs systèmes de téléportation du monde. Le problème est qu'ils nécessitent toujours la présence d'un nécromancien pour fonctionner et que ces personnages sont presque universellement détestés.
-
- * Quels métiers ont-t'ils pour habitude d'exercer ? 
- * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
- * Ont-t'ils des alliés ?
+La magie d'Achéron est une des plus puisantes du monde et il n'y a aucun doute qu'elle a des applications très nombreuse au delà de la non vie. Par exemple leurs portails ténébreux sont les meilleurs systèmes de téléportation qui soient. Le problème est qu'ils nécessitent toujours la présence d'un nécromancien pour fonctionner et que ces personnages sont presque universellement détestés.
