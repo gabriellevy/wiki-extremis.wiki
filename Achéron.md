@@ -12,7 +12,10 @@ L'essentiel de leur pouvoir en dépend aussi car les mort-vivants esclaves sont 
 
 
 #### Technologie
-Les achéronnais n'ont que peu d'intérêt pour la technologie. Ils ne la rejettent pas pour autant mais sont complètement dépendants des autres coterie pour tout ce qui est ingéniérie complexe.
+Les achéronnais n'ont en général que peu d'intérêt pour la technologie. Ils ne la rejettent pas pour autant mais sont complètement dépendants des autres coterie pour tout ce qui est ingéniérie complexe. Un seul domaine les intéresse et comme toujours c'est celui qu'ils jugent le plus apte à les rapprocher de l'immortalité. Il s'agit de ce qu'ils appelent la technomancie. Une conception de l'informatique mêlée à la magie qui leur permet de contrôler les flux de donnée par la pensée, voire même, au niveau le plus élevé, de devenir données eux-mêmes et de se déplacer dans le réseau. Les achéronnais affirment avoir déjà atteint ce but et que plusieurs d'entre eux vivent dans le réseau informatique mondial pour l'éternité. C'est néanmoins impossible à prouver car le corps de ces technomancien est retrouvé sans vie  et leurs "apparitions" sur des écrans d'ordinateurs ont plus l'air de facéties de hackers que de vraies apparitions issues de technomanciens virtuels. Néanmoins certains éléments ont été jugés suffisants pour que le consul  ouvre une enquête. En effet à chaque tentative de création d'un réseau informatique dans la coterie des [croisés](croisés), un virus informatique a compromis le projet. Un virus si redoutable qu'il semblait doué d'intelligence et de malignité. Il s'est par exemple attaqué immédiatement aux appareils de survie des hopitaux croisés, causant des centaines de morts. Si on ajoute que les croisés sont les pires ennemis des Acéronais on est en droit de s'inquiéter.
+
+![](https://comicvine1.cbsistatic.com/uploads/scale_medium/10/101073/2085735-sp.png)
+(cf Nécrotek et Devargas fever de Fatalis 2099)
 
 #### profils types attirés par cette idéologie
 
