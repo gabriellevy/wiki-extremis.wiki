@@ -17,6 +17,8 @@ Les ambitieux, les narcissiques, ceux qui souhaitent se dépasser. Les mal dans 
 Les transhumanistes fabriquent et consomment une variété extrême de drogues. Elles leurs servent à entretenir leurs implants, à améliorer leurs performances physiques ; et surtout à combattre la dépression et le mépris de soi, fléau de leur coterie.
 
 ### Fondateur
+Essayer de trouver un révolutionnaire obsédé par le progrès et le libéralisme.
+Turgot ? Dupont de Nemours, Abeille, Condorcet et Lavoisier ? (Physiocrates)
 
 ### Apparence et style
 Cyberpunk
