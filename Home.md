@@ -25,7 +25,7 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 ### [Squelette de base de coterie](Squelette-de-description-de-faction)
 #### [Transhumanistes](Transhumanistes)
 #### [Tyranides](Tyranides)
-#### [Croisade Franque](Croisade-Franque)
+#### [Templiers](Templiers)
 #### [Esprit de la nature](Esprit-de-la-nature)
 #### [Celtes](Celtes)
 #### [Orks](Orks)
