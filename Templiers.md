@@ -1,13 +1,11 @@
-[Comment justifier le militarisme si la guerre est interdite ? Reprendre la terre sainte dans les terres désolées ?]
-
 ### Fondateur
-Louis IX est le fondateur spirituel de la croisade franque car c'est lui le premier a su unir l'aristocratie guerrière franque avec l'église chrétienne. Il est mort de puis longtemps mais a été canonisé par l'église et est vénéré comme saint par tous les francs. 
+Louis IX est le fondateur spirituel des templiers. Même si il n'étais pas officiellemen templier et ne les a pas créé directement c'est lui le premier a su unir l'aristocratie guerrière franque avec l'église chrétienne. Il est mort de puis longtemps mais a été canonisé par l'église et est vénéré comme saint par tous les francs templiers.
 
 Il se joint parfois comme saint vivant aux batailles ou aux messes.
 
 ### Idéologie
 
-Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque.
+Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostenttation mais l'enrichissement n'est pas interdit, surtout lorsqu'il est utilisé pour financer les nombreux hpoitaux de l'ordre. Ainsi les templiers sont aussi mercenaires et agents de sécurité au sens large.
 
 #### Doctrine sur la magie
 Les croisés utilisent leur foi pour invoquer des miracles divins par leur prière. Il se renforcent par leur dévotion, leur humilité, et leur souffrance.
@@ -29,3 +27,5 @@ Les croisés vivent dans la quartier Saint-Denis. L'ancienne basilique, miracule
 
 ### Influence et rôle politique
 Les croisés combinant une grande maîtrise des compétences guerrière et un code de l'honneur très strict ils sont très recherchés pour tout ce qui concerné la sécurité au sens large. Ils sont sur-représentés dans la police et l'armée et sont très souvent gardes ou vigiles pour les coteries plus riches. Bien sûr ils adaptent leurs costumes et leur manière d'agir quand ils travaillent dans des quartiers aussi étranges que celui des transhumanistes par exemple. La vraie valeur du croisé est dans son cœur, pas dans son apparence.
+
+Parallèlement, étant à la fois militairement forts et profondément honnêtes ils ont été très souvent utilisés pour surveiller des objets préciaux. Au point qu'au lieu de travailler pour les banques et dépôts d'autres coteries ils ont fini par crééer les leurs. Ils sont maintenant un institut financier très solide et très fiable en particulier pour la garder d'objets précieux ainsi que pour le transport de ces mêmes objets n'importe où sur Extremis.
