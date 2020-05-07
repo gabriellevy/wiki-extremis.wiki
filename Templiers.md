@@ -19,6 +19,7 @@ La foi ne peut être utilisée que pour rendre le monde meilleur et qespérer en
 ### Apparence et style
 
 #### Vestimentaire
+Les templiers portent des tuniques blanches plus ou moins longues et ont souvent des armures et des membres bioniques. Ils sont rarement richement habillés car c'est contraire à leurs voeux mais savent se plier à l'habillement du lieu où ils sont employés. La seule règle stricte qu'ils appliquent à la lettre est le port d'une croix rouge sur leurs vêtements. Parfois sur la poitrine mais le plus souvent plus discrètement, sur l'épaule par exemple. Par ordre du pape eux seuls peuvent porter cette croix et les contrevenants risquent gros car les templiers défendent leur réputation plus que leur vie. Ainsi cette marque est reconnu dans tout Extremis comme le symbole d'un guerrier honorable à qui chacun peut se fier.
 
 #### Architecture
 Les croisés vivent dans la quartier Saint-Denis. L'ancienne basilique, miraculeusement conservée, est leur bien le plus précieux et aucun non initié ne peut l'approcher.
