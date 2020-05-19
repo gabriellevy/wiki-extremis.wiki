@@ -4,4 +4,4 @@ En son cœur mais aussi dans tout le complexe via ses ramifications se trouve le
 
 Sous bien des rapports ce système a été une grande réussite puisque depuis 150 ans qu'il est en place le monde n'a plus connu de guerre mondiale lui qui en subissait une tous les vingt ans en moyenne. Bien sûr pour en arriver là la constitution a du prendre en compte le fanatisme et la violence des habitants de ce monde et la canaliser via le système des [coteries](coteries) et des [tournois de bataille](tournois-de-bataille).
 
-La tour de la convention est entourée par six [quartiers administratifs](Quartiers-administratifs) chacun habité et dominé par une des six [factions majeures](Factions-majeures).
+La tour de la convention est entourée par six [quartiers administratifs](Les-Quartiers) chacun habité et dominé par une des six [Coteries Majeures](Coteries-Majeures).
