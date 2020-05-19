@@ -2,6 +2,6 @@ La tour de la convention est un gratte ciel gigantesque de plus d'un kilomètre 
 
 En son cœur mais aussi dans tout le complexe via ses ramifications se trouve le [Consul](Consul). Le consul est une IA conçue elle aussi par l'alliance des factions dont le rôle unique est de veiller à la bonne application de la [constitution planétaire](constitution-planétaire). Tout manquement à cette constitution est puni par une armée de robots tueurs voir par l'anéantissement nucléaire si nécessaire.
 
-Sous bien des rapports ce système a été une grande réussite puisque depuis 150 ans qu'il est en place le monde n'a plus connu de guerre mondiale lui qui en subissait une tous les vingt ans en moyenne. Bien sûr pour en arriver là la constitution a du prendre en compte le fanatisme et la violence des habitants de ce monde et la canaliser via le système des [factions](factions) et des [tournois de bataille](tournois-de-bataille).
+Sous bien des rapports ce système a été une grande réussite puisque depuis 150 ans qu'il est en place le monde n'a plus connu de guerre mondiale lui qui en subissait une tous les vingt ans en moyenne. Bien sûr pour en arriver là la constitution a du prendre en compte le fanatisme et la violence des habitants de ce monde et la canaliser via le système des [coteries](coteries) et des [tournois de bataille](tournois-de-bataille).
 
 La tour de la convention est entourée par six [quartiers administratifs](Quartiers-administratifs) chacun habité et dominé par une des six [factions majeures](Factions-majeures).
