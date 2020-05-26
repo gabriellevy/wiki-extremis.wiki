@@ -40,5 +40,7 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 #### [Cathares](Cathares)
 #### [Elfes](Elfes)
 #### [Achéron](Achéron)
+#### [Russes](Russes)
+#### [Russes](Russes)
 
 ## [Programmation](Programmation)
