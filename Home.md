@@ -29,17 +29,20 @@ Ensemble des règles que doit suivre la culture du joueur. En créer et les modi
 
 # Coteries
 ### [Squelette de base de coterie](Squelette-de-description-de-faction)
+avancés : 
 #### [Transhumanistes](Transhumanistes)
-#### [Tyranides](Tyranides)
+#### [Elfes](Elfes)
 #### [Templiers](Templiers)
+#### [Orks](Orks)
+#### [Conquistadors](Conquistadors)
+a du potentiel : 
+#### [Tyranides](Tyranides)
+#### [Achéron](Achéron)
+boarf:
 #### [Esprit de la nature](Esprit-de-la-nature)
 #### [Celtes](Celtes)
-#### [Orks](Orks)
 #### [Coterie des chats](Coterie-des-chats)
-#### [Conquistadors](Conquistadors)
 #### [Cathares](Cathares)
-#### [Elfes](Elfes)
-#### [Achéron](Achéron)
 #### [Russes](Russes)
 
 ## [Programmation](Programmation)
