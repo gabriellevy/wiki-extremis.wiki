@@ -1,10 +1,9 @@
 ### Idéologie
-pourvoir du mot, chrétiens protestants, dominateurs depuis l'ombre
+* pourvoir du mot, puissance du mensonge, relativité de la réalité, chrétiens protestants, dominateurs depuis l'ombre, tout s'achète
+* profondément élitiste : grosse différence entre les riches entrepreneurs et écrivains et les prolétaires
 
 #### Doctrine sur la magie
-Les victoriens sont les maîtres de la manipulation de l'esprit par la magie. Selon leur vision du monde le meilleur moyen de diriger le monde n'est pas de vaincre directement ses ennemis mais de les manipuler pour qu'ils se battent les uns les autres tout en les persuadant de leur propre infériorité vis à vis des Victoriens.
-
-Leurs meilleurs magiciens sont donc leurs écrivains et diplomates ainsi que leur redoutables espions.
+Les victoriens sont les maîtres de la manipulation de l'esprit par la magie. Selon leur vision le meilleur moyen de diriger le monde n'est pas de vaincre directement ses ennemis mais de les manipuler pour qu'ils se battent les uns les autres tout en les persuadant de leur propre infériorité vis à vis des Victoriens. Cette magie modifie le réel de nombreuses manières mais la plus efficace est par une rhétorique et une production artistique de haute qualité qui réécrit la vérité au point que le responsable de la réécriture finit par se convaincre lui-même. Leurs meilleurs magiciens sont donc leurs écrivains et diplomates ainsi que leur redoutables espions.
 
 #### Technologie
 La technologie des Victoriens fonctionne à base de vapeur et de machineries métalliques solides et fiables. Ainsi, même si leur niveau technologie est loin d'être le meilleur parmi les coteries, il est néanmoins extrêmement fiable, durable et relativement peu gourmand en énergie.
