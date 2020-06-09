@@ -16,12 +16,7 @@ Laquelle utilisent-ils ? En quelle quantité ?
 Et comment cette coterie les transforme-t'elle ?
 
 ### Fondateur
-Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, en particulier les personnages politiques de la révolution française.
-
-Personnages en recherche de faction : 
-* Fouché : faction basée sur la sournoiserie dont a valeur de base est l'adaptation et l'absence de scrupule
-* Robespierre : partage, frugalité, religion
-* 
+Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, par exemple les personnages politiques de la révolution française.
 
 ### Apparence et style
 
