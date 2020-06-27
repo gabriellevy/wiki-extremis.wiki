@@ -6,7 +6,7 @@ Si il y a une coterie qui terrifie toutes les autres au point qu'elles seraient 
 
 #### Doctrine sur la magie
 
-Tout le fonctionnement d'Achéron se base sur la magie des ténèbres. Ils sont probablement la coterie qui a le plus rapproché l'utilisation de la magie d'une science fiable. Il faut dire que d'elle dépend ce qui leur tient le plus à cœur : l'immortalité.
+Tout le fonctionnement d'Achéron se base sur la magie des ténèbres. Ils sont probablement la coterie qui a le plus rapproché l'utilisation de la magie d'une science fiable. Il faut dire que c'est d'elle que dépend ce qui leur tient le plus à cœur : l'immortalité.
 
 L'essentiel de leur pouvoir en dépend aussi car les mort-vivants esclaves sont essentiels à ce que la coterie conserve un semblant d'économie.
 
