@@ -7,10 +7,10 @@ Il se joint parfois comme saint vivant aux batailles ou aux messes.
 
 ### Idéologie
 
-Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation mais l'enrichissement n'est pas interdit, surtout lorsqu'il est utilisé pour financer les nombreux hpoitaux de l'ordre. Ainsi les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques.
+Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation mais l'enrichissement n'est pas interdit, surtout lorsqu'il est utilisé pour financer les nombreux hopitaux de l'ordre. Ainsi les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques.
 
 #### Doctrine sur la magie
-Les croisés utilisent leur foi pour invoquer des miracles divins par leur prière. Il se renforcent par leur dévotion, leur humilité, et leur souffrance. Quand ils sont nombreux et que leur dévotion est particulièrement forte ils sont même capables d'invoquer des anges ou des saint vivants.
+Les croisés utilisent leur foi pour invoquer des miracles divins par leurs prières. Il se renforcent par leur dévotion, leur humilité, et leur souffrance. Quand ils sont nombreux et que leur dévotion est particulièrement forte ils sont même capables d'invoquer des anges ou des saint vivants.
 
 La foi ne peut être utilisée que pour rendre le monde meilleur et espérer en tirer des bénéfices personnels est un sacrilège.
 
@@ -19,14 +19,15 @@ La foi ne peut être utilisée que pour rendre le monde meilleur et espérer en 
 ### Apparence et style
 
 #### Vestimentaire
-Les templiers portent des tuniques blanches plus ou moins longues et ont souvent des armures et des membres bioniques. Ils sont rarement richement habillés car c'est contraire à leurs voeux mais savent se plier à l'habillement du lieu où ils sont employés. La seule règle stricte qu'ils appliquent à la lettre est le port d'une croix rouge sur leurs vêtements. Parfois sur la poitrine mais le plus souvent plus discrètement, sur l'épaule par exemple. Par ordre du pape eux seuls peuvent porter cette croix et les contrevenants risquent gros car les templiers défendent leur réputation plus que leur vie. Ainsi cette marque est reconnu dans tout Extremis comme le symbole d'un guerrier honorable à qui chacun peut se fier.
+Les templiers portent des tuniques blanches plus ou moins longues et ont souvent des armures et des membres bioniques. Ils sont rarement richement habillés car c'est contraire à leurs vœux mais savent se plier à l'habillement du lieu où ils sont employés. La seule règle stricte qu'ils appliquent à la lettre est le port d'une croix rouge sur leurs vêtements. Parfois sur la poitrine mais le plus souvent plus discrètement, sur l'épaule par exemple. Par ordre du pape eux seuls peuvent porter cette croix et les contrevenants risquent gros car les templiers défendent leur réputation avec bien plus de férocité que leur propre vie. Ainsi cette marque est reconnu dans tout Extremis comme le symbole d'un guerrier honorable à qui chacun peut se fier.
+![](https://raw.githubusercontent.com/gabriellevy/destinExtremis/master/images/croisade_franque/croix_rouge.jpg)
 
 #### Architecture
-Les croisés vivent dans le quartier Saint-Denis. L'ancienne basilique, miraculeusement conservée, est leur bien le plus précieux et aucun non initié ne peut l'approcher. Il ont aussi plusieurs commanderies dans le monde qui sont tout à la fois des lieux saints, des forteresses, et des banques où les gens peuvent entreproser leurs richesses.
+Les croisés vivent dans le quartier Saint-Denis. L'ancienne basilique, miraculeusement conservée, est leur bien le plus précieux et aucun non initié ne peut l'approcher. Il ont aussi plusieurs commanderies dans le monde qui sont tout à la fois des lieux saints, des forteresses, et des banques où les gens peuvent entreposer leurs richesses.
 
 #### Musiques et sons associés
 
 ### Influence et rôle politique
 Les croisés combinant une grande maîtrise des compétences guerrière et un code de l'honneur très strict ils sont très recherchés pour tout ce qui concerné la sécurité au sens large. Ils sont sur-représentés dans la police et l'armée et sont très souvent gardes ou vigiles pour les coteries plus riches. Bien sûr ils adaptent leurs costumes et leur manière d'agir quand ils travaillent dans des quartiers aussi étranges que celui des transhumanistes par exemple. La vraie valeur du croisé est dans son cœur, pas dans son apparence.
 
-Parallèlement, étant à la fois militairement forts et profondément honnêtes ils ont été très souvent utilisés pour surveiller des objets précieux. Au point qu'au lieu de travailler pour les banques et dépôts d'autres coteries ils ont fini par crééer les leurs. Ils sont maintenant un institut financier très solide et très fiable en particulier pour la garde d'objets précieux ainsi que pour le transport de ces mêmes objets n'importe où sur Extremis. A cause de cette fonction et de leur foi proche les templiers travaillent souvent en accord avec les [conquistadors](conquistadors).
+Parallèlement, étant à la fois militairement forts et profondément honnêtes ils ont été très souvent utilisés pour surveiller des objets précieux. Au point qu'au lieu de travailler pour les banques et dépôts d'autres coteries ils ont fini par créer les leurs. Ils sont maintenant un institut financier très solide et très fiable en particulier pour la garde d'objets précieux ainsi que pour le transport de ces mêmes objets n'importe où sur Extremis. A cause de cette fonction et de leur foi commune les templiers travaillent souvent en accord avec les [conquistadors](conquistadors). Même si la violence et la cupidité de ces derniers créent souvent des dissensions dans cette alliance.
