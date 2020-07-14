@@ -1,6 +1,6 @@
 Les tyranides sont originellement des créatures extra-terrestre insectoïdes. Un œuf de cette espèce est tombée sur la terre au cours du XXIème siècle. L’œuf s'est rapidement transformé en une énorme larve qui contre toute attente est parvenue à se nourrir, à survivre dans un environnement hostile et à se développer jusqu'à atteindre le stade de la reproduction. Cette créature était un éclaireur de sa race, envoyé à travers le cosmos pour trouver des planètes habitables et s'y implanter. Pour cette raison elle a un cycle de reproduction unique : elle cherche la créature la plus prometteuse de la planète et lui implante son matériel génétique par morsure. 
 
-![Le tyranide originel](https://wh40k-fr.lexicanum.com/wiki/Fichier:Hormagaunt2.jpg)
+![Le tyranide originel](https://wh40k-fr.lexicanum.com/mediawiki/images/7/74/Hormagaunt2.jpg)
 
 Tout en lui restant accrochée elle crée alors un cocon d'où émergera un hybride conçu pour s'adapter le mieux possible à son nouvel environnement. Cette hybride a toutes les caractéristiques extérieures d'un humain mais son esprit est profondément extraterrestre et son objectif unique est la domination de la planète sur laquelle il est tombé pour l'offrir à son espèce.
 
