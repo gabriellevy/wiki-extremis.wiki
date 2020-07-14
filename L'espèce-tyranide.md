@@ -1,1 +1,17 @@
-youpi espèce
+Les tyranides sont originellement des créatures extra-terrestre insectoïdes. Un œuf de cette espèce est tombée sur la terre au cours du XXIème siècle. L’œuf s'est rapidement transformé en une énorme larve qui contre toute attente est parvenue à se nourrir, à survivre dans un environnement hostile et à se développer jusqu'à atteindre le stade de la reproduction. Cette créature était un éclaireur de sa race, envoyé à travers le cosmos pour trouver des planètes habitables et s'y implanter. Pour cette raison elle a un cycle de reproduction unique : elle cherche la créature la plus prometteuse de la planète et lui implante son matériel génétique par morsure. 
+
+![Le tyranide originel](https://wh40k-fr.lexicanum.com/wiki/Fichier:Hormagaunt2.jpg)
+
+Tout en lui restant accrochée elle crée alors un cocon d'où émergera un hybride conçu pour s'adapter le mieux possible à son nouvel environnement. Cette hybride a toutes les caractéristiques extérieures d'un humain mais son esprit est profondément extraterrestre et son objectif unique est la domination de la planète sur laquelle il est tombé pour l'offrir à son espèce.
+
+plus de cent ans plus tard ce cycle  de reproduction s'était reproduit un milliard de fois et la planète était en grand danger. Ce fut le temps de [la grande contamination](La-grande-contamination).
+
+## Les hybrides tyranides
+
+En un sens l'entière population tyranide et la terre est composée d'hybrides, on les appellera doc tyranides tout cours pour simplifier.
+
+Pour un œil non exercé les hybrides ont l'air d'humains tout à fait normaux. Leur différences les plus courantes sont une tête chauve, une forte musculature, et surtout des os très solides et relativement flexibles. Mais quand on les approche et qu'on sait à quoi s'attendre beaucoup de leurs caractéristiques peuvent frapper. La plus importante est leur manque de sensibilité. La compassion leur est presque étrangère, leur regard est froid et acérés. Ils ne rient presque jamais et vivent pour le devoir envers leur espèce. Via la coterie tyranide ce devoir s'étend à la société entière ce qui en fait des travailleurs exceptionnels. Loyaux et infatigables. Ils sont par contre grégaires à l'extrême et préfèrent travailler entre eux.
+
+Ce comportement change du tout au tout quand ils atteignent le stade de développement correspondant à la reproduction. En fait d'un point de vue insectoïde leur phase d'obéissance et de travail correspond à la phase ouvrière qui durent une dizaine d'année. Mais entre 25 et 35 ans cette attitude change du tout au tout et la phase de reproduction fait des hybrides des êtres extrêmement sociaux et engageants. Rien de plus dérangeant pour un humain d'assister à cette transformation soudaine qui peut se faire en moins d'une semaine. Qu'il ait été stérilisé pour la [coterie tyranide](Tyranides) ou qu'il soit un rebelle cela ne change rien : le tyranide va maintenant avoir un et un seul intérêt dans la vie : la copulation avec un être du sexe opposé quel qu'il soit. Et il sautera sans hésitation d'un partenaire à un autre. Cette frénésie est telle que les tyranides en chaleur sont connus pour arrêter souvent de manger et draguer et copuler jusqu'à l'épuisement total. Ils ne prennent soin de leur propre corps que dans l'optique de se rendre plus attirants et maximiser leurs chances de trouver des partenaires.
+
+Cette phase de frénésie sexuelle dure au plus quelques années puis le tyranide arrive à un tel niveau d'épuisement qu'il meure très souvent le mois suivant.Si il survit il n'est plus que l'ombre de lui-même et se remettra au travail mais sans jamais retrouver ses capacités du stade ouvrier.
