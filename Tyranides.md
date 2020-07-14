@@ -12,16 +12,12 @@ Rares sont ceux qui croient complètement à la bonne foi de la coterie tyranide
 Le [Consul](Consul) tolère cette idéologie car la mutation n'enlève pas réellement son esprit à l'adepte muté. Il conserve son libre arbitre, tout en acquérant une forme d'intelligence extra-terrestre, et surtout, à l'occasion, des pouvoirs psychiques redoutables. Du point de vue du Consul il s'agit là d'une évolution possible de l'humain qui mérite l'intérêt de toutes les factions et donc l'accès aux plus hautes responsabilités.
 
 #### Doctrine sur la magie
-L'écrasante majorité des disciples tyranides n'a aucune conscience de ce qu'est la magie et de comment ils l'utilisent et pourtant c'est bien cette magie qui soutient tout le fonctionnement de leurs ruches et en particulier la création et la reproduction des genestealers. Originellement né de l'esprit malade du fondateur qui dans ses délires magiques les a matérialisés de nulle part, ils n'ont pu survivre qu'en infectant des humains consentants se rendant sensibles à l'infection de leur plein gré.
-
-Seuls les magus et le patriarche sont conscients de cet infernal fonctionnement et ils s'en réjouissent. Ils sont aussi les seuls de la coterie à avoir une certaine maîtrise personnelle de la magie, qu'ils appellent pouvoirs psychiques. Leur rêve le plus fou est de créer un tel niveau de vénération depuis la terre entièrement conquise que les grands anciens extra-terrestre dévoreurs de mondes se matérialiseraient dans le ciel et les emporteraient vers les étoiles.
+La magie tyranide est au service de la ruche donc du groupe. Chaque tyranide a une vague conscience de l'état d'esprit des autres tyranides, en particulier de ceux qui lui sont proches, et chacun s'entraide autant que possible. Ils ont ainsi une cohésion et une efficacité en groupe qu'aucune autre coterie ne peut espérer atteindre.
 
 #### Technologie
 
 ### Fondateur
-Le culte reconnaît comme fondateur l'énorme genestealer qui se terre dans leurs souterrains et qu'ils nomment patriarche genestealer. Il affirme être arrivé des étoiles pour apporter la perfection génétique à l'espèce humaine. Il est vénéré comme l'extra-terrestre suprême apportant la perfection génétique à la médiocre espèce humaine.
-
-La vérité est qu'il est un magicien à la puissance colossale devenu fou et qui après s'être lui-même transformé en monstre a créé les genestealers qui sont la base de toute la coterie tyranide actuelle.
+??
 
 ![](https://vignette.wikia.nocookie.net/warhammer40k/images/6/62/Patriarch.jpg/revision/latest?cb=20180215061625)
 
@@ -30,7 +26,7 @@ La vérité est qu'il est un magicien à la puissance colossale devenu fou et qu
 #### Vestimentaire
 
 #### Architecture
-Les tyranides habitent dans la quartier de Saint Ouen. Ils vivent surtout sous-terre. On dit que la plupart de leurs population vit dans des grottes et des tunnels y comrpis sous les quartiers des autres coteries.
+Les tyranides habitent dans la quartier de Saint-Ouen. Ils vivent surtout sous-terre. On dit que la plupart de leurs population vit dans des grottes et des tunnels y compris sous les quartiers des autres coteries.
 
 Comment sont leurs maisons, leurs temples...?
 
@@ -38,6 +34,6 @@ Comment sont leurs maisons, leurs temples...?
 
 ### Influence et rôle politique
 
- * Quels métiers ont-t'ils pour habitude d'exercer ? 
- * quelle influence ont-t'ils sur le consule t sur les autres coteries ?
+Les tyranides sont aussi endurants physiquement que mentalement. De plus ils sont obéissants, et ont un esprit de groupe surnaturel grâce à leurs liens psychiques. Ils sont d'une efficacité redoutable dans de nombreux métiers en particulier dans tout ce qui concerne la construction. Une riche tyranide entreprenant la construction d'un immeuble est un spectacle incroyable à observer tant chaque tyranide semble toujours se trouver parfaitement au bon endroit pour effectuer sa prochaine tâche dans un mouvement fluide parfaitement maîtrisé et souvent sans le moindre mot échangé entre les ouvriers. C'est en fait la principale raison pour laquelle ils sont de nos jours presque plus tolérés qu'au moment de la création de leur coterie : ils sont très largement responsable de la reconstruction de Paris. Du moins de tout ce qui ne nécessitait pas trop de créativité car les tyranides ne sont pas réputés pour l'originalité de leur pensée.
+
  * Ont-t'ils des alliés ?
