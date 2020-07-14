@@ -2,9 +2,9 @@ Les tyranides sont originellement des créatures extra-terrestre insectoïdes. U
 
 ![Le tyranide originel](https://wh40k-fr.lexicanum.com/mediawiki/images/7/74/Hormagaunt2.jpg)
 
-Tout en lui restant accrochée elle crée alors un cocon d'où émergera un hybride conçu pour s'adapter le mieux possible à son nouvel environnement. Cette hybride a toutes les caractéristiques extérieures d'un humain mais son esprit est profondément extraterrestre et son objectif unique est la domination de la planète sur laquelle il est tombé pour l'offrir à son espèce.
+Tout en lui restant accrochée elle crée alors un cocon autour d'eux d'où émergera un hybride conçu pour s'adapter le mieux possible à son nouvel environnement. Cette hybride a toutes les caractéristiques extérieures d'un humain mais son esprit est profondément extraterrestre et son objectif unique est la domination de la planète sur laquelle il est tombé pour l'offrir à son espèce. Avant tout, il a copié le système de production humain ce qui lui permettra de propager la contamination par simple rapport sexuel avec d'autres humains de sexe opposé. Les enfants sont loin d'avoir toujours une apparence parfaite car les mutations sont fréquentes mais la contamination tyranide a déjà atteint la mère qui, même humaine, ressentira un amour profond pour ses enfants quelle que soit leur apparence.
 
-plus de cent ans plus tard ce cycle  de reproduction s'était reproduit un milliard de fois et la planète était en grand danger. Ce fut le temps de [la grande contamination](La-grande-contamination).
+Plus de cent ans plus tard ce cycle de reproduction s'était reproduit un milliard de fois et la planète était en grand danger. Ce fut le temps de [la grande contamination](La-grande-contamination).
 
 ## Les hybrides tyranides
 
@@ -16,7 +16,10 @@ Ce comportement change du tout au tout quand ils atteignent le stade de dévelop
 
 Cette phase de frénésie sexuelle dure au plus quelques années puis le tyranide arrive à un tel niveau d'épuisement qu'il meure très souvent le mois suivant.Si il survit il n'est plus que l'ombre de lui-même et se remettra au travail mais sans jamais retrouver ses capacités du stade ouvrier.
 
-
 ## L'évolution de l'espèce
 
 Les hybrides peuvent se reproduire avec des humains mais aussi avec d'autres hybrides et dans ce cas la part extra-terrestre des nouvelles larves sera bien plus grande. Ils peuvent même finir par mélange successifs par ressembler énormément au tyranide original. Ces unions sont devenus très rares car l'instinct des tyranides les poussent à la discrétion tant qu'ils ne sont pas en position de force. En effet les hybrides peuvent passer pour humains mais leurs enfants à moitié insectoïdes n'ont aucune chance de le faire. En plus d'être potentiellement tués ils attirent l'attention sur leurs parents qui risqueront eux aussi d'être découverts. La reproduction entre hybrides est donc évitée sauf quand l'esprit ruche se sent suffisamment puissant pour prendre le risque d'une guerre ouverte pour la suprématie comme lors de [La grande contamination](La-grande-contamination) où de gigantesque nids extraterrestre pouvaient être trouvées dans toutes les plus grandes villes du monde.
+
+## La protection contre le "virus tyranide"
+
+Le fait que se reproduire avec un tyranide à son insu cause indirectement une contamination et surtout donne potentiellement naissance à des enfants mutants a bien sûr donné naissance à une saine méfiance parmi la population tout entière. L'extrême liberté sexuelle de la fin du XXIème siècle a fortement faibli et le mariage a retrouvé une forte aura. L'attitude varie bien sûr selon les coteries mais une personne contaminée par des tyranides sera très souvent bannie ou au minimum méprisée et mise au bans de la société. Chez les [templiers](templiers) ils sont en général exécutés sans autre forme de procès.
