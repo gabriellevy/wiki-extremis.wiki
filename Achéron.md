@@ -20,9 +20,7 @@ Les achéronnais n'ont en général que peu d'intérêt pour la technologie. Ils
 
 #### profils types attirés par cette idéologie
 
-Les achéronnais sont très nombreux mais seule une minorité a atteint le stade que tous veulent atteindre : devenir une liche immortelle. Cette ambition rythme toute la vie des achéronnais au point que la nécromancie est leur obsession à tous. Déjà dangereuse pour l'esprit, cette magie est en plus pratiquée dans un tel environnement de concurrence que beaucoup deviennent fous bien avant d'atteindre leur but. Même les immmortels qui ont su maîtriser la magie des ténèbres perdent souvent l'esprit après quelques siècles d'exposition aux ténèbres. Bien plus nombreux sont ceux qui ont atteint l'immortalité mais comme de simples spectres presque dénués de consistance et qui vivent dans la peur constante de disparaître tant leur matérialité même dépend de la magie qui les environne et de ce qui reste de leur volonté.
-
-
+Les achéronnais sont très nombreux mais seule une minorité a atteint le stade que tous veulent atteindre : devenir une liche immortelle. Cette ambition rythme toute la vie des achéronnais au point que la nécromancie est leur obsession à tous. Déjà dangereuse pour l'esprit, cette magie est en plus pratiquée dans un tel environnement de concurrence que beaucoup deviennent fous bien avant d'atteindre leur but. Même les immmortels qui ont su maîtriser la magie à la perfection perdent souvent l'esprit après quelques siècles d'exposition aux ténèbres. Bien plus nombreux sont ceux qui ont atteint l'immortalité mais comme de simples spectres quasiment dénués de consistance. En plus d'être incapable d'agir sur le monde réel ils vivent dans la peur constante de disparaître tant leur matérialité dépend de la magie qui les environne et de ce qui leur reste de volonté.
 
 angoissés, ambitieux, opportunistes, sournois, fou
 
