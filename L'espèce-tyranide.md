@@ -8,7 +8,7 @@ Plus de cent ans plus tard ce cycle de reproduction s'était reproduit un millia
 
 ## Les hybrides tyranides
 
-En un sens l'entière population tyranide et la terre est composée d'hybrides, on les appellera doc tyranides tout cours pour simplifier.
+En un sens l'entière population tyranide de la terre est composée d'hybrides, on les appellera donc tous tyranides tout court, pour simplifier.
 
 Pour un œil non exercé les hybrides ont l'air d'humains tout à fait normaux. Leur différences les plus courantes sont une tête chauve, une forte musculature, et surtout des os très solides et relativement flexibles. Mais quand on les approche et qu'on sait à quoi s'attendre beaucoup de leurs caractéristiques peuvent frapper. La plus importante est leur manque de sensibilité. La compassion leur est presque étrangère, leur regard est froid et acérés. Ils ne rient presque jamais et vivent pour le devoir envers leur espèce. Via la coterie tyranide ce devoir s'étend à la société entière ce qui en fait des travailleurs exceptionnels. Loyaux et infatigables. Ils sont par contre grégaires à l'extrême et préfèrent travailler entre eux.
 
