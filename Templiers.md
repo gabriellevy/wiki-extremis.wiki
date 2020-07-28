@@ -24,6 +24,15 @@ Si ils sont novice en technique moderne, ils sont par contre experts dans tout c
 
 Toute cette attitude ressort très largement de l'attirance des templiers pour tout ce qui est absolu et éternel comme Dieu. Leur devoir est de se rapprocher le plus possible de l’œuvre parfaite et éternelle de Dieu. Le fait est que les donjons de pierre sont plus durables que les expérimentations architecturales des [Transhumanistes](Transhumanistes). De même les parchemins anciens enluminés de leurs bibliothèques sont bien plus durables que les supports informatiques magnétiques modernes.
 
+#### La voie
+
+De cette vision d'absolu et de dévotion découle un des rites les plus importants des templiers qu'ils appellent la voie. Il s'agit de se concentrer sur une tâche et d'en acquérir la maîtrise absolue. Cette décision est lourde de conséquence car elle implique de rejoindre une guilde, un groupe tout entier dédié à cette voie particulière qui conservera trace de l'engagement du templier jusqu'à sa mort. Ainsi il est interdit de choisir sa voie avant l'âge de vingt cinq ans et fortement conseillé d'expérimenter plusieurs types de voies pour être sûr de choisir la bonne car en cas d'échec les conséquences sont funestes. Les autres membres de la guilde que le templier abandonne le mépriseront comme un traître et plus personne ne lui fera confiance comme à un templier digne de ce nom.
+Exemples de voies : 
+ * voie de l'inquisiteur : ce templier combattra le mal et l'hérésie dans le temple comme à l'extérieur
+ * voix du culte : son plus cher désir sera de devenir prêtre
+ * voix des compagnons du devoir : spécialisé dans l'architecture traditionnelle de haute qualité
+ * voix du guerrier
+
 ### Apparence et style
 
 #### Vestimentaire
