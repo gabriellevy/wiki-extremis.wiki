@@ -28,7 +28,9 @@ Cortez le légendaire explorateur
 
 Espagne de la renaissance mais combiné avec du matériel moderne. Leurs armures stylisées étant à la fois une protection militaire et une protection contre les dangers des terres mortes.
 
-Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisée y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
+Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisé y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
+![](https://i.pinimg.com/originals/85/7b/ac/857bac19de788db33b4d8b7a86388abb.jpg)
+
 ### Apparence et style
 
 #### Vestimentaire
