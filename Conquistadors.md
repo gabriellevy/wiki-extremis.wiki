@@ -9,7 +9,7 @@ Prometteuses dans tous les sens du terme cette exploration est loin d'être bén
 Leur richesse et leur besoin de muscle les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks).
 
 #### Doctrine sur la magie
-Les conquistadors ont développé une magie à l'image de leur tempérament : ardente. Par un mélange de prière eu Dieu chrétien purificateur et de rituels ils sont capables de créer et de contrôler la flamme. Cette capacité irrigue toute leur culture. Elle explique leur incroyable compétence en forgerie. Ce sont en effet eux qui créent les meilleurs alliages du monde, et ils les utilisent dans leur armement mais aussi dans leur architecture et tout leur artisanat. Ils se servent aussi de leur pouvoir à la guerre bien sûr mais aussi pour tous les gestes de tous les jours comme allumer la pipe ou chauffer leur cuisine ou s'éclairer.
+Les conquistadors ont développé une magie à l'image de leur tempérament : ardente. Par un mélange de prière eu Dieu chrétien purificateur et de rituels ils sont capables de créer et de contrôler la flamme. Cette capacité irrigue toute leur culture. Elle explique leur inégalable compétence en forge. Ce sont en effet eux qui créent les meilleurs alliages du monde, et ils les utilisent dans leur armement mais aussi dans leur architecture et tout leur artisanat. Ils se servent de leur pouvoir à la guerre bien sûr mais aussi pour tous les gestes de tous les jours comme allumer la pipe, chauffer leur cuisine ou s'éclairer. Un conquistador n'a jamais froid et ne mange jamais de viande crue où que ses aventures le mènent.
 
 #### profils types attirés par cette idéologie
 * ambitieux
@@ -23,7 +23,6 @@ Les conquistadors ont développé une magie à l'image de leur tempérament : ar
 
 ### Fondateur
 Cortez le légendaire explorateur
-
 
 ### Apparence et style
 
