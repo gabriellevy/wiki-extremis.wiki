@@ -8,6 +8,10 @@ Prometteuses dans tous les sens du terme cette exploration est loin d'être bén
 
 Leur richesse et leur besoin de muscle les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks).
 
+#### Religion
+
+Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisé y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
+
 #### Doctrine sur la magie
 Les conquistadors ont développé une magie à l'image de leur tempérament : ardente. Par un mélange de prière eu Dieu chrétien purificateur et de rituels ils sont capables de créer et de contrôler la flamme. Cette capacité irrigue toute leur culture. Elle explique leur inégalable compétence en forge. Ce sont en effet eux qui créent les meilleurs alliages du monde, et ils les utilisent dans leur armement mais aussi dans leur architecture et tout leur artisanat. Ils se servent de leur pouvoir à la guerre bien sûr mais aussi pour tous les gestes de tous les jours comme allumer la pipe, chauffer leur cuisine ou s'éclairer. Un conquistador n'a jamais froid et ne mange jamais de viande crue où que ses aventures le mènent.
 
@@ -29,12 +33,11 @@ Cortez le légendaire explorateur
 
 Espagne de la renaissance mais combiné avec du matériel moderne. Leurs armures stylisées étant à la fois une protection militaire et une protection contre les dangers des terres mortes.
 
-Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisé y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
-![](https://i.pinimg.com/originals/85/7b/ac/857bac19de788db33b4d8b7a86388abb.jpg)
-
 ### Apparence et style
 
 #### Vestimentaire
+
+![](https://i.pinimg.com/originals/85/7b/ac/857bac19de788db33b4d8b7a86388abb.jpg)
 
 #### Architecture
 Les conquistadors ont leur quartier principal à Honfleur. En bord de mer pour faciliter leurs expéditions. Ils ont aussi des colonies en des points multiples d'Extremis.
