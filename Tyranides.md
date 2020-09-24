@@ -15,7 +15,7 @@ La magie tyranide est au service de la ruche donc du groupe. Chaque tyranide a u
 #### Technologie
 
 ### Fondateur
-??
+C'est Saint Just qui est le premier tyranide à avoir fait la paix avec les humains ce qui a permis la création de la coterie. Il en est donc le véritable fondateur. Mais aux yeux des tyranides le véritable fondateur est le lointain ancêtre tyranide pur qui fut le premier à poser la patte sur la terre et à se mélanger avec les humains. C'est son œuvre que les tyranides veulent poursuivre.
 
 ![](https://vignette.wikia.nocookie.net/warhammer40k/images/6/62/Patriarch.jpg/revision/latest?cb=20180215061625)
 
@@ -32,6 +32,6 @@ Comment sont leurs maisons, leurs temples...?
 
 ### Influence et rôle politique
 
-Les tyranides sont aussi endurants physiquement que mentalement. De plus ils sont obéissants, et ont un esprit de groupe surnaturel grâce à leurs liens psychiques. Ils sont d'une efficacité redoutable dans de nombreux métiers en particulier dans tout ce qui concerne la construction. Une riche tyranide entreprenant la construction d'un immeuble est un spectacle incroyable à observer tant chaque tyranide semble toujours se trouver parfaitement au bon endroit pour effectuer sa prochaine tâche dans un mouvement fluide parfaitement maîtrisé et souvent sans le moindre mot échangé entre les ouvriers. C'est en fait la principale raison pour laquelle ils sont de nos jours presque plus tolérés qu'au moment de la création de leur coterie : ils sont très largement responsable de la reconstruction de Paris. Du moins de tout ce qui ne nécessitait pas trop de créativité car les tyranides ne sont pas réputés pour l'originalité de leur pensée.
+Les tyranides sont aussi endurants physiquement que mentalement. De plus ils sont obéissants, et ont un esprit de groupe surnaturel grâce à leurs liens psychiques. Ils sont d'une efficacité redoutable dans de nombreux métiers en particulier dans tout ce qui concerne la construction. Une riche tyranide entreprenant la construction d'un immeuble est un spectacle incroyable à observer tant chaque tyranide semble toujours se trouver parfaitement au bon endroit pour effectuer sa prochaine tâche dans un mouvement fluide parfaitement maîtrisé et souvent sans le moindre mot échangé entre les ouvriers. C'est en fait la principale raison pour laquelle ils sont de nos jours plus tolérés qu'au moment de la création de leur coterie : ils sont très largement responsable de la reconstruction de Paris. Du moins de tout ce qui ne nécessitait pas trop de créativité car les tyranides ne sont pas réputés pour l'originalité de leur pensée.
 
  * Ont-t'ils des alliés ?
