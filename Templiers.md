@@ -23,7 +23,7 @@ La foi ne peut être utilisée que pour rendre le monde meilleur et espérer en 
 
 Les templiers sont très peu intéressés par la technologie et la recherche scientifique. Ils ne la méprisent pas pour autant mais ils préfèrent laisser l'expérimentation aux autres coteries et se contenter d'utiliser des techniques anciennes et robustes qui ont déjà fait leurs preuves sur une longue durée. Ils sont donc tout à fait capable de faire fonctionner efficacement leur quartier mais comparé à d'autres il semble très primitif. Leur architecture en particulier est souvent en pierre taillée et si le métal est toléré, le plastique et le verre sont mal vus. De toute façon le besoin de confort est un signe de faiblesse banni par l'ordre.
 
-Si ils sont novice en technique moderne, ils sont par contre experts dans tout ce qui est ancien et prennent en conséquence le plus grand soin de leurs connaissances et de celles de leurs ancêtres. Ils ont ainsi des bibliothèques considérables dont la légendaire bibliothèque du Louvre qui n'est accessible qu'au templiers les plus méritants.
+Si ils sont novice en technique moderne, ils sont par contre experts dans tout ce qui est ancien et prennent en conséquence le plus grand soin de leurs connaissances et de celles de leurs ancêtres. Ils ont ainsi des bibliothèques considérables dont la légendaire bibliothèque du Louvre qui n'est accessible qu'aux templiers les plus méritants.
 
 ![](https://66.media.tumblr.com/tumblr_mb7r874Fz31qfzxa7o1_640.jpg)
 
