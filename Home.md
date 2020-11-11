@@ -46,5 +46,6 @@ boarf:
 #### [Coterie des chats](Coterie-des-chats)
 #### [Cathares](Cathares)
 #### [Russes](Russes)
+#### [Les hédonistes](Les-hédonistes)
 
 ## [Programmation](Programmation)
