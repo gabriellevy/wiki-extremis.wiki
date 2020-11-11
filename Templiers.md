@@ -1,13 +1,18 @@
 ### Fondateur
 Le fondateur est Hugues II de Payns, chevalier de Champagne.
 
-Mais c'est Louis IX qui est le fondateur spirituel des templiers. Même si il n'étais pas officiellemen templier et ne les a pas créé c'est lui qui le premier a su unir l'aristocratie guerrière franque avec l'église chrétienne et a officialisé l'ordre avec le pape Innocent. Il est mort de puis longtemps mais a été canonisé par l'église et est vénéré comme saint par tous les francs templiers.
+Mais c'est Louis IX qui est le fondateur spirituel des templiers. Même si il n'a jamais été officiellement templier et ne les a pas créés, c'est lui qui le premier a su unir l'aristocratie guerrière franque avec l'église chrétienne et a officialisé l'ordre avec le pape Innocent. Il est mort de puis longtemps mais a été canonisé par l'église et est vénéré comme saint par tous les templiers francs.
 
 Il se joint parfois comme saint vivant aux batailles ou aux messes.
 
 ### Idéologie
 
-Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation mais l'enrichissement n'est pas interdit, surtout lorsqu'il est utilisé pour financer les nombreux hopitaux de l'ordre. Ainsi les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques.
+Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation mais l'enrichissement n'est pas interdit, surtout lorsqu'il est utilisé pour financer les nombreux hôpitaux de l'ordre. Ainsi les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques.
+
+#### La grâce
+Les templiers sont très sceptiques sur la capacité à l'homme d'exercer la justice et considèrent que seul Dieu est juste. Leur maître du temple est le représentant de Dieu sur terre et par conséquent l'incarnation de la justice la plus fidèle qu'on puisse trouver. Il s'ensuit qu'il a tout pouvoir judiciaire dans l'ordre. Pouvoir qu'il délègue à des Ducs, Comtes et Barons dans un système féodal élaboré. Les titres féodaux sont héréditaires mais le maître du temple peut les révoquer d'un mot, en particulier quand un noble désobéit aux commandements divins. Lui-même est choisi par Dieu lors d'une cérémonie à Saint Denis durant laquelle le plus juste est désigné par un rayon de lumière divin.
+
+Bien sûr extérieurement cette vision de la justice par la grâce divine est profondément incompatible avec [La constitution](constitution-planétaire). Dans les faits tous les maîtres du temple sans exception placent l'autorité de la constitution et du consul au dessus de la leur. C'est sagesse et justice en effet car autrement l'ordre serait anéanti par toutes les autres coteries coalisées.
 
 #### Doctrine sur la magie
 Les croisés utilisent leur foi pour invoquer des miracles divins par leurs prières. Il se renforcent par leur dévotion, leur humilité, et leur souffrance. Quand ils sont nombreux et que leur dévotion est particulièrement forte ils sont même capables d'invoquer des anges ou des saint vivants.
