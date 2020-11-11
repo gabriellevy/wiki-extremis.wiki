@@ -1,8 +1,9 @@
-### Règles de bases à suivre pour créer une coterie : 
-
-Il doit s'agir d'une coterie basée (vaguement) sur les humains et ces humains doivent garder une forme de libre arbitre qui fait que la faction reste intéressante politiquement et au niveau de la propagande. Par exemple les orks sont autorisés car ce ne sont que des humains très peu déformés mais une faction uniquement composée de gorilles géants est impossible. De même il peut y avoir une faction de robots mais il faut que soit ces robots obéissent à des humains qui sont la cible de propagande, soit les robots sont très largement humain au moins mentalement et participent normalement à la politique.
-
 ### Idéologie
+
+Les hédonistes prônent l'absence totale de morale et de règles de vie en dehors de celles de la constitution. Le but de leur vie est la recherche du plaisir et des sensations fortes.
+
+Cela n'interdit pas le travail, la politique et l'industrie mais ces choses sont à peu près toujours faites dans l'optique du plaisir à en retirer et sont faites dans une humeur libre, vivante et optimiste.
+
 #### Doctrine sur la magie
 
 Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
@@ -16,7 +17,8 @@ Laquelle utilisent-ils ? En quelle quantité ?
 Et comment cette coterie les transforme-t'elle ?
 
 ### Fondateur
-Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, par exemple les personnages politiques de la révolution française.
+Mirabeau, le Comte la bourrasque, prince des bon-vivants.
+![](https://upload.wikimedia.org/wikipedia/commons/9/91/Boze_-_Honor%C3%A9_de_Mirabeau.jpg)
 
 ### Apparence et style
 
