@@ -32,7 +32,7 @@ Toute cette attitude ressort très largement de l'attirance des templiers pour t
 #### La voie
 
 De cette vision d'absolu et de dévotion découle un des rites les plus importants des templiers qu'ils appellent la voie. Il s'agit de se concentrer sur une tâche et d'en acquérir la maîtrise absolue. Cette décision est lourde de conséquence car elle implique de rejoindre une guilde, un groupe tout entier dédié à cette voie particulière qui conservera trace de l'engagement du templier jusqu'à sa mort. Ainsi il est interdit de choisir sa voie avant l'âge de vingt cinq ans et fortement conseillé d'expérimenter plusieurs types de voies pour être sûr de choisir la bonne car en cas d'échec les conséquences sont funestes. Les autres membres de la guilde que le templier abandonne le mépriseront comme un traître et plus personne ne lui fera confiance comme à un templier digne de ce nom.
-Exemples de voies : 
+
  * voie de l'inquisiteur : ce templier combattra le mal et l'hérésie dans le temple comme à l'extérieur
  * voix du culte : son plus cher désir sera de devenir prêtre
  * voix des compagnons du devoir : spécialisé dans l'architecture traditionnelle de haute qualité
@@ -41,7 +41,7 @@ Exemples de voies :
 ### Apparence et style
 
 #### Vestimentaire
-Les templiers portent des tuniques blanches plus ou moins longues et ont souvent des armures et des membres bioniques. Ils sont rarement richement habillés car c'est contraire à leurs vœux mais savent se plier à l'habillement du lieu où ils sont employés. La seule règle stricte qu'ils appliquent à la lettre est le port d'une croix rouge sur leurs vêtements. Parfois sur la poitrine mais le plus souvent plus discrètement, sur l'épaule par exemple. Par ordre du pape eux seuls peuvent porter cette croix et les contrevenants risquent gros car les templiers défendent leur réputation avec bien plus de férocité que leur propre vie. Ainsi cette marque est reconnu dans tout Extremis comme le symbole d'un guerrier honorable à qui chacun peut se fier.
+Les templiers portent des tuniques blanches plus ou moins longues et ont souvent des armures et des membres bioniques. Ils sont rarement richement habillés car c'est contraire à leurs vœux mais savent se plier à l'habillement du lieu où ils sont employés. La seule règle stricte qu'ils appliquent à la lettre est le port d'une croix rouge sur leurs vêtements. Parfois sur la poitrine mais le plus souvent plus discrètement, sur l'épaule par exemple. Par ordre du pape eux seuls peuvent porter cette croix et les contrevenants risquent gros car les templiers défendent leur réputation avec bien plus de férocité que leur propre vie. Ainsi cette marque est reconnu dans tout Extremis comme le symbole d'un homme honorable à qui chacun peut se fier.
 ![](https://raw.githubusercontent.com/gabriellevy/destinExtremis/master/images/croisade_franque/croix_rouge.jpg)
 
 #### Architecture
