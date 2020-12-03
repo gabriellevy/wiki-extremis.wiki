@@ -9,7 +9,7 @@ Il se joint parfois comme saint vivant aux batailles ou aux messes.
 
 Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation mais l'enrichissement n'est pas interdit, surtout lorsqu'il est utilisé pour financer les nombreux hôpitaux de l'ordre. Ainsi les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques.
 
-# La Foi avant tout
+#### La Foi avant tout
 
 Le christianisme des templiers est une des idéologie les plus envahissantes d'Extremis. Il englobe toute la vie au point que chaque geste que fait le fidèle est accompagné d'un doute de son accord ou pas avec le dogme. La peur de l'enfer est omniprésente. Le templier est si imprégné de sa foi que le comportement impulsif ou décontracté lui est difficilement compréhensible. Il ne peut s'empêcher de penser que des êtres hors de sa foi ne peuvent qu'être malheureux et il veut toujours les convertir. Du moins quand il n'est pas en service car son comportement se doit alors d'être codifié et professionnel. Tant qu'il ne s'agit que de conversion ce fanatisme reste compatible avec la constitution. Le problème est que cette attitude se trouve décuplée vis à vis des autres frères qui décident de quitter le Temple. Par le passé les apostats ont été pourchassés et exterminés, au point que le consul a du sévir et que le Temple a bien failli être interdit. Le respect des autres coterie et le droit à l'apostasie a été ajouté dans le code du temple et depuis les incidents sont devenus très rares mais aucun templier ne pardonne jamais à ses frères déchus. Il attend juste une occasion de pouvoir venger le Temple dans la légalité.
 
@@ -41,6 +41,10 @@ De cette vision d'absolu et de dévotion découle un des rites les plus importan
  * voix du culte : son plus cher désir sera de devenir prêtre
  * voix des compagnons du devoir : spécialisé dans l'architecture traditionnelle de haute qualité
  * voix du guerrier
+
+#### Le grand maître
+
+Le grand maître est officiellement le chef de la côterie mais dans les faits il intervient très peu dans la politique. Il a néanmoins droit de vie et de mort sur chaque Templier. Et comme il est considéré comme le représentant de Dieu sur terre la foi de ses frères en fait véritablement un Dieu incarné. Au point qu'on a déjà vu des templiers tomber raides morts sur une seule condamnation à mort du grand maître, foudroyés par un simple mot. Difficile à dire si c'est par le pouvoir du grand maître ou par leur propre esprit.
 
 ### Apparence et style
 
