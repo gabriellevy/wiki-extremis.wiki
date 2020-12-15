@@ -3,7 +3,7 @@
 * profondément élitiste : grosse différence entre les riches (nobles,entrepreneurs, écrivains) et les très nombreux et insignifiants prolétaires
 
 #### La puissance du mot
-Les Victoriens sont profondément persuadés que celui qui raconte le monde est celui qui contrôle la réalité. Ils ont mené cet art à son plus haut niveau, que ce soit dans la litérature artistique, le théâtre et le journalisme. Ils contrôle ainsi en profondeur le pouvoir de propagande que ces talents donnent, et ont su l'utiliser pour reformuler tous leurs échecs comme des victoires. Au point que pour le petit peuple, le Victorien a une aura de puissance et de génie qu'il a bien du mal à réellement comprendre lui-même.
+Les Victoriens sont profondément persuadés que celui qui raconte le monde est celui qui contrôle la réalité. Ils ont mené cet art à son plus haut niveau, que ce soit dans la litérature artistique, le théâtre et le journalisme. Ils contrôle ainsi en profondeur le pouvoir de propagande que ces talents donnent, et ont su l'utiliser pour reformuler tous leurs échecs comme des victoires. Au point que pour le petit peuple, le Victorien a une aura de puissance et de génie qu'il a bien du mal à réellement comprendre. Le nom même des Victoriens est l'exemple typique d'un peuple qui ne se conçoit que comme maître.
 
 Cette attitude relativement à la vérité et à l'histoire les rend odieux aux [Jacobins](Les-Jacobins). Ceux-ci les accusent régulièrement de vouloir mettre à leur crédit tout ce qui est bon sur Extremis, jusqu'à la conception de la constitution et du Consul, que les jacobiens revendiquent.
 
@@ -28,8 +28,9 @@ XIXème siècle anglais avec un peu de steampunk.
 #### Architecture
 Les Victoriens aiment particulièrement l'architecture du XIXème siècle et d'une manière générale tout ce qui fait massif et grandiloquent, que ce soit en pierre ou en métal. Le rêve de tout Victorien est d'avoir une grande maison bourgeoise en pierre. Quand cela leur est impossible ils se rabattent sur des maisons préfabriquées produites industriellement en attendant d'avoir assez économisé pour déménager.
 
+![Le rêve de tout Victorien ambitieux](http://fr.dreamstime.com/image-stock-maison-victorienne-image2116701)
+
 Quel est leur quartier ?
-Comment sont leurs maisons, leurs temples...?
 
 #### Musiques et sons associés
 
