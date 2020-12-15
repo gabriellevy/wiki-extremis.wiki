@@ -1,6 +1,6 @@
 ### Idéologie
 * puissance du mensonge, relativité de la réalité, chrétiens protestants, dominateurs depuis l'ombre, tout s'achète
-* profondément élitiste : grosse différence entre les riches entrepreneurs et écrivains et les prolétaires
+* profondément élitiste : grosse différence entre les riches (nobles,entrepreneurs, écrivains) et les très nombreux et insignifiants prolétaires
 
 #### La puissance du mot
 Les Victoriens sont profondément persuadés que celui qui raconte le monde est celui qui contrôle la réalité. Ils ont mené cet art à son plus haut niveau, que ce soit dans la litérature artistique, le théâtre et le journalisme. Ils contrôle ainsi en profondeur le pouvoir de propagande que ces talents donnent, et ont su l'utiliser pour reformuler tous leurs échecs comme des victoires. Au point que pour le petit peuple, le Victorien a une aura de puissance et de génie qu'il a bien du mal à réellement comprendre lui-même.
