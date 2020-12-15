@@ -22,7 +22,8 @@ Fouché ? (propagande, sournoiserie ?
 ### Apparence et style
 
 #### Vestimentaire
-Costumes élégants et sombres.
+XIXème siècle anglais avec un peu de steampunk.
+![mondain victorien](https://i.pinimg.com/564x/3f/53/37/3f53372bcdd1c13938685a1242b6a70a.jpg)
 
 #### Architecture
 Les Victoriens aiment particulièrement l'architecture du XIXème siècle et d'une manière générale tout ce qui fait massif et grandiloquent, que ce soit en pierre ou en métal. Le rêve de tout Victorien est d'avoir une grande maison bourgeoise en pierre. Quand cela leur est impossible ils se rabattent sur des maisons préfabriquées produites industriellement en attendant d'avoir assez économisé pour déménager.
