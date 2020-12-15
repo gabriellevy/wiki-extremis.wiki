@@ -40,6 +40,7 @@ a du potentiel :
 #### [Tyranides](Tyranides)
 #### [Achéron](Achéron)
 #### [Victoriens](Victoriens)
+#### [Les-Jacobins](Jacobins)
 boarf:
 #### [Esprit de la nature](Esprit-de-la-nature)
 #### [Celtes](Celtes)
