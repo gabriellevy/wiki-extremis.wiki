@@ -1,5 +1,5 @@
 ### Idéologie
-* pourvoir du mot, puissance du mensonge, relativité de la réalité, chrétiens protestants, dominateurs depuis l'ombre, tout s'achète
+* puissance du mensonge, relativité de la réalité, chrétiens protestants, dominateurs depuis l'ombre, tout s'achète
 * profondément élitiste : grosse différence entre les riches entrepreneurs et écrivains et les prolétaires
 
 #### La puissance du mot
