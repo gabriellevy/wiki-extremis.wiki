@@ -9,7 +9,7 @@ Les conquistadors sont de fervents croyants. Leur vision du christianisme est pa
 #### Doctrine sur la magie
 Les conquistadors ont développé une magie à l'image de leur tempérament : ardente. Par un mélange de prière au Dieu chrétien purificateur et de rituels ils sont capables de créer et de contrôler la flamme. Cette capacité irrigue toute leur culture. Elle explique leur inégalable compétence en forge. Ce sont en eux qui créent les meilleurs alliages du monde, et ils les utilisent dans leur armement mais aussi dans leur architecture et tout leur artisanat. Ils se servent de leur pouvoir à la guerre bien sûr mais aussi pour tous les gestes de tous les jours comme allumer la pipe, chauffer leur cuisine ou s'éclairer. Un conquistador n'a jamais froid et ne mange jamais de viande crue où que ses aventures le mènent.
 
-Hidalgos, poètes et musique...
+Une autre de leur spécialité en magie mais bien plus intuitive est leur sens de la musique et de la poésie, surtout héroïque. Les conquistadors utilisent leurs chansons non seulement pour le plaisir mais aussi pour honorer leurs ancêtres héroïques et faire perdurer leur mémoire. Bien des aventuriers connaissent avant tous les exploits de tous leurs aïeux et les chantent dès qu'ils en ont l'occasion, persuadés qu'ils ont hérité de leur force et de leur courage. Comme souvent avec la magie la vérité suit la croyance et les plus redoutables des conquistadors sont souvent ceux qui combinent les qualités guerrières naturelles et une inspiration forte qu'ils tirent de leurs ancêtres. On les appelles les Hidalgos.
 
 #### profils types attirés par cette idéologie
 * ambitieux
