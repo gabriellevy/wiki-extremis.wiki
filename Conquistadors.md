@@ -1,13 +1,5 @@
 ### Idéologie
 
-En théorie la [grande Constitution](Constitution-planétaire) s'applique à la planète entière et le [Consul](Consul) contrôle son application partout sur terre. En pratique néanmoins moins d'un quart de la planète est ne serait-ce qu'au courant de l'existence de cette constitution. Le reste a été essentiellement anéanti lors de la dernière guerre nucléaire ou une des précédentes et est devenu en général invivable pour les humains. Les humains se satisfont très largement de cet état de fait et la reconquête ou l'exploration ne font pas partie des attributions du Consul. La seule coterie qui prend vraiment à cœur de reprendre la planète pour l'humanité est la coterie des conquistadors.
-
-Cette tâche est très difficile car en plus d'être très souvent irradiées les terres inconnues sont souvent coupées des communications modernes par des orages électromagnétiques et peuplées de monstres ou d'humains dégénérés et hostiles. En conséquence les conquistadores doivent combiner une grande maîtrise de la géographie, des technologies anti radiations, de la diplomatie et du combat. À quoi peut se rajouter l'histoire car les textes anciens donnent des indices sur où se trouvent les anciennes cités les plus prometteuses.
-
-Prometteuses dans tous les sens du terme cette exploration est loin d'être bénévole. Les conquistadors compensent la grande dangerosité de leur métier avec des pillages très lucratifs et des colonies dans le monde entier. Le besoin criant de matières premières précieuses comme les terres rares est en particulier une grande source de revenu pour les conquistadors.
-
-Leur richesse et leur besoin de muscle les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks).
-
 #### Religion
 
 Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisé y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
@@ -47,7 +39,13 @@ Comment sont leurs maisons, leurs temples...?
 #### Musiques et sons associés
 
 ### Influence et rôle politique
+En théorie la [grande Constitution](Constitution-planétaire) s'applique à la planète entière et le [Consul](Consul) contrôle son application partout sur terre. En pratique néanmoins moins d'un quart de la planète est ne serait-ce qu'au courant de l'existence de cette constitution. Le reste a été essentiellement anéanti lors de la dernière guerre nucléaire ou une des précédentes et est devenu en général invivable pour les humains. Les humains se satisfont très largement de cet état de fait et la reconquête ou l'exploration ne font pas partie des attributions du Consul. La seule coterie qui prend vraiment à cœur de reprendre la planète pour l'humanité est la coterie des conquistadors.
 
- * Quels métiers ont-t'ils pour habitude d'exercer ? 
- * quelle influence ont-t'ils sur le consule t sur les autres coteries ?
- * Ont-t'ils des alliés ?
+Cette tâche est très difficile car en plus d'être très souvent irradiées les terres inconnues sont souvent coupées des communications modernes par des orages électromagnétiques et peuplées de monstres ou d'humains dégénérés et hostiles. En conséquence les conquistadores doivent combiner une grande maîtrise de la géographie, des technologies anti radiations, de la diplomatie et du combat. À quoi peut se rajouter l'histoire car les textes anciens donnent des indices sur où se trouvent les anciennes cités les plus prometteuses.
+
+Les conquistadors compensent la grande dangerosité de leur métier avec des pillages très lucratifs et l'implantation de colonies commerciales dans le monde entier. Le besoin en matières premières précieuses comme les terres rares est une grande source de revenu pour les conquistadors.
+
+#### Rapports aux autres coteries
+Leur richesse et leur besoin de muscle supplémentaire les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks), toujours prêts à partir à l'aventure comme mercenaires. Quand c'est de légitimité qu'ils ont besoin vis à vis du Consul et des missions qu'il leur donne ils sont souvent obligés malgré eux de faire équipe avec des [Jacobins](Jacobins). Ce n'est pas par plaisir car les conquistadors méprisent la prudence et l'obsession des procédures et de la morale qu'ont les jacobins. Mais c'est seulement à cette condition que le Consul leur octroiera des mission rémunérées donc ils se plient à cette exigence malgré l'insulte faite à leur honneur.
+
+Les conquistadors ont de bons rapport avec les templiers qui partagent leur foi chrétienne et leur qualités martiales mais faire équipe est souvent difficile car la cupidité et la violence des conquistadors heurte souvent les [Templiers](Templiers) pour qui la pitié et le désintéressement sont les premières des vertus.
