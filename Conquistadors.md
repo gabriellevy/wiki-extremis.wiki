@@ -4,8 +4,12 @@
 
 Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisé y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
 
+![](https://qph.fs.quoracdn.net/main-qimg-4c3d3931586ed08f16a55a13334241dd)
+
 #### Doctrine sur la magie
 Les conquistadors ont développé une magie à l'image de leur tempérament : ardente. Par un mélange de prière au Dieu chrétien purificateur et de rituels ils sont capables de créer et de contrôler la flamme. Cette capacité irrigue toute leur culture. Elle explique leur inégalable compétence en forge. Ce sont en eux qui créent les meilleurs alliages du monde, et ils les utilisent dans leur armement mais aussi dans leur architecture et tout leur artisanat. Ils se servent de leur pouvoir à la guerre bien sûr mais aussi pour tous les gestes de tous les jours comme allumer la pipe, chauffer leur cuisine ou s'éclairer. Un conquistador n'a jamais froid et ne mange jamais de viande crue où que ses aventures le mènent.
+
+Hidalgos, poètes et musique...
 
 #### profils types attirés par cette idéologie
 * ambitieux
@@ -46,6 +50,6 @@ Cette tâche est très difficile car en plus d'être très souvent irradiées le
 Les conquistadors compensent la grande dangerosité de leur métier avec des pillages très lucratifs et l'implantation de colonies commerciales dans le monde entier. Le besoin en matières premières précieuses comme les terres rares est une grande source de revenu pour les conquistadors.
 
 #### Rapports aux autres coteries
-Leur richesse et leur besoin de muscle supplémentaire les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks), toujours prêts à partir à l'aventure comme mercenaires. Quand c'est de légitimité qu'ils ont besoin vis à vis du Consul et des missions qu'il leur donne ils sont souvent obligés malgré eux de faire équipe avec des [Jacobins](Jacobins). Ce n'est pas par plaisir car les conquistadors méprisent la prudence et l'obsession des procédures et de la morale qu'ont les jacobins. Mais c'est seulement à cette condition que le Consul leur octroiera des mission rémunérées donc ils se plient à cette exigence malgré l'insulte faite à leur honneur.
+Leur richesse et leur besoin de muscle supplémentaire les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks), toujours prêts à partir à l'aventure comme mercenaires. Quand c'est de légitimité qu'ils ont besoin vis à vis du Consul et des missions qu'il leur donne ils sont souvent obligés malgré eux de faire équipe avec des [Jacobins](Les-Jacobins). Ce n'est pas par plaisir car les conquistadors méprisent la prudence et l'obsession des procédures et de la morale qu'ont les jacobins. Mais c'est seulement à cette condition que le Consul leur octroiera des mission rémunérées donc ils se plient à cette exigence malgré l'insulte faite à leur honneur.
 
 Les conquistadors ont de bons rapport avec les templiers qui partagent leur foi chrétienne et leur qualités martiales mais faire équipe est souvent difficile car la cupidité et la violence des conquistadors heurte souvent les [Templiers](Templiers) pour qui la pitié et le désintéressement sont les premières des vertus.
