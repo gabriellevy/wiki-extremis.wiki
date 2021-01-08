@@ -16,10 +16,10 @@ Les conquistadors ont développé une magie à l'image de leur tempérament : ar
 * opportuniste
 
 #### Technologie
-Le plus important pour un conquistador est que son équipement résiste aux situations les plus extrêmes. Froid, chaleur, radiations, maladies, monstres, humidité, leur matériel ainsi que leur propre corps doit résister à tout. En conséquence ils favorisent grandement la robustesse, la durabilité, et la capacité à pouvoir fonctionner sans ravitaillement. On peut du coup croire que leur équipement est dépassé vu son apparence rustique mais ce serait une erreur. Leurs armures à l'air moyen-âgeux sont faites du meilleur alliage qui soit et résistent aux armes modernes. Leurs casques intègrent des systèmes d'assistance à la respiration et de réalité augmentée. Ils ont très souvent des améliorations cybernétiques tant qu'elles sont simples et pratiques. Et surtout ils ont les meilleurs systèmes de régénération d'énergie à partir de l'environnement. Éloignés comme ils le sont de la civilisation ils doivent compter sur le soleil, le vent ou même leurs propres muscles pour maintenir leur équipement en état de marche.
+Le plus important pour un conquistador est que son équipement résiste aux situations les plus extrêmes. Froid, chaleur, radiations, maladies, monstres, humidité, leur matériel ainsi que leur propre corps doit résister à tout. En conséquence ils favorisent grandement la robustesse, la durabilité, et la capacité à pouvoir fonctionner sans ravitaillement. On peut en les voyant croire que leur équipement est dépassé vu son apparence rustique mais ce serait une erreur. Leurs armures à l'air antique sont faites du meilleur alliage qui soit et résistent aux tirs directs d'armes modernes. Leurs casques intègrent des systèmes d'assistance à la respiration et de réalité augmentée. Ils ont très souvent des améliorations cybernétiques tant qu'elles sont simples et pratiques. Et surtout ils ont les meilleurs systèmes de régénération d'énergie à partir de l'environnement. Éloignés comme ils le sont de la civilisation ils doivent compter sur le soleil, le vent ou même leurs propres muscles pour maintenir leur équipement en état de marche.
 
 ### Fondateur
-Cortez le légendaire explorateur
+Cortez le légendaire explorateur conquérant.
 
 ### Apparence et style
 
