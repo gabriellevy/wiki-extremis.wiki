@@ -36,7 +36,7 @@ Espagne de la renaissance mais combiné avec du matériel moderne. Leurs armures
 ![](https://i.pinimg.com/originals/85/7b/ac/857bac19de788db33b4d8b7a86388abb.jpg)
 
 #### Architecture
-Les conquistadors ont leur quartier principal à Honfleur. En bord de mer pour faciliter leurs expéditions. Ils ont aussi des colonies en des points multiples d'Extremis.
+Les conquistadors ont leur quartier principal à Saint-Malo. En bord de mer pour faciliter leurs expéditions. Ils ont aussi un petit quartier à la ville et de nombreuses colonies en des points multiples d'Extremis.
  
 Comment sont leurs maisons, leurs temples...?
 
