@@ -23,11 +23,6 @@
 ### [Cycle de jeu](Cycle-de-jeu)
 ### [???](%3F%3F%3F)
 
-## Les Coutumes
-Ensemble des règles que doit suivre la culture du joueur. En créer et les modifier est à priori le seul moyen de diriger les humains.
-### [Principes](Principes)
-### [Commandements](Commandements)
-
 # Coteries
 ### [Squelette de base de coterie](Squelette-de-description-de-faction)
 avancés : 
@@ -48,6 +43,7 @@ boarf:
 #### [Cathares](Cathares)
 #### [Russes](Russes)
 #### [Les hédonistes](Les-hédonistes)
+#### [Les libertins](Les-libertins)
 
 ## [Programmation](Programmation)
 
