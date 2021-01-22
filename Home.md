@@ -50,3 +50,6 @@ boarf:
 #### [Les hédonistes](Les-hédonistes)
 
 ## [Programmation](Programmation)
+
+## intéressant mais je sais pas trop où le caser : 
+ * [Jeanne d'arc](https://github.com/gabriellevy/destinRevolution/wiki/Sainte-Jeanne-d'arc) : tendance templiers mais bof
