@@ -1,13 +1,18 @@
 ### Fondateur
-Le fondateur est Hugues II de Payns, chevalier de Champagne.
 
-Mais c'est Louis IX qui est le fondateur spirituel des templiers. Même si il n'a jamais été officiellement templier, c'est lui qui le premier a su unir l'aristocratie guerrière franque avec l'église chrétienne ; puis qui a officialisé l'ordre avec le pape Innocent. Il est mort depuis longtemps mais a été canonisé par l'église et est vénéré comme saint par tous les templiers francs.
+La fondation de l'Ordre du Temple est si ancienne qu'elle se perds dans les tréfonds du temps. À en croire les templiers eux-mêmes ils existaient déjà en tant que guerriers saints aux temps bibliques et combattirent au côté du Roi David. Mais c'est pendant la lointaine ère chrétienne qu'ils devinrent ce qu'ils sont encore aujourd'hui : la fusion du chrétien ascétique et du fidèle et féroce guerrier Franc.
 
-Il se joint parfois comme saint vivant aux batailles ou aux messes.
+Sans pouvoir dater cette fondation qui dota le temple de sa [règle](Regle-du-Temple) sacrée les templiers reconnaissent essentiellement deux fondateurs : 
+ - Hugues II de Payns, chevalier de Champagne qui créa la première commanderie et combattit comme croisé aux temps anciens
+ - et le roi Louis IX qui est le fondateur spirituel des templiers. Même si il n'a jamais été officiellement templier, c'est lui qui le premier a su unir l'aristocratie guerrière franque avec l'église chrétienne ; puis qui a officialisé l'ordre avec le pape Innocent. Il a été canonisé par l'église et est vénéré comme saint par tous les templiers francs.
+
+Comme tous les héros du Temple ils se joignent parfois comme saint vivant aux batailles ou aux cérémonies.
 
 ### Idéologie
 
-Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation mais l'enrichissement n'est pas interdit, surtout lorsqu'il est utilisé pour financer les nombreux hôpitaux de l'ordre. Ainsi les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques.
+Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation au point qu'on ne peut rejoindre l'Ordre qu'en renonçant à toutes les possessions. L'Ordre lui-même est relativement riche mais toute possession personnelle est extrêmement limité et les fonds sont toujours mis en commun. Les fonds sont en priorité utilisés pour financer les nombreux hôpitaux de l'ordre. Les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques mais ils ne répugnent pas à faire des travaux bien moins valorisants.
+
+En plus de ce renoncement à l'enrichissement personnel les templiers doivent faire vœu de chasteté, qu'ils soient prêtres ou guerriers ne fait pas de différence. Ces deux règles à elles seules limitent drastiquement les postulants mais leur garantissent des néophytes dévots et motivés.
 
 #### La Foi avant tout
 
