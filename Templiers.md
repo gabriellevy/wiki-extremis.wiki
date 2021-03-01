@@ -12,7 +12,7 @@ Comme tous les héros du Temple ils se joignent parfois comme saint vivant aux b
 
 Basée sur la foi inébranlable en Dieu et sur l'honneur guerrier de l'aristocratie franque. Les templiers sont avant tout des guerriers saints avec un code de l'honneur très strict. Ce code de l'honneur méprise la cupidité et l'ostentation au point qu'on ne peut rejoindre l'Ordre qu'en renonçant à toutes les possessions. L'Ordre lui-même est relativement riche mais toute possession personnelle est extrêmement limité et les fonds sont toujours mis en commun. Les fonds sont en priorité utilisés pour financer les nombreux hôpitaux de l'ordre. Les templiers sont aussi mercenaires tant que la cause est jugée honorable par l'ordre. Leurs cibles favorites sont les magiciens maléfiques et les hérétiques mais ils ne répugnent pas à faire des travaux bien moins valorisants.
 
-En plus de ce renoncement à l'enrichissement personnel les templiers doivent faire vœu de chasteté, qu'ils soient prêtres ou guerriers ne fait pas de différence. Ces deux règles à elles seules limitent drastiquement les postulants mais leur garantissent des néophytes dévots et motivés.
+En plus de ce renoncement à l'enrichissement personnel les templiers doivent faire vœu de chasteté, qu'ils soient prêtres ou guerriers ne fait pas de différence. Ces deux règles à elles seules limitent drastiquement les postulants mais leur garantissent des néophytes dévots et motivés. Les templiers sont donc nettement moins nombreux que la moyenne des autres coteries mais ils est très rare qu'ils renoncent à leurs vœux et sont très fiers de leur statut.
 
 #### La Foi avant tout
 
