@@ -2,7 +2,7 @@
 
 La coterie d'Achéron a un principe d'une terrifiante clarté : la vie est surfaite. Il est temps que l'humanité dépasse ce stade et entre dans la non vie éternelle derrière le bienveillant guide qu'est la magie des ténèbres.
 
-Si il y a une coterie qui terrifie toutes les autres au point qu'elles seraient prêtes à toutes s'allier pour la détruire c'est bien la coterie des mort-vivants d'Achéron. Cruels, ténébreux, contre-natures, immortels, toujours au bord de la folie, les grands maître de l'ordre du bélier d'Achéron sont des personnages qui inspirent une terreur et une haine aussi mortelles l'une que l'autre. Heureusement pour eux les règles de la constitution sont claires et scrupuleusement respectés par la coterie. Peu importe qu'ils soient suspectées des pires plans et qu'on les juge à tort ou à raison des pires crimes : les achéronnais ont les mêmes droits que toutes les autres coteries et ont toujours le bénéfice du doute..
+Si il y a une coterie qui terrifie toutes les autres au point qu'elles seraient prêtes à toutes s'allier pour la détruire c'est bien la coterie des mort-vivants d'Achéron. Cruels, ténébreux, contre-natures, immortels, toujours au bord de la folie, les grands maître de l'ordre du bélier d'Achéron sont des personnages qui inspirent une terreur et une haine aussi mortelles l'une que l'autre. Heureusement pour eux les règles de la constitution sont claires et scrupuleusement respectés par la coterie. Peu importe qu'ils soient suspectés des pires plans et qu'on les juge coupables, à tort ou à raison, des pires crimes : les achéronnais ont les mêmes droits que tous les autres citoyens et sont innocents jusqu'à preuve du contraire.
 
 #### Doctrine sur la magie
 
