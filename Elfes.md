@@ -5,9 +5,11 @@ L'agrément pour eux va bien au delà de la personne elle-même. Tous leurs arti
 
 La facette sombre de cette vision est qu'ils sont impitoyables envers la médiocrité et vite obsédés par leur art. C'est sans doute la coterie avec le plus fort taux de suicide.
 
-#### Morale elfique
+#### Ascension elfique
 
+Quand un aspirant rejoint la coterie il peut être accepté même si son potentiel est faible. Mais il est très malvenu qu'il se considère déjà comme un elfe. De toute façon il est hautement improbable qu'il en ait la distinction et la beauté. Il va devoir lentement en devenir un en suivant la voie de l'ascension elfique.
 
+Cette voie touchera toutes les parties de sa vie. Elle fera de lui lentement de lui un être agréable et serin et un artisan expert. Son physique changera. Si il est petit il grandira, si il est laid ses traits s'adouciront, si sa voie est rauque elle deviendra plus mélodieuse. Ses oreilles deviendront pointues. Et un jour un esprit elfique ancien le jugera digne de partager son âme et il se réveillera un matin, transformé et parfait phyisiquement et moralement. Cet esprit elfique n le quittera plus jamais jusqu'à la fin de sa vie, qui pour un elfe est généralement de plusieurs siècles.
 
 #### Doctrine sur la magie
 Les elfes ont poussé l'utilisation de la magie à un niveau quasi scientifique. Autant que puisse l'être un art si sensible à l'inspiration et aux sentiments. Ils s'en servent essentiellement pour renforcer tout ce qui fait l'essence de l'elfe : leur beauté, leur charme, leur absence de maladie, leur perfection dans tous les arts. Ils l'utilisent souvent intuitivement mais encore plus souvent par des potions, des pommades, des philtres enchantés de toute sortes et d'efficacité très variée. Avec la magie rien ne peut être fait en série, tout est unique, et chaque potion porte la marque de son créateur, que les elfes appellent [alchimiste](Alchimiste).
