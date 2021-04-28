@@ -14,13 +14,17 @@ Cette voie touchera toutes les parties de sa vie. Elle fera de lui lentement de 
 #### Doctrine sur la magie
 Les elfes ont poussé l'utilisation de la magie à un niveau quasi scientifique. Autant que puisse l'être un art si sensible à l'inspiration et aux sentiments. Ils s'en servent essentiellement pour renforcer tout ce qui fait l'essence de l'elfe : leur beauté, leur charme, leur absence de maladie, leur perfection dans tous les arts. Ils l'utilisent souvent intuitivement mais encore plus souvent par des potions, des pommades, des philtres enchantés de toute sortes et d'efficacité très variée. Avec la magie rien ne peut être fait en série, tout est unique, et chaque potion porte la marque de son créateur, que les elfes appellent [alchimiste](Alchimiste).
 
+#### Technologie
+
+Il est impossible de décrire la technologie elfique tant elle est une émanation directe de la magie. Dès que ce qu'ils fabriquent est un minimum complexe une forme de magie y sera attachée, surtout si l'objet a un rapport avec l'art ou avec l'âme.
+
+Leur construction la plus étonnante en est l'exemple parfait : ils enchantent des glands pour faire pousser d'énormes chênes immortels. Durant toute sa croissance l'arbre est entretenu avec soin mais aussi déformé par des tailles et l'ajout de tuteurs pour se déployer d'une manière spécifique en accord avec les cycles des astres d'une façon que seuls les astronomes elfes peuvent comprendre. Ils appellent ces arbres des arbres d'infinité. Ils sont des catalyseurs de magie qui rendent la magie elfique bien plus efficace dans leur proximité. Mais surtout ils sont des refuges pour les âmes des elfes morts. Les vieux elfes viennent au pied d'un arbre et laissent leur âme les quitter pour aller l'habiter. C'est ici qu'ils se reposent et jouent pour l'éternité ; ou en attendant de choisir un aspirant dignes d'eux pour fusionner avec son âme.
+
 #### Mariage
 
 Les Elfes se marient librement mais doivent déjà être suffisament avancés sur la voie de l'elfe pour que leur mariage soit considéré comme un mariage elfique et pas comme un simple marriage civil. Rares sont les elfes qui se contentent de ce genre de mariage dégradant. Ils peuvent donc mettre très longtemps à se marier si ils en sont jugés indignes. Mais cela est sans doute sage car la monogamie est pratiquée et l'adultère est impensable. Ils se marient une seule et unique fois et le divorce elfique n'existe pas.
 
 Les conjoints peuvent se choisir bien avant de se marier, devenant ainsi fiancés. Ils échangent des anneaux et les fiançailles, qui durent au moins une année, pouvant être rompues en rendant l'anneau (un cas de figure rare). Après les fiançailles officielles, le couple choisit une date, au moins un an plus tard, pour le mariage. 
-
-#### Technologie
 
 #### profils types attirés par cette idéologie
 
