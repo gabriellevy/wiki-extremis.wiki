@@ -55,4 +55,8 @@ Comment sont leurs maisons, leurs temples...?
  * Quels métiers ont-t'ils pour habitude d'exercer ? 
  * quelle influence ont-t'ils sur le consule t sur les autres coteries ?
  * Ont-t'ils des alliés ?
+
+### Références : 
+Les orks V2 de warhammer 40 000 : 
+https://github.com/gabriellevy/destinRenpy/blob/main/donn%C3%A9es%20univers/orks/les%20orks.pdf
  
