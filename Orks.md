@@ -30,11 +30,25 @@ Les coteries aux technologies plus avancées comme les [transhumanistes](transhu
 * paresseux
 * anti intellectuel
 
-#### Musiques et sons associés
-cf musiques de dawn of war associées aux orks (tambours etc)
-
 ### Fondateur
 ???
+
+### Nature des orks
+
+La coterie ork est celle qui affecte le plus le corps de ses adeptes. D'abord lors de la prise du sérum d'orkitude, puis par l'ingestion de nourriture ork et surtout par l'influence magique des orks, la biologie de l'initié va profondément changer.
+
+Les transformations les plus impressionnantes peuvent apparaître dès l'ingestion du sérum d'orkitude :la peau verte et le grossissement de la masse musculaire. Ce n'est cependant que le début et progressivement des changements bien plus radicaux vont apparaître au point qu'un retour en arrière si on quitte la coterie peut être très dangereux : 
+* une algue symbiotique verte va se répandre dans son corps et changer la couleur et la texture de sa peau.
+* sa sensibilité à la douleur, physique et psychologique va diminuer drastiquement.
+* son corps va devenir très tolérant à des blessures et ds manipulations qui tueraient un humain normal. En particulier on pourra lui greefer des objets métallique directement sans qu'il y ait de rejet.
+* son corps va produire sans qu'il le sente des spores qi provoquent la reproduction d'espèces animales et végétales variées : les squigs et les champignons orkoïdes.
+
+#### Écosystème orkoïdes
+
+##### Squigs
+
+##### Champignons
+
 
 ### Coutumes
 
@@ -50,6 +64,7 @@ Les orks vivent à Poissy. Ce quartier est le plus bruyant et le plus pollué de
 Comment sont leurs maisons, leurs temples...?
 
 #### Musiques et sons associés
+cf musiques de dawn of war associées aux orks (tambours etc)
 
 ### Influence et rôle politique
 
