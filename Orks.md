@@ -13,13 +13,15 @@ L'autre facette essentielle de l'idéologie ork est leur vision de la vie profon
 La seule magie en laquelle les orques croient est la grande potion d'orkitude qui les transforme en ork à leur entrée dans la coterie. En véritié c'est la volonté des ork elle-même qui les transforme en orque, la potion étant un déclencheur surtout psychologique. Plus l'aspirant veut devenir ork et plus il a de chances que ça arrive. Plus les autres orks le respectent et veulent qu'ils soit des leurs et plus il y a de chances qu'il le devienne.
 
 #### Technologie
-Les orks sont un des rares peuples à avoir développé une technologie qui emprunte beaucoup au moderne mais en le modifiant pour diminuer massivement sa consommation d'énergie et le rendre utilisable à une époque où même le carburant pour voiture coûte une fortune.
+Les orks ont une technologie unique qui emprunte beaucoup au moderne mais en le modifiant pour diminuer massivement sa consommation d'énergie. Ils sont aussi experts en recyclage de matériaux et en réparations à la volée y compris sur un véhicule en cours d'utilisation. En conséquence comme les matières premières sont rares et chères sur Extremis la technologie ork est très demandée malgré son apparence rudimentaire.
 
-Leurs véhicules en particulier, malgré leur air rudimentaire, fonctionnent correctement et pour moins du dixième de consommation de l'équivalent moderne. 
+Leurs véhicules en particulier, malgré leur air de camelote mal finie, fonctionnent correctement et pour moins du dixième de consommation de l'équivalent moderne. 
 
-En conséquence les orks sont la seule faction ou posséder une voiture personnelle est possible et une des très rares qui sait encore fabriquer des avions utilisables :
+En conséquence les orks sont la seule faction dans laquelle posséder une voiture personnelle est possible (même si les orks ont plutôt un faible pour le buggy). Et une des très rares qui sait encore fabriquer des avions utilisables :
 
 ![](https://qph.fs.quoracdn.net/main-qimg-ec1a5251af21fef2d15a1fc536248d6e)
+
+Les coteries aux technologies plus avancées comme les [transhumanistes](transhumanistes) ont beau se sentir supérieurs, il leur est impossible d'utiliser leurs appareils à la même échelle que les orks pour la simple raison que leurs coûts sont trop élevés. Ainsi si le consul a besoin d'un avion dernier cri il demandera aux transhumanistes. Mais si il veut une flotte complète d'avions pour acheminer des marchadises de la manière la plus économique possible, ce seront les orks qui seront engagés. 
 
 #### profils types attirés par cette idéologie
 * violent
@@ -27,7 +29,6 @@ En conséquence les orks sont la seule faction ou posséder une voiture personne
 * pragmatique
 * paresseux
 * anti intellectuel
-* angoissés
 
 #### Musiques et sons associés
 cf musiques de dawn of war associées aux orks (tambours etc)
