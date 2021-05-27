@@ -45,16 +45,19 @@ Orkition : les humains souhaitant rejoindre définitivement la coterie Ork doive
 #### Vestimentaire
 
 #### Architecture
-Les orks vivent à Poissy.
+Les orks vivent à Poissy. Ce quartier est le plus bruyant et le plus pollué de la ville. Certaines disent qu'il a la meilleur ambiance. C'est assurément le quartier où l'espérance de vie est la plus courte. Car non seulement les orks sont violents mais ils sont aussi imprudents et distraits. Les accidents et explosions divers sont donc monnaie courante. Pire quand on a la malchance d'habiter prêt d'un mékano qui aime créer des appareils expérimentaux.
+
 Comment sont leurs maisons, leurs temples...?
 
 #### Musiques et sons associés
 
 ### Influence et rôle politique
 
+Les orks se désintéressent complètement de la politique et la politique préfère ne pas trop s'intéresser à eux. Comme ils ont des professionnels compétents dans presque tous les domaines ils ont rarement besoin d'assistance et vivent tranquilles de leur côté. Et heureusement car peu de gens s'installeraient volontairement dans le voisinage des orks. Malgré leur force ils sont si peu disciplinés qu'ils sont rarement engagés comme guerrier et aventuriers. Ils ont néanmoins de bons rapports avec les [conquistadors](conquistadors) et se portent massivement volontaires quand il s'agit d'aller piller des contrées lointaines.
+
+Le principal apport des orks à la civilisation est leur technologie facile à produire et bon marché. Ils sont en première ligne quand il s'agit de produire des véhicules en masse comme des flottes de navires.
+
  * Quels métiers ont-t'ils pour habitude d'exercer ? 
- * quelle influence ont-t'ils sur le consule t sur les autres coteries ?
- * Ont-t'ils des alliés ?
 
 ### Références : 
 Les orks V2 de warhammer 40 000 : 
