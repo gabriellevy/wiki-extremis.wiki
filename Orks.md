@@ -41,7 +41,7 @@ Les transformations les plus impressionnantes peuvent apparaître dès l'ingesti
 * une algue symbiotique verte va se répandre dans son corps et changer la couleur et la texture de sa peau.
 * sa sensibilité à la douleur, physique et psychologique va diminuer drastiquement.
 * son corps va devenir très tolérant à des blessures et ds manipulations qui tueraient un humain normal. En particulier on pourra lui greefer des objets métallique directement sans qu'il y ait de rejet.
-* son corps va produire sans qu'il le sente des spores qi provoquent la reproduction d'espèces animales et végétales variées : les squigs et les champignons orkoïdes.
+* son corps va produire sans qu'il le sente des spores qui provoquent la reproduction d'espèces animales et végétales variées : les squigs et les champignons orkoïdes. Ainsi où qu'ils aillent les orks amènent avec eux leur propre écosystème.
 
 #### Écosystème orkoïdes
 
