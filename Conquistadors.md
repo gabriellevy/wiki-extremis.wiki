@@ -55,3 +55,7 @@ Les conquistadors compensent la grande dangerosité de leur métier avec des pil
 Leur richesse et leur besoin de muscle supplémentaire les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks), toujours prêts à partir à l'aventure comme mercenaires. Quand c'est de légitimité qu'ils ont besoin vis à vis du Consul et des missions qu'il leur donne ils sont souvent obligés malgré eux de faire équipe avec des [Jacobins](Les-Jacobins). Ce n'est pas par plaisir car les conquistadors méprisent la prudence et l'obsession des procédures et de la morale qu'ont les jacobins. Mais c'est seulement à cette condition que le Consul leur octroiera des mission rémunérées donc ils se plient à cette exigence malgré l'insulte faite à leur honneur.
 
 Les conquistadors ont de bons rapport avec les templiers qui partagent leur foi chrétienne et leur qualités martiales mais faire équipe est souvent difficile car la cupidité et la violence des conquistadors heurte souvent les [Templiers](Templiers) pour qui la pitié et le désintéressement sont les premières des vertus.
+
+#### Inspirations à exploiter
+* les lier au style et à l'histoire vénitienne pour le côté commerçant, rapace, et la créativité
+* étendre l'importance de Saint Malo et leur côté corsaires autorisés à attaquer tous les bateaux non homologués par le consul
