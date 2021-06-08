@@ -41,7 +41,7 @@ boarf:
 #### [Celtes](Celtes)
 #### [Coterie des chats](Coterie-des-chats)
 #### [Cathares](Cathares)
-#### [Russes](Russes)
+#### [Tsaristes](Tsaristes)
 #### [Les hédonistes](Les-hédonistes)
 #### [Les libertins](Les-libertins)
 
