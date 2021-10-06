@@ -1,6 +1,6 @@
 ### Fondateur
 
-La fondation de l'Ordre du Temple est si ancienne qu'elle se perds dans les tréfonds du temps. À en croire les templiers eux-mêmes ils existaient déjà en tant que guerriers saints aux temps bibliques et combattirent au côté du Roi David. Mais c'est pendant la lointaine ère chrétienne qu'ils devinrent ce qu'ils sont encore aujourd'hui : la fusion du chrétien ascétique et du fidèle et féroce guerrier Franc.
+La fondation de l'Ordre du Temple est si ancienne qu'elle se perd dans les tréfonds du temps. À en croire les templiers eux-mêmes ils existaient déjà en tant que guerriers saints aux temps bibliques et combattirent au côté du Roi David. Mais c'est pendant la lointaine ère chrétienne qu'ils devinrent ce qu'ils sont encore aujourd'hui : la fusion du chrétien ascétique et du fidèle et féroce guerrier Franc.
 
 Sans pouvoir dater cette fondation qui dota le temple de sa [règle](Regle-du-Temple) sacrée les templiers reconnaissent essentiellement deux fondateurs : 
  - Hugues II de Payns, chevalier de Champagne qui créa la première commanderie et combattit comme croisé aux temps anciens
