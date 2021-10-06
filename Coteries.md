@@ -4,6 +4,12 @@ Les factions ont tendance à faire corps et se regrouper en groupe dans des quar
 
 Les factions ambitieuses vont inévitablement s'installer aux alentours de la [Ville](La-Ville) pour participer au tournoi de bataille et tenter de devenir de glorieuses [Factions Majeures](Factions-Majeures).
 
+## Coterie agréée
+
+Il s'agit des coteries ayant atteint une taille et une influece suffisante pour être agréées par le consul ce qui a les effets suivants : 
+ * elle peut être élue coterie dirigeante et occuper un des quartiers de Paris
+ * elle peut être tirée au sort pour faire partie des coteries qui éduqueront les jeunes avant leur majorité idéologique
+
 ## Capacités de jeu des factions
 
 ### Population
