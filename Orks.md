@@ -40,7 +40,7 @@ La coterie ork est celle qui affecte le plus le corps de ses adeptes. D'abord lo
 Les transformations les plus impressionnantes peuvent apparaître dès l'ingestion du sérum d'orkitude :la peau verte et le grossissement de la masse musculaire. Ce n'est cependant que le début et progressivement des changements bien plus radicaux vont apparaître au point qu'un retour en arrière si on quitte la coterie peut être très dangereux : 
 * une algue symbiotique verte va se répandre dans son corps et changer la couleur et la texture de sa peau.
 * sa sensibilité à la douleur, physique et psychologique va diminuer drastiquement.
-* son corps va devenir très tolérant à des blessures et ds manipulations qui tueraient un humain normal. En particulier on pourra lui greefer des objets métallique directement sans qu'il y ait de rejet.
+* son corps va devenir très tolérant à des blessures et des manipulations qui tueraient un humain normal. En particulier on pourra lui greffer des objets métallique directement sans qu'il y ait de rejet.
 * son corps va produire sans qu'il le sente des spores qui provoquent la reproduction d'espèces animales et végétales variées : les squigs et les champignons orkoïdes. Ainsi où qu'ils aillent les orks amènent avec eux leur propre écosystème.
 
 #### Écosystème orkoïdes
