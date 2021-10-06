@@ -11,6 +11,7 @@
 #### [Tour de la convention](Tour-de-la-convention)
 #### [Le consul](Consul)
 #### [La société de surveillance](La-société-de-surveillance)
+#### [L'académie de la pureté de la langue](L'académie-de-la-pureté-de-la-langue)
 #### [La Bastille](La-Bastille)
 ### - [Les Coteries](Coteries)
 
