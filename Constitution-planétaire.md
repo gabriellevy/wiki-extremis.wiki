@@ -3,9 +3,9 @@ La constitution a été promulguée par l'alliance des factions pour être une l
 
 * tous les peuples du monde doivent parler la même langue, le français. Il est interdit de créer de nouvelles langues. Les règles du français sont mises en places et surveillées par l'[académie](L'académie-de-la-pureté-de-la-langue). Les contrevenants sont emmenés en camps de rééducation linguistique. [Les Coteries](Coteries) encourageant à parler des dialectes qui leur sont propres sont déclarées illégales et doivent être démantelées et anéanties par la coalition de toutes les autres factions. Les argots sont tolérés mais à partir du moment où les [robots gardiens de la pureté](L'académie-de-la-pureté-de-la-langue#les-gardiens-de-la-pureté) de la langue deviennent incapables de comprendre le français d'un citoyen quel qu'il soit, la rééducation est inévitable.
 
-* Aucune faction ne doit créer de pays ou de ville qui lui est propre. Une ville ne peut être créée que par au minimum 4 factions alliées. Une ville occupée par une unique faction doit être démantelée.
+* Aucune coterie ne doit créer de pays ou de ville qui lui est propre. Une ville ne peut être créée que par au minimum 4 coteries alliées. Une ville occupée par une unique coterie doit être démantelée.
 
-* Aucun faction ne doit avoir de territoire qui lui soit privé. La libre circulation des personnes est garantie.
+* Aucun coterie ne doit avoir de territoire qui lui soit privé. La libre circulation des personnes est garantie.
 
 * Le [calendrier](Calendrier) est unique. Toutes les mesures du temps doivent le suivre rigoureusement. Son début correspond à la promulgation de la constitution et tous les temps antérieurs sont déclarés barbares, violents et inférieurs. Il est interdit de les décrire de manière positive.
 
@@ -13,5 +13,5 @@ La constitution a été promulguée par l'alliance des factions pour être une l
 
 * Les enfants doivent tous naître humains selon les critères de la constitution. Ils doivent être scolarisés dans une école conventionnelle où au moins 6 factions sont représentées à la fois parmi les élèves et parmi les enseignants. Toute contrainte directe exercée sur les enfants pour les pousser vers l'une ou l'autre des factions avant leur **majorité idéologique** est illégale, y compris par leurs parents.
 
-* La **majorité idéologique** est fixée à vingt ans. Avant cela les adolescents accompliront des années d'éducation dans au moins 4 coteries tirées au hasard. Une fois cela fait ils sont autorisés à rejoindre des groupes de plus de cinq personnes, coteries ou autres. Si ils n'ont pas déjà choisi de rejoindre une des coteries chez lesquelles ils ont étudié, ils deviennent la cible de tous les propagandistes.
+* La **majorité idéologique** est fixée à vingt ans. Avant cela les adolescents accompliront des années d'éducation dans au moins 4 [Coteries agréées](Coteries#coterie-agréée) tirées au hasard. Une fois cela fait ils sont autorisés à rejoindre des groupes de plus de cinq personnes, coteries ou autres. Si ils n'ont pas déjà choisi de rejoindre une des coteries chez lesquelles ils ont étudié, ils deviennent la cible de tous les propagandistes.
 
