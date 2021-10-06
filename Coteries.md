@@ -2,12 +2,12 @@ Les coteries sont des groupes d'intérêt ayant une idéologie, une identité fo
 
 Les factions ont tendance à faire corps et se regrouper en groupe dans des quartiers spécifiques. La [constitution planétaire](Constitution-planétaire) leur interdit néanmoins de créer des communauté isolées et d'interdire l'entrée de leur territoire aux non membres donc il n'existe aucun pays ou même ville dédié à une faction. De même il est interdit de créer des langages et ne pas respecter les règles de langage de l'académie est interdit.
 
-Les factions ambitieuses vont inévitablement s'installer aux alentours de la [Ville](La-Ville) pour participer au tournoi de bataille et tenter de devenir de glorieuses [Factions Majeures](Factions-Majeures).
+Les factions ambitieuses vont inévitablement s'installer aux alentours de la [Ville](La-Ville) pour participer au tournoi de bataille et tenter de devenir de glorieuses [coteries Majeures](Coteries-Majeures).
 
 ## Coterie agréée
 
 Il s'agit des coteries ayant atteint une taille et une influece suffisante pour être agréées par le consul ce qui a les effets suivants : 
- * elle peut être élue coterie dirigeante et occuper un des quartiers de Paris
+ * elle peut être élue coterie majeure et occuper un des [quartiers](Les-Quartiers) de Paris
  * elle peut être tirée au sort pour faire partie des coteries qui éduqueront les jeunes avant leur majorité idéologique
 
 ## Capacités de jeu des factions
