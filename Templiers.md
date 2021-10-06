@@ -62,7 +62,7 @@ Les templiers portent des tuniques blanches plus ou moins longues et ont souvent
 ![](https://raw.githubusercontent.com/gabriellevy/destinExtremis/master/images/croisade_franque/croix_rouge.jpg)
 
 #### Architecture
-Les croisés vivent dans le quartier Saint-Denis. L'ancienne basilique, miraculeusement conservée, est leur bien le plus précieux et aucun non initié ne peut l'approcher. Il ont aussi plusieurs commanderies dans le monde qui sont tout à la fois des lieux saints, des forteresses, et des banques où les gens peuvent entreposer leurs richesses.
+Les croisés vivent dans le quartier Saint-Denis. L'ancienne basilique, miraculeusement conservée, est leur bien le plus précieux et aucun non initié ne peut l'approcher. Il ont aussi plusieurs commanderies dans le monde qui sont tout à la fois des lieux saints, des forteresses, et des banques où les voyageurs peuvent sans risque entreposer leurs richesses.
 
 #### Musiques et sons associés
 
