@@ -4,4 +4,6 @@ La raison est que vu la puissance qu'ont les représentations mentales sur la r�
 
 ## Les gardiens de la pureté
 
+Ces gardiens sont des petits robots drones flottants en permanence pamri leur population. Leur seule et unique fonction est d'écouter les paroles échangées par les humains autour d'eux et de les analyser. Si des innovations de langage, ou pire, des dialectes non français, sont détectés, ils sont immédiatement signalés au consul qui prenda les mesures appropriées. La sanction pouvant aller du simple blâme à la déportation en camps de rééducation linguistique.
+
 Ces robots sont naturellement conçus pour être incapables d'apprendre au contact des humains. Ils ne reçoivent de nouveaux mots que de l'académie elle-même.
