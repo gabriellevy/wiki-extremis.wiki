@@ -4,6 +4,8 @@ Les factions ont tendance à faire corps et se regrouper en groupe dans des quar
 
 Les factions ambitieuses vont inévitablement s'installer aux alentours de la [Ville](La-Ville) pour participer au tournoi de bataille et tenter de devenir de glorieuses [coteries Majeures](Coteries-Majeures).
 
+[Liste des coteries](Liste-des-coteries)
+
 ## Coterie agréée
 
 Il s'agit des coteries ayant atteint une taille et une influece suffisante pour être agréées par le consul ce qui a les effets suivants : 
