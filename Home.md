@@ -13,29 +13,7 @@
 #### [La société de surveillance](La-société-de-surveillance)
 #### [L'académie de la pureté de la langue](L'académie-de-la-pureté-de-la-langue)
 #### [La Bastille](La-Bastille)
-### - [Les Coteries](Coteries)
-
-# Coteries
-### [Squelette de base de coterie](Squelette-de-description-de-faction)
-avancés : 
-#### [Transhumanistes](Transhumanistes)
-#### [Elfes](Elfes)
-#### [Templiers](Templiers)
-#### [Orks](Orks)
-#### [Conquistadors](Conquistadors)
-a du potentiel : 
-#### [Tyranides](Tyranides)
-#### [Achéron](Achéron)
-#### [Victoriens](Victoriens)
-#### [Jacobins](Les-Jacobins)
-boarf:
-#### [Esprit de la nature](Esprit-de-la-nature)
-#### [Celtes](Celtes)
-#### [Coterie des chats](Coterie-des-chats)
-#### [Cathares](Cathares)
-#### [Tsaristes](Tsaristes)
-#### [Les hédonistes](Les-hédonistes)
-#### [Les libertins](Les-libertins)
+#### [Les Coteries](Coteries)
 
 ## [Programmation](Programmation)
 
