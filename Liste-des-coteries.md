@@ -1,20 +1,24 @@
+# Avancées et déjà intégrées dans au moins un minijeu : 
+* [Transhumanistes](Transhumanistes)
+* [Elfes](Elfes)
+* [Templiers](Templiers)
+* [Orks](Orks)
+* [Conquistadors](Conquistadors)
+
+# A du potentiel : 
+* [Tyranides](Tyranides)
+* [Achéron](Achéron)
+* [Victoriens](Victoriens)
+* [Jacobins](Les-Jacobins)
+
+# Boarf gardés comme référence ou en cas de grosse inspiration :
+* [Esprit de la nature](Esprit-de-la-nature)
+* [Celtes](Celtes)
+* [Coterie des chats](Coterie-des-chats)
+* [Cathares](Cathares)
+* [Tsaristes](Tsaristes)
+* [Les hédonistes](Les-hédonistes)
+* [Les libertins](Les-libertins)
+
 ### [Squelette de base de coterie](Squelette-de-description-de-faction)
-avancés : 
-#### [Transhumanistes](Transhumanistes)
-#### [Elfes](Elfes)
-#### [Templiers](Templiers)
-#### [Orks](Orks)
-#### [Conquistadors](Conquistadors)
-a du potentiel : 
-#### [Tyranides](Tyranides)
-#### [Achéron](Achéron)
-#### [Victoriens](Victoriens)
-#### [Jacobins](Les-Jacobins)
-boarf:
-#### [Esprit de la nature](Esprit-de-la-nature)
-#### [Celtes](Celtes)
-#### [Coterie des chats](Coterie-des-chats)
-#### [Cathares](Cathares)
-#### [Tsaristes](Tsaristes)
-#### [Les hédonistes](Les-hédonistes)
-#### [Les libertins](Les-libertins)
+À utliser comme référence pour créer de nouvelles coteries.
