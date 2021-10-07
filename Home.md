@@ -1,10 +1,13 @@
 # Wiki de l'univers de Extremis
 
+
 # [Humanité](Humanité)
 ## [La technologie](La-Technologie)
 
+
 # [La ville](La-ville)
 ## [Les quartiers](Les-quartiers)
+
 
 # La politique
 ## Gouvernement central
@@ -17,6 +20,3 @@
 
 ## [Les Coteries](Coteries)
 ### [Liste de toutes les coteries](Liste-des-coteries)
-
-## intéressant mais je sais pas trop où le caser : 
- * [Jeanne d'arc](https://github.com/gabriellevy/destinRevolution/wiki/Sainte-Jeanne-d'arc) : tendance templiers mais bof
