@@ -1,3 +1,5 @@
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg/1920px-Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg)
+
 ### Idéologie
 La vie est une redoutable épreuve à surmonter sans aucune récompense à la clé. Les humains sont sur terre pour souffrir aussi longtemps qu'ils parviendront à survivre. Le destin est tout tracé et le combattre est folie. Mieux vaut s'armer pour le subir avec autant d'endurance que possible mais ne pas le défier. Inutile de s'épuiser dans des plans complexes puisque la fortune déterminera le résultat final quoiqu'il arrive. L'opportunisme est la règle mais à court terme.
 
