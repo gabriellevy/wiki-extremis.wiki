@@ -10,12 +10,15 @@ Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'il
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
 
-#### profils types attirés par cette idéologie
+#### Organisation politique
+Chef interne ? Clans ? Élections ?
+
+#### Profils types attirés par cette idéologie
 (personnalité, sexe, physique etc...)
 
 Et comment cette coterie les transforme-t'elle ?
 
-### Fondateur
+#### Fondateur
 Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, par exemple les personnages politiques de la révolution française.
 
 ### Apparence et style
