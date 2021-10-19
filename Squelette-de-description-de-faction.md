@@ -7,6 +7,8 @@ Il doit s'agir d'une coterie basée (vaguement) sur les humains et ces humains d
 
 Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
 
+#### Religion
+
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
 
