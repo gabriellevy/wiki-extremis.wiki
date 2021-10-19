@@ -10,13 +10,13 @@
 * [Achéron](Achéron)
 * [Victoriens](Victoriens)
 * [Jacobins](Les-Jacobins)
+* [Cosaques](Cosaques)
 
 # Boarf gardés comme référence ou en cas de grosse inspiration :
 * [Esprit de la nature](Esprit-de-la-nature)
 * [Celtes](Celtes)
 * [Coterie des chats](Coterie-des-chats)
 * [Cathares](Cathares)
-* [Tsaristes](Tsaristes)
 * [Les hédonistes](Les-hédonistes)
 * [Les libertins](Les-libertins)
 
