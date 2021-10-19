@@ -1,13 +1,13 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg/1920px-Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg)
 
-### Idéologie
-La vie est une redoutable épreuve à surmonter sans aucune récompense à la clé. Les humains sont sur terre pour souffrir aussi longtemps qu'ils parviendront à survivre. Le destin est tout tracé et le combattre est folie. Mieux vaut s'armer pour le subir avec autant d'endurance que possible mais ne pas le défier. Inutile de s'épuiser dans des plans complexes puisque la fortune déterminera le résultat final quoiqu'il arrive. L'opportunisme est la règle mais à court terme.
+==> ce nom est temporaire en attendant que je trouve quelque chose qui évoque simultanément les différentes influences : russes, cosaques, turcs animistes.
 
-Les lois et l'ordre sont méprisés à part quand ils sont assurés par la violence et une force nettement supérieure, dans ce cas ils inspirent la peur et le respect. 
+### Idéologie
+
 
 #### Doctrine sur la magie
 
-Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'ils ?
+Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exprime à travers elle, en particulier via les animaux qui veillent sur les humains sous formes d'un esprit totem.
 
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
@@ -24,8 +24,11 @@ Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige e
 
 #### Vestimentaire
 
-#### Architecture
+#### Lieus de vie
 Quel est leur quartier ?
+Ils ne vivent que très peu dans les villes et encore moins dans La capitale qu'ils trouvent oppressante et trop policée. Ils préfèrent les grands espaces et la liberté et sont très largement nomades. On les trouve donc dans une multitude d'endroits de l'atlantique au pacifique sur presque tout le continent eurasien. Ils sont sans conteste la coterie la plus répandue au monde, qu'ils considèrent comme leur terrain de jeu.
+
+
 Comment sont leurs maisons, leurs temples...?
 
 #### Musiques et sons associés
@@ -33,8 +36,9 @@ Comment sont leurs maisons, leurs temples...?
 ### Influence et rôle politique
 
  * Quels métiers ont-t'ils pour habitude d'exercer ? 
-Les tasristes sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont aps choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
+Ils sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont aps choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
 
  * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
- * Ont-t'ils des alliés ?
+#### Alliés
+Ils aiment peu les étrangers qui amènent toujours des problèmes avec leur faiblesse et leurs lois envahissantes mais ils respectent à la lettre les lois du consul sur le droit de passage et même sont très hospitaliers quand ils estiment que cela est leur devoir, c'est à dire selon les coutumes de leur clan propre.
 
