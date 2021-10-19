@@ -12,13 +12,17 @@ Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exp
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
 
-#### profils types attirés par cette idéologie
+#### Profils types attirés par cette idéologie
 (personnalité, sexe, physique etc...)
 
 Et comment cette coterie les transforme-t'elle ?
 
-### Fondateur
-Il s'agit de la personne qui a fondé la faction et éventuellement  la dirige encore. Ce serait amusant de tous les baser sur des idéologues connus correspondant grosso modo à l'esprit de la faction, par exemple les personnages politiques de la révolution française.
+#### Organisation politique
+
+Leur organisation politique dépend directement de leur mode de vie basé sur le nomadisme et la liberté : ils sont dispersés en une multitude de clans aux coutumes et religions différentes. Ces clans sont mobiles, ils leur arrive souvent de fusionner, de se séparer et les cosaques sont très largement libres de passer de l'un à l'autre.
+
+#### Fondateur
+Un genre de Tarass Boulba de Gogol ? ====> À lire
 
 ### Apparence et style
 
