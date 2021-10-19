@@ -7,7 +7,11 @@
 
 #### Doctrine sur la magie
 
-Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exprime à travers elle, en particulier via les animaux qui veillent sur les humains sous formes d'un esprit totem.
+Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exprime à travers elle, en particulier via les animaux qui veillent sur les humains sous formes d'un esprit totem. Beaucoup portent un nom ou un surnom d'animal qui reflète leur personnalité. Plus ils pratiquent la magie plus leur nom d'animal chamanique prend le pas sur leur ancien nom.
+
+#### Religion
+
+Ils sont extrêmement curieux de religion et très respectueux des prêtres quels qu'ils soient. Le résultat est que même si le chamanisme Tengri domine parmi leur peuple ils sont de religion très variées et font des synthèses souvent étonnantes envers les différentes religions qui leur plaisent.
 
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
@@ -28,7 +32,7 @@ Un genre de Tarass Boulba de Gogol ? ====> À lire
 
 #### Vestimentaire
 
-#### Lieus de vie
+#### Lieux de vie
 Quel est leur quartier ?
 Ils ne vivent que très peu dans les villes et encore moins dans La capitale qu'ils trouvent oppressante et trop policée. Ils préfèrent les grands espaces et la liberté et sont très largement nomades. On les trouve donc dans une multitude d'endroits de l'atlantique au pacifique sur presque tout le continent eurasien. Ils sont sans conteste la coterie la plus répandue au monde, qu'ils considèrent comme leur terrain de jeu.
 
