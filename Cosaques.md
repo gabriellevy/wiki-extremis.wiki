@@ -49,7 +49,12 @@ Ils ont des temples aussi variés que leurs très nombreuses religions. Pour leu
 
 Les zaporogues, de part leur sens de la liberté et leur manque de patience envers les lois complexes, détestent la politique complexe de la Ville et ont de ce fait un rôle très mineur dans la politique malgré leur très grand nombre estimé qui leur probablement d'être une coterie majeure si ils le décidaient.
 
- * Quels métiers ont-t'ils pour habitude d'exercer ? 
+Loin de leur causer des problèmes cette attitude est très bien vue par les autres côteries et même par le consul car les zaporogues sont un concurrent de moins en politique et restent extrêmement respectueux des rares règles qui s'adressent encore à eux dans les steppes où ils aiment le plus séjourner. Ainsi ils laissent libres accès aux voyageurs quelle que soit leur coterie, voire même l'accueillent avec leur hospitalité réputée. Ils obéissent aussi sans discuter aux ordres du consul qu'ils appellent leur tsar et seule véritable Souverain. Enfin, ils tiennent les frontières les plus éloignées des terres encore accessibles aux hommes dans la grande eurasie. Ils combattent donc régulièrement les mutants non humains et sont un service de renseignement précieux pour le consul là où ses robots espions ont du mal à pénétrer.
+
+#### Métiers
+
+
+
 Ils sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont pas choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
 
 #### Alliés
