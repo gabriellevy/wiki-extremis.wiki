@@ -59,6 +59,5 @@ Les deux activités principales des zaporogues sont l'élevage et le commerce. I
 
 Ils sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont pas choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
 
-#### Alliés
-Ils aiment peu les étrangers qui amènent toujours des problèmes avec leur faiblesse et leurs lois envahissantes mais ils respectent à la lettre les lois du consul sur le droit de passage et même sont très hospitaliers quand ils estiment que cela est leur devoir, c'est à dire selon les coutumes de leur clan propre.
+#### Alliés ??
 
