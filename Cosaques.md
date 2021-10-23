@@ -9,6 +9,8 @@
 
 Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exprime à travers elle, en particulier via les animaux qui veillent sur les humains sous formes d'un esprit totem. Beaucoup portent un nom ou un surnom d'animal qui reflète leur personnalité. Plus ils pratiquent la magie plus leur nom d'animal chamanique prend le pas sur leur ancien nom.
 
+Cette magie est tout à fait acceptée et encouragée tant que ce sont les chamans qui la pratiquent. Les amateurs qui expérimentent eux-mêmes sont réputés dangereux.
+
 #### Religion
 
 Ils sont extrêmement curieux de religion et très respectueux des prêtres quels qu'ils soient. Le résultat est que même si le chamanisme Tengri domine parmi leur peuple ils sont de religions très variées et font des synthèses souvent étonnantes entre les différentes croyances qui leur plaisent. Ils ont aussi l'habitude d'emmagasiner les superstitions à chaque fois qu'ils rencontrent une autre personne qui les applique. Les plus vieux finissent par obéir à tellement de principes et de proverbes du monde entier qu'il leur faut un temps fou pour prendre la moindre décision.
