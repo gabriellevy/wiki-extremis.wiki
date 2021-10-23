@@ -11,7 +11,7 @@ Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exp
 
 #### Religion
 
-Ils sont extrêmement curieux de religion et très respectueux des prêtres quels qu'ils soient. Le résultat est que même si le chamanisme Tengri domine parmi leur peuple ils sont de religion très variées et font des synthèses souvent étonnantes envers les différentes religions qui leur plaisent.
+Ils sont extrêmement curieux de religion et très respectueux des prêtres quels qu'ils soient. Le résultat est que même si le chamanisme Tengri domine parmi leur peuple ils sont de religions très variées et font des synthèses souvent étonnantes entre les différentes croyances qui leur plaisent. Ils ont aussi l'habitude d'emmagasiner les superstitions à chaque fois qu'ils rencontrent une autre personne qui les applique. Les plus vieux finissent par obéir à tellement de principes et de proverbes du monde entier qu'il leur faut un temps fou pour prendre la moindre décision.
 
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
@@ -47,9 +47,9 @@ Ils ont des temples aussi variés que leurs très nombreuses religions. Pour leu
 
 #### Rapport au consul et à la constitution
 
-Les zaporogues, de part leur sens de la liberté et leur manque de patience envers les lois complexes, détestent la politique complexe de la Ville et ont de ce fait un rôle très mineur dans la politique malgré leur très grand nombre estimé qui leur probablement d'être une coterie majeure si ils le décidaient.
+Les zaporogues, de part leur sens de la liberté et leur manque de patience envers les lois complexes, détestent la politique alambiquée de la Ville. Ils ont de ce fait un rôle très mineur dans la politique malgré leur très grand nombre estimé, qui leur permettrait probablement d'être une coterie majeure si ils le souhaitaient.
 
-Loin de leur causer des problèmes cette attitude est très bien vue par les autres côteries et même par le consul car les zaporogues sont un concurrent de moins en politique et restent extrêmement respectueux des rares règles qui s'adressent encore à eux dans les steppes où ils aiment le plus séjourner. Ainsi ils laissent libres accès aux voyageurs quelle que soit leur coterie, voire même l'accueillent avec leur hospitalité réputée. Ils obéissent aussi sans discuter aux ordres du consul qu'ils appellent leur tsar et seule véritable Souverain. Enfin, ils tiennent les frontières les plus éloignées des terres encore accessibles aux hommes dans la grande eurasie. Ils combattent donc régulièrement les mutants non humains et sont un service de renseignement précieux pour le consul là où ses robots espions ont du mal à pénétrer.
+Loin de leur causer des problèmes cette attitude est très bien vue par les autres côteries et même par le consul car les zaporogues sont un concurrent de moins en politique et restent extrêmement respectueux des rares règles qui s'adressent encore à eux dans les steppes où ils aiment le plus séjourner. Ainsi ils laissent libres accès aux voyageurs quelle que soit leur coterie. Ils les accueillent même chaudement car leur hospitalité est réputée. Bien des voyageurs perdus ont eu la vie sauve grâce à un nomade zaporogue au point qu'ils sont synonyme de bon présage pour les marchands. Ils obéissent aussi sans discuter aux ordres du consul qu'ils appellent leur tsar et seul véritable Souverain. Enfin, ils surveillent les frontières les plus éloignées des terres encore accessibles aux hommes dans la grande eurasie. Ils combattent donc régulièrement les mutants non humains et sont un service de renseignement précieux pour le consul là où ses robots espions ont du mal à pénétrer.
 
 #### Métiers
 
