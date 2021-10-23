@@ -1,6 +1,6 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg/1920px-Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg)
 
-==> ce nom est temporaire en attendant que je trouve quelque chose qui évoque simultanément les différentes influences : russes, cosaques, turcs animistes.
+==> ce nom est temporaire en attendant que je trouve quelque chose qui évoque simultanément les différentes influences : russes, cosaques, turcs animistes. Exemples : Zaporogues
 
 ### Idéologie
 
@@ -17,7 +17,7 @@ Ils sont extrêmement curieux de religion et très respectueux des prêtres quel
 Laquelle utilisent-ils ? En quelle quantité ?
 
 #### Profils types attirés par cette idéologie
-(personnalité, sexe, physique etc...)
+Devenir zaporogue intéressera avant tout les personnes éprises de liberté et de grands espaces. Il faudra aussi qu'elles ne soient pas effrayées par la vie à la dure, la chasse dans le froid, les combats contre les loups, les ours et les mutants.
 
 Et comment cette coterie les transforme-t'elle ?
 
@@ -45,10 +45,13 @@ Ils ont des temples aussi variés que leurs très nombreuses religions. Pour leu
 
 ### Influence et rôle politique
 
- * Quels métiers ont-t'ils pour habitude d'exercer ? 
-Ils sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont aps choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
+#### Rapport au consul et à la constitution
 
- * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
+Les zaporogues, de part leur sens de la liberté et leur manque de patience envers les lois complexes, détestent la politique complexe de la Ville et ont de ce fait un rôle très mineur dans la politique malgré leur très grand nombre estimé qui leur probablement d'être une coterie majeure si ils le décidaient.
+
+ * Quels métiers ont-t'ils pour habitude d'exercer ? 
+Ils sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont pas choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
+
 #### Alliés
 Ils aiment peu les étrangers qui amènent toujours des problèmes avec leur faiblesse et leurs lois envahissantes mais ils respectent à la lettre les lois du consul sur le droit de passage et même sont très hospitaliers quand ils estiment que cela est leur devoir, c'est à dire selon les coutumes de leur clan propre.
 
