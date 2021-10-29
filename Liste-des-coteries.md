@@ -10,7 +10,7 @@
 * [Achéron](Achéron)
 * [Victoriens](Victoriens)
 * [Jacobins](Les-Jacobins)
-* [Cosaques](Cosaques)
+* [Zaporogues](Zaporogues)
 
 # Boarf gardés comme référence ou en cas de grosse inspiration :
 * [Esprit de la nature](Esprit-de-la-nature)
