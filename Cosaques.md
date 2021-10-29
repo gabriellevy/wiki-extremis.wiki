@@ -4,6 +4,7 @@
 
 ### Idéologie
 
+Les zaporogues aiment avant tout la liberté et les grands espace. Les structure rigides et polluées des grandes villes les révulsent, de même que tout ce qui est organisé en profondeur et tout ce qui est basé sur la planification longue durée et la réflexion pure. Ils préfèrent agir impulsivement, obéir à leurs sentiments violents, rester libres autant que possible.
 
 #### Doctrine sur la magie
 
@@ -19,13 +20,13 @@ Ils sont extrêmement curieux de religion et très respectueux des prêtres quel
 Laquelle utilisent-ils ? En quelle quantité ?
 
 #### Profils types attirés par cette idéologie
-Devenir zaporogue intéressera avant tout les personnes éprises de liberté et de grands espaces. Il faudra aussi qu'elles ne soient pas effrayées par la vie à la dure, la chasse dans le froid, les combats contre les loups, les ours et les mutants.
+Devenir zaporogue intéressera avant tout les personnes éprises de liberté et d'impulsivité, ceux qui suivent leurs sentiments et réfléchissent ensuite. Il faudra aussi qu'elles ne soient pas effrayées par la vie à la dure, la chasse dans le froid, les combats contre les loups, les ours et les mutants.
 
 Et comment cette coterie les transforme-t'elle ?
 
 #### Organisation politique
 
-Leur organisation politique dépend directement de leur mode de vie basé sur le nomadisme et la liberté : ils sont dispersés en une multitude de clans aux coutumes et religions différentes. Ces clans sont mobiles, ils leur arrive souvent de fusionner, de se séparer et les cosaques sont très largement libres de passer de l'un à l'autre.
+Leur organisation politique dépend directement de leur mode de vie basé sur le nomadisme et la liberté : ils sont dispersés en une multitude de clans aux coutumes et religions différentes. Ces clans sont mobiles, ils leur arrive souvent de fusionner, de se séparer et les cosaques sont très largement libres de passer de l'un à l'autre. Leur coterie est néanmoins centrale dans leur vie mais d'une manière profondément sentimentale. Un zaporogue ne se demande jamais ce que sa coterie fait pour lui, il l'aime profondément, de manière désintéressée et il aime tous les autres zaporogues comme des frères.  
 
 #### Fondateur
 Un genre de Tarass Boulba de Gogol ? ====> À lire
@@ -44,6 +45,8 @@ En dehors de la grande ville ils vivent surtout dans des yourtes et des petites 
 Ils ont des temples aussi variés que leurs très nombreuses religions. Pour leur religion principale, qui est le chamanisme Tengri, ils n'ont pas de temple, seulement des sanctuaires disséminés dans le monde entier en pleine nature.
 
 #### Musiques et sons associés
+
+Les zaporogues sont réputés pour tous les arts mais c'est dans la musique qu'ils sont les plus impressionnants, c'est par elle qu'ils touchent le plus au cœur. Chaque zaporogue se doit d'au moins savoir chanter et le fait avec sa tribu en de nombreuses occasions, en particulier à chaque fête religieuse. Ils peuvent alors amener à des niveaux d'émotion déchirantes n'importe qui ; mais, couplé à leur nature sensible, c'est surtout sur les zaporogues eux-mêmes que l'effet est puissant. Une simple chanson selon son rythme, son thème et sa tonalité, peut tout aussi bien faire pleurer une tribu entière que la pousser dans une frénésie terrifiante.
 
 ### Influence et rôle politique
 
