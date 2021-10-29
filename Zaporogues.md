@@ -58,7 +58,7 @@ Loin de leur causer des problèmes cette attitude est très bien vue par les aut
 
 Les deux activités principales des zaporogues sont l'élevage et le commerce. Ils font paître dénormes troupeaux de vaches, chèvres ou moutons dans les étendues des steppes et vendent lait et laine à des prix imbattables car ils ont besoin de très peu d'argent pour vivre selon leur goût.
 
-Ils sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont pas choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
+Ils sont renommés dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse, la peinture, le cinéma. Ils sacrifient tout à cette passion au point qu'ils ne sont pas choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries. Leurs petites villes perdues dans les steppes ont toujours un théâtre. Celui de leur quartier de Saint Cloud est le plus grand et le plus beau de la Ville et contraste violemment avec la simplicité des habitations qui l'entourent.
 
 #### Alliés ??
 
