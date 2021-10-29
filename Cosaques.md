@@ -22,7 +22,7 @@ Laquelle utilisent-ils ? En quelle quantité ?
 #### Profils types attirés par cette idéologie
 Devenir zaporogue intéressera avant tout les personnes éprises de liberté et d'impulsivité, ceux qui suivent leurs sentiments et réfléchissent ensuite. Il faudra aussi qu'elles ne soient pas effrayées par la vie à la dure, la chasse dans le froid, les combats contre les loups, les ours et les mutants.
 
-Et comment cette coterie les transforme-t'elle ?
+Le principal changement qui s'opère chez les apprentis qui deviennent zaporogue est que leur sensibilité devient extrême : amour, haine, amitié, envie, vengeance tous les sentiments les plus puissants sont encore décuplés, rendant son comportement de plus en plus passionné et imprévisible. C'est ce qui rend les zaporogues à la fois de charmants compagnons très recherché car plus chaleureux qu'aucun homme, mais aussi des gens très inquiétant car agissant souvent de manière imprévisibles à cause de leurs coups de sang brusques.
 
 #### Organisation politique
 
