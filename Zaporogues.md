@@ -1,7 +1,5 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg/1920px-Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg)
 
-==> ce nom est temporaire en attendant que je trouve quelque chose qui évoque simultanément les différentes influences : russes, cosaques, turcs animistes. Exemples : Zaporogues
-
 ### Idéologie
 
 Les zaporogues aiment avant tout la liberté et les grands espace. Les structure rigides et polluées des grandes villes les révulsent, de même que tout ce qui est organisé en profondeur et tout ce qui est basé sur la planification longue durée et la réflexion pure. Ils préfèrent agir impulsivement, obéir à leurs sentiments violents, rester libres autant que possible.
@@ -63,4 +61,9 @@ Les deux activités principales des zaporogues sont l'élevage et le commerce. I
 Ils sont experts dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse. Ils sacrifient tout à cette passion au point qu'ils ne sont pas choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries.
 
 #### Alliés ??
+
+
+### Influences
+
+russes, cosaques, turcs animistes nomades
 
