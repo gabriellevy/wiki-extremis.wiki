@@ -12,7 +12,9 @@ Cette magie est tout à fait acceptée et encouragée tant que ce sont les chama
 
 #### Religion
 
-Ils sont extrêmement curieux de religion et très respectueux des prêtres quels qu'ils soient. Le résultat est que même si le chamanisme Tengri domine parmi leur peuple ils sont de religions très variées et font des synthèses souvent étonnantes entre les différentes croyances qui leur plaisent. Ils ont aussi l'habitude d'emmagasiner les superstitions à chaque fois qu'ils rencontrent une autre personne qui les applique. Les plus vieux finissent par obéir à tellement de principes et de proverbes du monde entier qu'il leur faut un temps fou pour prendre la moindre décision.
+Ils sont extrêmement curieux de religion et très respectueux des prêtres quels qu'ils soient. Le résultat est que même si le chamanisme Tengri domine parmi leur peuple ils sont de religions très variées et font des synthèses souvent étonnantes entre les différentes croyances qui leur plaisent. 
+
+Ils ont aussi l'habitude d'emmagasiner les superstitions à chaque fois qu'ils rencontrent une autre personne qui les applique. Les plus vieux finissent par obéir à tellement de principes et de proverbes du monde entier qu'il leur faut un temps fou pour prendre la moindre décision. L'autre résultat de toutes ces croyances en des superstitions est qu'une fois que suffisamment de zaporogues en sont convaincues, elles finissent par exister réellement, comme toujours sur Extremis. Il s'ensuit que les zaporogues où qu'ils aillent sont suivis de divers fantômes, objets porte bonheur ou porte malheur, et que quand on se joint à leur groupe il est très recommandé de se mettre au courant des gestes à faire ou ne pas faire pour se garder du mauvais œil.
 
 #### Technologie
 Laquelle utilisent-ils ? En quelle quantité ?
