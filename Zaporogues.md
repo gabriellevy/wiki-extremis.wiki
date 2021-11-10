@@ -38,11 +38,11 @@ Un genre de Tarass Boulba de Gogol ? ====> À lire
 #### Lieux de vie
 Ils ne vivent que très peu dans les villes et encore moins dans La capitale qu'ils trouvent oppressante et trop policée. Ils préfèrent les grands espaces et la liberté et sont très largement nomades. On les trouve donc dans une multitude d'endroits de l'atlantique au pacifique sur presque tout le continent eurasien. Ils sont sans conteste la coterie la plus répandue au monde, qu'ils considèrent comme leur terrain attitré et même leur responsabilité que le consul leur confie.
 
-Leur quartier est Saint-Cloud. Ils vivent ainsi proches du parc car ils ont beaucoup de mal à se passer de verdure. Ils ont néanmoins un quartier urbain sérieux quoique petit, qu'ils ont faire construire par les ingénieurs d'autres côteries.
+Leur quartier est Suresne. Ils vivent ainsi proches du bois de Boulogne car ils ont beaucoup de mal à se passer de verdure. Ils ont néanmoins un quartier urbain de qualité quoique petit. Si ce n'est pas le plus impressionnant, il a le mérite d'être construit avec goût et d'être capable d'accueillir les tribus qui viennent périodiquement dans la ville.
 
-En dehors de la grande ville ils vivent surtout dans des yourtes et des petites agglomérations construites en bois dans les lieux d'importance stratégiques comme les embouchures de fleuves.
+En dehors de la grande ville ils vivent surtout dans des yourtes et des petites agglomérations construites en bois dans les lieux d'importance stratégiques comme les embouchures de fleuves. 
 
-Ils ont des temples aussi variés que leurs très nombreuses religions. Pour leur religion principale, qui est le chamanisme Tengri, ils n'ont pas de temple, seulement des sanctuaires disséminés dans le monde entier en pleine nature.
+Ils ont des temples dans toutes leurs villes, aussi variés que leurs très nombreuses religions. Pour leur religion principale, qui est le chamanisme Tengri, ils n'ont pas de temple : seulement des sanctuaires disséminés dans le monde entier en pleine nature.
 
 #### Musiques et sons associés
 
