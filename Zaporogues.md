@@ -6,9 +6,9 @@ Les zaporogues aiment avant tout la liberté, les sentiments exacerbés, et les 
 
 #### Doctrine sur la magie
 
-Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exprime à travers elle, en particulier via les animaux qui veillent sur les humains sous formes d'un esprit totem. Beaucoup portent un nom ou un surnom d'animal qui reflète leur personnalité. Plus ils pratiquent la magie plus leur nom d'animal chamanique prend le pas sur leur ancien nom.
+Ils sont chamanistes et considèrent que toute magie vient de la nature et s'exprime à travers elle, en particulier via les animaux qui veillent sur les humains sous formes d'un esprit totem. Beaucoup portent un nom ou un surnom d'animal qui reflète leur personnalité. Plus ils pratiquent la magie plus leur nom d'animal chamanique prend le pas sur leur ancien nom et plus leur comportement se rapproche de celui de cet animal.
 
-Cette magie est tout à fait acceptée et encouragée tant que ce sont les chamans qui la pratiquent. Les amateurs qui expérimentent eux-mêmes sont réputés dangereux.
+Cette magie est tout à fait acceptée et encouragée tant que ce sont les chamans qui la pratiquent. Les amateurs qui expérimentent eux-mêmes sont par contre réputés dangereux. Sans être interdits, ils sont mal vus et rarement acceptés dans les communautés zaporogues.
 
 #### Religion
 
