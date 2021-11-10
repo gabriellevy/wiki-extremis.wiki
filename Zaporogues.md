@@ -2,7 +2,7 @@
 
 ### Idéologie
 
-Les zaporogues aiment avant tout la liberté et les grands espace. Les structure rigides et polluées des grandes villes les révulsent, de même que tout ce qui est organisé en profondeur et tout ce qui est basé sur la planification longue durée et la réflexion pure. Ils préfèrent agir impulsivement, obéir à leurs sentiments violents, c'est pour eux ce qui différencie les humains des robots du consul.
+Les zaporogues aiment avant tout la liberté, les sentiments exacerbés, et les grands espace. Les structure rigides et polluées des grandes villes les révulsent, de même que tout ce qui est organisé en profondeur et tout ce qui est basé sur la planification longue durée et la réflexion pure. Ils préfèrent agir impulsivement, obéir à leurs sentiments violents, c'est pour eux ce qui fait la différence entre vrais humains et robots du consul.
 
 #### Doctrine sur la magie
 
