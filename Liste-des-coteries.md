@@ -4,13 +4,13 @@
 * [Templiers](Templiers)
 * [Orks](Orks)
 * [Conquistadors](Conquistadors)
+* [Zaporogues](Zaporogues)
 
 # A du potentiel : 
 * [Tyranides](Tyranides)
 * [Achéron](Achéron)
 * [Victoriens](Victoriens)
 * [Jacobins](Les-Jacobins)
-* [Zaporogues](Zaporogues)
 
 # Boarf gardés comme référence ou en cas de grosse inspiration :
 * [Esprit de la nature](Esprit-de-la-nature)
