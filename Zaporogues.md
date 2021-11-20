@@ -58,7 +58,7 @@ Loin de leur causer des problèmes cette attitude est très bien vue par les aut
 
 #### Métiers
 
-Les deux activités principales des zaporogues sont l'élevage et le commerce. Ils font paître dénormes troupeaux de vaches, chèvres ou moutons dans les étendues des steppes et vendent lait et laine à des prix imbattables car ils ont besoin de très peu d'argent pour vivre selon leur goût.
+Les activités principales des zaporogues sont l'élevage, la chasse et le commerce. Ils font paître d'énormes troupeaux de vaches, chèvres ou moutons dans les étendues des steppes et vendent lait et laine à des prix imbattables car ils ont besoin de très peu d'argent pour vivre selon leur goût. Ils sont aussi des trappeurs redoutables experts dans la récolte des fourrures.
 
 Ils sont renommés dans presque toutes les disciplines artistiques. Que ce soit la musique, la poésie, le roman, la danse, la peinture, le cinéma. Ils sacrifient tout à cette passion au point qu'ils ne sont pas choqués de vivre dans des taudis si leurs salles de spectacles restent somptueuses et ridiculisent celles des autres coteries. Leurs petites villes perdues dans les steppes ont toujours un théâtre. Celui de leur quartier de Suresne est le plus grand et le plus beau de la Ville et contraste violemment avec la simplicité des habitations qui l'entourent.
 
@@ -66,7 +66,7 @@ Ils sont renommés dans presque toutes les disciplines artistiques. Que ce soit 
 
 Bien qu'ils soient accueillants et bien vus car très utiles, les zaporogues sont trop différents dans leurs manières de vivre et de penser pour réellement s'entendre avec une autre coterie quelle qu'elle soit. Derrière les banquets de bienvenue pour les étrangers, le mépris pour les citadins-comme ils les appellent-, n'est jamais loin.
 
-En conséquence ils n'ont aucun véritable allié même si ils sont très souvent en contact avec les coteries qui opèrent loin de la Ville. Par exemple les [Conquistadors](Conquistadors).
+En conséquence ils n'ont aucun véritable allié même si ils sont très souvent en contact avec les coteries qui opèrent loin de la Ville. Par exemple les [Conquistadors](Conquistadors), qu'ils appellent souvent à l'aide quand des ennemis trop puissants les menacent et qu'une opération militaire officielle est nécessaire.
 
 ### Influences
 russes, cosaques, turcs animistes nomades
