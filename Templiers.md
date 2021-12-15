@@ -55,7 +55,7 @@ De cette vision d'absolu et de dévotion découle un des rites les plus importan
 
 #### Le grand maître
 
-Le grand maître est officiellement le chef de la côterie mais dans les faits il intervient très peu dans la politique. Il a néanmoins droit de vie et de mort sur chaque Templier. Et comme il est considéré comme le représentant de Dieu sur terre la foi de ses frères en fait véritablement un Dieu incarné. Au point qu'on a déjà vu des templiers tomber raides morts sur une seule condamnation à mort du grand maître, foudroyés par un simple mot. Difficile à dire si c'est par le pouvoir du grand maître ou par leur propre esprit.
+Le grand maître est officiellement le chef de la côterie mais dans les faits il intervient très peu dans la politique. Il a néanmoins tout pouvoir si il le souhaite y compris droit de vie et de mort sur chaque Templier. Comme il est considéré comme le représentant de Dieu sur terre la foi de ses frères en fait l'équivalent d'un ange incarné dans un homme. Au point qu'on a déjà vu des templiers tomber raides morts sur une condamnation à mort prononcée par le grand maître, foudroyés par un simple mot. Impossible de dire si ils ont été tués par le pouvoir du grand maître ou par leur propre esprit.
 
 ### Apparence et style
 
