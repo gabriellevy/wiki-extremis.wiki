@@ -50,6 +50,8 @@ Ils ont des temples dans toutes leurs villes, aussi variés que leurs très nomb
 
 Les zaporogues sont réputés pour tous les arts mais c'est dans la musique qu'ils sont les plus impressionnants, c'est par elle qu'ils touchent le plus au cœur. Chaque zaporogue se doit d'au moins savoir chanter et le fait avec sa tribu en de nombreuses occasions, en particulier à chaque fête religieuse. Ils peuvent alors amener à des niveaux d'émotion déchirantes n'importe qui ; mais, couplé à leur nature sensible, c'est surtout sur les zaporogues eux-mêmes que l'effet est puissant. Une simple chanson selon son rythme, son thème et sa tonalité, peut tout aussi bien faire pleurer une tribu entière que la pousser dans une frénésie terrifiante.
 
+=> prendre comme musique debase la chanson russe de Tchaïcowsky dans casse-noisettes
+
 ### Influence et rôle politique
 
 #### Rapport au consul et à la constitution
