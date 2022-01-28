@@ -24,6 +24,14 @@
 5. [L'académie de la pureté de la langue](L'académie-de-la-pureté-de-la-langue)
 6. [La Bastille](La-Bastille)
 
+## Les pouvoirs
+### Législatif
+[Parlement](Parlement)
+### Éxécutif
+Coteries majeures (7 et un représentant chacunes)
+### Judiciaire
+Consul et robots pour le judiciaire "important" + assistance massive des coteries locales
+
 ## Éducation
  * [Le Lycée](Lycée)
 
