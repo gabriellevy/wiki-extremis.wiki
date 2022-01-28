@@ -28,7 +28,8 @@
 ### Législatif
 [Parlement](Parlement)
 ### Éxécutif
-Coteries majeures (7 et un représentant chacunes)
+* [Coteries majeures](Coteries-Majeures)
+* Préfets (de coteries ?)
 ### Judiciaire
 Consul et robots pour le judiciaire "important" + assistance massive des coteries locales
 
