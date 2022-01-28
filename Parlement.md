@@ -1,0 +1,1 @@
+Le parlement est l'instance législative
