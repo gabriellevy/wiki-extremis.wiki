@@ -24,6 +24,8 @@
 5. [L'académie de la pureté de la langue](L'académie-de-la-pureté-de-la-langue)
 6. [La Bastille](La-Bastille)
 
+## Éducation
+ * [Le Lycée](Lycée)
 
 ## [Les Coteries](Coteries)
 ### [Liste de toutes les coteries](Liste-des-coteries)
