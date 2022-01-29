@@ -6,3 +6,9 @@
  * La coterie **la plus riche**. Il s'agit des [Transhumanistes](Transhumanistes).
  * ????
  * ????
+
+## Réactivité
+
+Insister sur la réactivité extrême du système pour accueillir de nouveaux représentants quand une coterie est créée ou qu'elle fait un gros don au budget ou une grosse aide militaire : son taux de représentation est alors immédiatement augmenté et des postes députés sont créés de toute pièce en quelques heures.
+
+Le résultat est qu'il est très courant qu'une coterie fasse un gros don au budget juste pour faire pencher la balance dans son sens quelques heures avant un vote crucial.
