@@ -11,3 +11,7 @@ La constitution a été promulguée par l'alliance des factions pour être une l
 * Les enfants doivent tous naître humains selon les critères de la constitution. Les mutants sont éliminés à la naissance.
 
 * La **majorité idéologique** est fixée à vingt ans. Avant cela les adolescents accompliront des années d'éducation dans les [lycées](Lycée) d'au moins 4 [Coteries agréées](Coteries#coterie-agréée) tirées au hasard. Une fois cela fait ils sont autorisés à rejoindre des groupes de plus de cinq personnes, coteries ou autres. Si ils n'ont pas déjà choisi de rejoindre une des coteries chez lesquelles ils ont étudié, ils deviennent la cible de tous les propagandistes.
+
+* l'organe législatif est le [Parlement](Parlement)
+
+* la participation du peuple d'Extremis au gouvernement législatif et exécutif dépend de complexes [Critères de représentation](Critères-de-représentation).
