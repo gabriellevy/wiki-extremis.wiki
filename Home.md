@@ -29,6 +29,7 @@
 [Parlement](Parlement)
 ### Éxécutif
 * [Coteries majeures](Coteries-Majeures)
+* [Armée](Armée)
 * Préfets (de coteries ?)
 ### Judiciaire
 Consul et robots pour le judiciaire "important" + assistance massive des coteries locales
@@ -38,3 +39,6 @@ Consul et robots pour le judiciaire "important" + assistance massive des coterie
 
 ## [Les Coteries](Coteries)
 ### [Liste de toutes les coteries](Liste-des-coteries)
+
+## Histoire
+ * [La grande contamination tyranide](La-grande-contamination)
