@@ -10,7 +10,7 @@ Les coteries ambitieuses vont inévitablement s'installer aux alentours de la [V
 
 Il s'agit des coteries ayant atteint une taille et une influece suffisante pour être agréées par le consul ce qui a les effets suivants : 
  * elle peut être élue coterie majeure et occuper un des [quartiers](Les-Quartiers) de Paris
- * elle peut être tirée au sort pour faire partie des coteries qui éduqueront les jeunes avant leur majorité idéologique
+ * elle peut être tirée au sort pour faire partie des coteries qui éduqueront les jeunes avant leur majorité idéologique. Autrement leur [Lycée](Lycée) est agréé.
 
 ## Capacités de jeu des factions
 
