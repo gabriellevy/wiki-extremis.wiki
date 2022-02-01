@@ -22,6 +22,6 @@ Les critères majeurs sont les seuls qui donnent accès aux fonctiones exécutiv
 
 ## Réactivité
 
-Insister sur la réactivité extrême du système pour accueillir de nouveaux représentants quand une coterie est créée ou qu'elle fait un gros don au budget ou une grosse aide militaire : son taux de représentation est alors immédiatement augmenté et des postes députés sont créés de toute pièce en quelques heures.
+Le système fonctionne à la vitesse de l'informatique puisqu'il est dirigé par le consul et ses innombrables serveurs. D'où une réactivité extrême quand une coterie est créée, ou qu'elle fait un gros don au budget, ou une grosse aide militaire : son taux de représentation est alors immédiatement augmenté et des postes de députés ou de fonctionnaires sont créés de toute pièce en quelques secondes.
 
 Le résultat est qu'il est très courant qu'une coterie fasse un gros don au budget juste pour faire pencher la balance dans son sens quelques heures avant un vote crucial.
