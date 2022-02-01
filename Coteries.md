@@ -11,12 +11,3 @@ Les coteries ambitieuses vont inévitablement s'installer aux alentours de la [V
 Il s'agit des coteries ayant atteint une taille et une influece suffisante pour être agréées par le consul ce qui a les effets suivants : 
  * elle peut être élue coterie majeure et occuper un des [quartiers](Les-Quartiers) de Paris
  * elle peut être tirée au sort pour faire partie des coteries qui éduqueront les jeunes avant leur majorité idéologique. Autrement leur [Lycée](Lycée) est agréé.
-
-## Capacités de jeu des factions
-
-### Population
-Nombre d'habitants adultes appartenant à la faction. Varie en fonction des naissances et des morts mais aussi des défections et des recrutements que cause la propagande.
-* Valeur de départ : 50000 adultes (les enfants ne sont pas comptés).
-
-### Capacité de propagande
-Chiffre représentant la capacité de la faction à recruter de nouveaux membres. Est comparé à la valeur des autres factions et à la taille comparée des populations pour déterminer si la faction fait des recrutements et en quelle quantité. Dans des cas de faiblesse extrême la faction peut aussi perdre des habitants pour cause d'une efficace propagande ennemie sans parvenir à compenser. Pour des chiffres précis voir [Propagande](Propagande);
