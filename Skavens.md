@@ -17,7 +17,9 @@ Comment l'appellent t'ils ? Quelle est sa source ? Sa fonction ? Qu'en font-t'il
 ??
 
 #### Technologie
-Laquelle utilisent-ils ? En quelle quantité ?
+Les skavens possèdent une technologie très avancée et qui a l'énorme avantage d'être très largement alimentée en énergie par la magie contrairement à la technologie des [transhumanistes](Transhumanistes) qui nécessite des quantité énorme d'énergie hors de prix. Malheureusement la technologie skaven est le reflet exact de ses créateurs : extrêmement efficace mais extrêmement instable. Les risques d'aincidents sont si élevés que peu de non skavens osent s'en servir.
+
+Il n'empêche que leurs souterrains ont un système de transport en commun d'une ampleur et d'une densité qui ridiculise ce qu'on trouve à la surface. Leurs machines d'excavation sont uniques au monde et utilisées même par le consul quand il doit agrandir ses fermes à serveurs. Quand à leurs armes elles sont si dévastatrices que les [conquistadors](Conquistadors) acceptent souvent le risque qu'elles représentent tant leur bénéfice est grand.
 
 #### Organisation politique
 Chef interne ? Clans ? Élections ?
