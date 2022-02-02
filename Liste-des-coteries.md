@@ -19,6 +19,7 @@
 * [Cathares](Cathares)
 * [Les hédonistes](Les-hédonistes)
 * [Les libertins](Les-libertins)
+* [Skavens](Skavens)
 
 ### [Squelette de base de coterie](Squelette-de-description-de-faction)
 À utliser comme référence pour créer de nouvelles coteries.
