@@ -6,6 +6,9 @@ La race skavens vit dans une compétition acharnée et perpétuelle. Les forts y
  * elle est extrêmement peu unie : chacun a pour objectif principal de détrôner ses supérieurs, les objectifs long termes et la coopération y fonctionnent donc très mal
  * les skavens détestent les entraves à leur ambition et à ce qu'ils appellent leur liberté. Leur coterie est la plus libérale et la plus anarchique qui soit et seules les lois du consul y sont à peu près respectées
 
+#### La mort
+La mort terrifie les skavens. Pas qu'ils aient peur du néant, ils n'ont aps le temps de se poser de telles questions. Par contre ils sont terrifiés à l'idée de ne pas avoir le temps de finir leurs projets et ils sont prêts à tous débordements, à prendre n'importe quelles drogues, pour gagner un mois de vie en plus si cela peut leur permettre de finir "un der nier projet". Ils sont par conséquent des  victimes de choix pour les [achéronnais](Achéron).
+
 #### Doctrine sur la magie
 
 Utilisée pour activer leurs technologies.
