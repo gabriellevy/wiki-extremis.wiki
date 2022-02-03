@@ -1,3 +1,5 @@
+![](https://github.com/gabriellevy/TLMContreTLMCoutume/blob/master/data_wiki/skavens/skaven_femelle.jpg?raw=true)
+
 ### Idéologie
 
 Les skavens ont pour principe de base une énergie et une ambition démesurée. Toujours plus et en un minimum de temps est leur devise, peu importe les risques à prendre.
@@ -61,6 +63,8 @@ Ils vivent dans les catacombes et divers galeries sous Paris.
 Les skavens sont dominants dans les disciplines scientifiques de pointe telles que l'électronique ou la génétique. Étant donné leur nature pressée et leur manque de respect pour la vie et la dignité des êtes vivants, leurs créations horrifient ceux qui les découvrent autant qu'elle les impressionne. Mais nul ne peut leur dénier leur ingéniosité, et les coteries qui s'intéressent plus au résultat qu'aux principes moraux en font un grand usage. Parmi celles ci les [Conquistadors](Conquistadors), qui ont grand besoin de technologies portables pour leurs expéditions lointaines font grand usage de deux de leurs spécialités : 
  * les [Chien mutants](Chien-mutants)
  * les [objets alimentés par la magie](Objets-alimentés-par-la-magie)
+
+![](https://github.com/gabriellevy/TLMContreTLMCoutume/blob/master/data_wiki/skavens/skaven_science.jpg?raw=true)
 
  * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
 
