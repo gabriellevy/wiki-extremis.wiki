@@ -1,0 +1,1 @@
+objets alimentés par la magie
