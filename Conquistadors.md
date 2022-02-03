@@ -4,12 +4,14 @@ Les conquistadors sont une coterie particulièrement militarisée et aventureuse
 
 Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisé y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
 
-![](https://qph.fs.quoracdn.net/main-qimg-4c3d3931586ed08f16a55a13334241dd)
+![](https://qph.cf2.quoracdn.net/main-qimg-105d86b2bc7faa5fad54f5d9a0e4c61c)
 
 #### Doctrine sur la magie
 Les conquistadors ont développé une magie à l'image de leur tempérament : ardente. Par un mélange de prière au Dieu chrétien purificateur et de rituels ils sont capables de créer et de contrôler la flamme. Cette capacité irrigue toute leur culture. Elle explique leur inégalable compétence en forge. Ce sont en eux qui créent les meilleurs alliages du monde, et ils les utilisent dans leur armement mais aussi dans leur architecture et tout leur artisanat. Ils se servent de leur pouvoir à la guerre bien sûr mais aussi pour tous les gestes de tous les jours comme allumer la pipe, chauffer leur cuisine ou s'éclairer. Un conquistador n'a jamais froid et ne mange jamais de viande crue où que ses aventures le mènent.
 
 Une autre de leur spécialité en magie mais bien plus intuitive est leur sens de la musique et de la poésie, surtout héroïque. Les conquistadors utilisent leurs chansons non seulement pour le plaisir mais aussi pour honorer leurs ancêtres héroïques et faire perdurer leur mémoire. Bien des aventuriers connaissent tous les exploits de tous leurs aïeux et les chantent dès qu'ils en ont l'occasion, persuadés qu'ils ont hérité de leur force et de leur courage. Comme souvent avec la magie la vérité suit la croyance et les plus redoutables des conquistadors sont souvent ceux qui combinent les qualités guerrières naturelles et une inspiration forte qu'ils tirent de leurs ancêtres. On les appelles les [Hidalgos](Hidalgos).
+
+![](https://qph.fs.quoracdn.net/main-qimg-4c3d3931586ed08f16a55a13334241dd)
 
 #### profils types attirés par cette idéologie
 * ambitieux
