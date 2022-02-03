@@ -1,5 +1,7 @@
 ### Idéologie
 
+L'aventure, la gloire, l'expansionnisme.
+
 #### Religion
 
 Les conquistadors sont de fervents croyants. Leur vision du christianisme est par contre nettement plus agressive et ambitieuse que la lecture classique. La suprématie de l'homme chrétien et civilisé y est nettement mise en avant. Les conquistadors se doivent de ramener les infidèles à la lumière. Par la fer et le feu si il le faut.
@@ -49,7 +51,7 @@ En théorie la [grande Constitution](Constitution-planétaire) s'applique à la 
 
 Cette tâche est très difficile car en plus d'être très souvent irradiées les terres inconnues sont souvent coupées des communications modernes par des orages électromagnétiques et peuplées de monstres ou d'humains dégénérés et hostiles. En conséquence les conquistadores doivent combiner une grande maîtrise de la géographie, des technologies anti radiations, de la diplomatie et du combat. À quoi peut se rajouter l'histoire car les textes anciens donnent des indices sur où se trouvent les anciennes cités les plus prometteuses.
 
-Les conquistadors compensent la grande dangerosité de leur métier avec des pillages très lucratifs et l'implantation de colonies commerciales dans le monde entier. Le besoin en matières premières précieuses comme les terres rares est une grande source de revenu pour les conquistadors.
+Les conquistadors compensent la grande dangerosité de leur métier avec des pillages très lucratifs et l'implantation de colonies commerciales dans le monde entier. Leur capacités à fournir en matières premières précieuses comme les terres rares est une grande source de revenu pour les conquistadors. La découverte de gisements prometteurs implique donc en général la création de colonies minières pour lesquelles on importera de la main d'oeuvre ou, si c'est possible, on réduira en esclavage les habitants locaux.
 
 #### Rapports aux autres coteries
 Leur richesse et leur besoin de muscle supplémentaire les encourage parfois à faire alliance avec d'autres coteries, en particulier les [Orks](Orks), toujours prêts à partir à l'aventure comme mercenaires. Quand c'est de légitimité qu'ils ont besoin vis à vis du Consul et des missions qu'il leur donne ils sont souvent obligés malgré eux de faire équipe avec des [Jacobins](Les-Jacobins). Ce n'est pas par plaisir car les conquistadors méprisent la prudence et l'obsession des procédures et de la morale qu'ont les jacobins. Mais c'est seulement à cette condition que le Consul leur octroiera des mission rémunérées donc ils se plient à cette exigence malgré l'insulte faite à leur honneur.
