@@ -52,7 +52,10 @@ Voutés, poilus, athlétiques, fins, yeux perçants toujours en mouvement
 #### Vestimentaire
 
 #### Architecture
-Ils vivent dans les catacombes et divers galeries sous Paris.
+
+
+#### Quartier
+Les skavens vivent dans les catacombes et dans diverses galeries sous la ville. Ils ont aussi des petits quartiers en surface mais ceux ci sont insignifiants comparés à leur domaine souterrain. Les skavens oeuvent voir dans le noir. Ils sont aussi très peu soigneux et n'ont que peu d'intérêt pour l'hygiène. Il en résulte que le domaine souterrain des skavens est quasi invivable pour la grande majorité des humains et donc que les skavens y règnent en maître et peuvent facilement y mettre en place leurs complots incessants. À l'inverse les skavens sont si actifs et entreprenants qu'ils se répandent partout dans la ville et ont des entreprises et des commerces dans tous les recoins d'Extremis.
 
 #### Musiques et sons associés
 
