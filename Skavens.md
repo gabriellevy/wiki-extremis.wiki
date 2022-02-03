@@ -41,8 +41,8 @@ La coterie transforme en profondeur le corps de ses postulants, elle les rend pl
 
 Plus inquiétante et insidieuse est la lente transformation physique des skavens au fur et à mesure que son métabolisme change. Au début il ne s'agit que de devenir plus maigre, plus agile, plus rapide à al course mais moins solide physiquement. Mais ensuite, selon le niveau d'obsession du skavens pour ses projets et surtout selon sa prise de drogues, le skaven peut aller plus ou moins loin dans la transformation qui fera de lui un horrible mutant ressemblant à un rat géant. La transformation n'est pas inévitable et la plupart des skavens n'atteindront jamais ce stade, ils auront juste des traits distinctifs dégoûtants mais supportables tels que des yeux rouges ou des incisives démesurées. En fait fait un trait constant des postulants skavens est qu'ils se croient si supérieurs qu'ils pensent que jamais cela ne leur arrivera à eux. Et une fois que c'est le cas ils n'y voient plus aucun problème. Cette évolution est si insensible qu'elle ne dégoûte pas et ne surprend pas le skaven lui-même mais elle est terrifiante du point de vue des observateurs externes.
 
-#### Fondateur
-trouver un libéral extrême
+#### Histoire
+Les skavens vivent dans le futur, là où tous leurs projets réussiront un jour. Parfois, surtout sous l'effet de drogues, ils parviennent à vivre dans le présent. Mais le passé est inexistant pour eux. L'histoire n'a aucun intérêt à leurs yeux et il est incompréhensible de leur point de vue qu'un adulte s'intéresse à une telle chose. Mais même leur propre passé s'efface à mesure que leur vie se consume, même leurs plus grandes réussites ne peuvent les satisfaire que quelques jours au plus. Déjà un nouveau projet, un nouveau défi les obsède. Cette fois ils en sont sûr ce sera le couronnement de leur vie, après cela ils auront la gloire et le repos.
 
 ### Apparence et style
 Voutés, poilus, athlétiques, fins, yeux perçants toujours en mouvement
