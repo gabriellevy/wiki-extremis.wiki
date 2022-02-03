@@ -60,9 +60,12 @@ Ils vivent dans les catacombes et divers galeries sous Paris.
 
 ### Métiers
 
-Les skavens sont dominants dans les disciplines scientifiques de pointe telles que l'électronique ou la génétique. Étant donné leur nature pressée et leur manque de respect pour la vie et la dignité des êtes vivants, leurs créations horrifient ceux qui les découvrent autant qu'elle les impressionne. Mais nul ne peut leur dénier leur ingéniosité, et les coteries qui s'intéressent plus au résultat qu'aux principes moraux en font un grand usage. Parmi celles ci les [Conquistadors](Conquistadors), qui ont grand besoin de technologies portables pour leurs expéditions lointaines font grand usage de deux de leurs spécialités : 
+Les skavens sont dominants dans les disciplines scientifiques de pointe telles que l'électronique ou la génétique. Étant donné leur nature constamment pressée et leur manque de respect pour la vie et la dignité des êtes vivants, leurs créations horrifient ceux qui les découvrent autant qu'elles les impressionnent. Mais nul ne peut leur dénier leur ingéniosité. Et les coteries qui s'intéressent plus au résultat qu'aux principes moraux en font un grand usage. Parmi celles ci les [Conquistadors](Conquistadors), qui ont grand besoin de technologies portables pour leurs expéditions lointaines et sont pragmatiques avant tout. 
+
+Parmi les inventions et expertises les plus notables des skavens se trouvent : 
  * les [Chien mutants](Chien-mutants)
  * les [objets alimentés par la magie](Objets-alimentés-par-la-magie)
+ * les gaz toxiques
 
 ![](https://github.com/gabriellevy/TLMContreTLMCoutume/blob/master/data_wiki/skavens/skaven_science.jpg?raw=true)
 
