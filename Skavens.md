@@ -56,7 +56,12 @@ Ils vivent dans les catacombes et divers galeries sous Paris.
 
 ### Influence et rôle politique
 
- * Quels métiers ont-t'ils pour habitude d'exercer ? 
+### Métiers
+
+Les skavens sont dominants dans les disciplines scientifiques de pointe telles que l'électronique ou la génétique. Étant donné leur nature pressée et leur manque de respect pour la vie et la dignité des êtes vivants, leurs créations horrifient ceux qui les découvrent autant qu'elle les impressionne. Mais nul ne peut leur dénier leur ingéniosité, et les coteries qui s'intéressent plus au résultat qu'aux principes moraux en font un grand usage. Parmi celles ci les [Conquistadors](Conquistadors), qui ont grand besoin de technologies portables pour leurs expéditions lointaines font grand usage de deux de leurs spécialités : 
+ * les [Chien mutants](Chien-mutants)
+ * les [objets alimentés par la magie](Objets-alimentés-par-la-magie)
+
  * quelle influence ont-t'ils sur le consul et sur les autres coteries ?
 
 
