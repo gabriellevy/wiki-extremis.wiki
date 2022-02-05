@@ -36,6 +36,10 @@ Les conjoints peuvent se choisir bien avant de se marier, devenant ainsi fiancé
 
 #### Vestimentaire
 
+Italien renaissance ? Arlequin et vénitien les jours de fête ?
+
+![](https://teteamodeler.ouest-france.fr/media/cache/thumb_800/arlequin-explication-tete-a-modeler-du-mot-arlequin.jpeg)
+
 #### Architecture
 Les elfes vivent à Saint Germain en Laye.
 Comment sont leurs maisons, leurs temples...?
