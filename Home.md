@@ -40,5 +40,8 @@ Consul et robots pour le judiciaire "important" + assistance massive des coterie
 # [Les Coteries](Coteries)
 ## [Liste de toutes les coteries](Liste-des-coteries)
 
+# Le monde
+## [La forêt amazonienne](La-forêt-amazonienne)
+
 # Histoire
 ## [La grande contamination tyranide](La-grande-contamination)
