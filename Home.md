@@ -37,8 +37,8 @@ Consul et robots pour le judiciaire "important" + assistance massive des coterie
 ## Éducation
  * [Le Lycée](Lycée)
 
-## [Les Coteries](Coteries)
-### [Liste de toutes les coteries](Liste-des-coteries)
+# [Les Coteries](Coteries)
+## [Liste de toutes les coteries](Liste-des-coteries)
 
-## Histoire
- * [La grande contamination tyranide](La-grande-contamination)
+# Histoire
+## [La grande contamination tyranide](La-grande-contamination)
