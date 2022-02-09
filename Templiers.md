@@ -1,3 +1,5 @@
+![](https://qph.fs.quoracdn.net/main-qimg-7955996a2ba6b9e25d50fbc5b2065bf6)
+
 ### Fondation
 
 La fondation de l'Ordre du Temple est si ancienne qu'elle se perd dans les tréfonds du temps. À en croire les templiers eux-mêmes ils existaient déjà en tant que guerriers saints aux temps bibliques et combattirent au côté du Roi David. Mais c'est pendant la lointaine ère chrétienne qu'ils devinrent ce qu'ils sont encore aujourd'hui : la fusion du chrétien ascétique et de l'honorable et féroce guerrier Franc.
